@@ -4,17 +4,17 @@
     "name": "Trinetra Pravesh",
     "tagline": "IPO intelligence — evidence first."
   },
-  "generated_at": "2026-11-27T19:38:56.983631+00:00",
-  "generated_at_market": "28 Nov 2026, 01:08 IST",
-  "generated_at_ist": "2026-11-28T01:08:18.404771+05:30",
-  "run_date": "2026-11-28",
-  "slot": "afternoon",
-  "slot_label": "afternoon update",
-  "slot_headline": "28 Nov · 01:08 IST · afternoon update",
+  "generated_at": "2026-11-30T16:51:52.216508+00:00",
+  "generated_at_market": "30 Nov 2026, 22:20 IST",
+  "generated_at_ist": "2026-11-30T22:20:54.585778+05:30",
+  "run_date": "2026-11-30",
+  "slot": "morning",
+  "slot_label": "morning report",
+  "slot_headline": "30 Nov · 22:20 IST · morning report",
   "counts": {
     "open": 1,
-    "closing_tomorrow": 0,
-    "upcoming": 3,
+    "closing_tomorrow": 1,
+    "upcoming": 6,
     "watch": 1
   },
   "ipos": [
@@ -114,7 +114,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-11-27T19:38:56.982588+00:00"
+        "created_at": "2026-11-30T16:51:52.215313+00:00"
       },
       "flags": [],
       "delta": null
@@ -138,19 +138,19 @@
       "ofs_cr": 8835382.0,
       "ofs_pct": 46.8,
       "subscription": {
-        "qib": 1.01,
-        "nii": 0.63,
-        "retail": 2.35,
+        "qib": 1.3,
+        "nii": 2.04,
+        "retail": 3.86,
         "employee": null,
-        "total": 1.11,
+        "total": 2.01,
         "updated_at": "NSE · FOODLINK"
       },
-      "gmp": 4.0,
-      "gmp_pct": 2.1,
+      "gmp": 1.0,
+      "gmp_pct": 0.52,
       "gmp_source": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
       "detail_url": "https://www.chittorgarh.com/ipo/foodlink-fb-ipo/2493/",
       "exchange": "BSE, NSE",
-      "closing_tomorrow": false,
+      "closing_tomorrow": true,
       "evidence": [
         {
           "source_name": "Anil Singhvi",
@@ -189,7 +189,7 @@
           "source_name": "GMP signal",
           "stance": "AVOID",
           "stance_label": "Avoid",
-          "rationale": "Indicative, unofficial grey-market premium: ₹4 premium (+2.1% of the upper band), per ipowatch.in.",
+          "rationale": "Indicative, unofficial grey-market premium: ₹1 premium (+0.5% of the upper band), per ipowatch.in.",
           "accuracy_pct": 84.6,
           "accuracy_n": 26,
           "accuracy_label": "85% (n=26)",
@@ -200,7 +200,7 @@
           "source_name": "QIB signal",
           "stance": "AVOID",
           "stance_label": "Avoid",
-          "rationale": "QIB book at 1.01x · overall 1.11x; institutional demand below 3x — thin.",
+          "rationale": "QIB book at 1.30x · overall 2.01x; institutional demand below 3x — thin.",
           "accuracy_pct": 79.3,
           "accuracy_n": 29,
           "accuracy_label": "79% (n=29)",
@@ -210,13 +210,13 @@
       ],
       "take": {
         "ipo_slug": "foodlink-f-b-holdings-india",
-        "score": 18.0,
+        "score": 17.8,
         "verdict_key": "AVOID",
         "verdict_label": "AVOID",
         "verdict_emoji": "🔴",
         "verdict_color": "#9E2B25",
-        "paragraph": "The strongest argument for Foodlink F&B Holdings (India) is that Anil Singhvi has called it subscribe (78% (n=9)). Against it: the QIB book is only 1.0x — institutions are not showing up, which is the single most reliable warning sign in this market. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
-        "one_liner": "AVOID (QIB 1.0x · total 1.1x · GMP +2% · Singhvi: Subscribe · brokers 0/1)",
+        "paragraph": "The strongest argument for Foodlink F&B Holdings (India) is that Anil Singhvi has called it subscribe (78% (n=9)). Against it: the QIB book is only 1.3x — institutions are not showing up, which is the single most reliable warning sign in this market. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
+        "one_liner": "AVOID (QIB 1.3x · total 2.0x · GMP +1% · Singhvi: Subscribe · brokers 0/1)",
         "preliminary": false,
         "has_score": true,
         "flags": [],
@@ -224,35 +224,35 @@
           {
             "key": "qib",
             "label": "QIB subscription",
-            "raw_value": 1.01,
-            "normalised": 0.0505,
+            "raw_value": 1.3,
+            "normalised": 0.065,
             "base_weight": 30.0,
             "calibration_multiplier": 1.322,
             "effective_weight": 39.66,
-            "contribution": 1.75,
-            "note": "1.01x vs 20x for full credit · calibrated ×1.32 on 79% (n=29)"
+            "contribution": 2.25,
+            "note": "1.30x vs 20x for full credit · calibrated ×1.32 on 79% (n=29)"
           },
           {
             "key": "gmp",
             "label": "Grey market premium",
-            "raw_value": 2.1,
-            "normalised": 0.0525,
+            "raw_value": 0.52,
+            "normalised": 0.013,
             "base_weight": 25.0,
             "calibration_multiplier": 1.41,
             "effective_weight": 35.25,
-            "contribution": 1.61,
-            "note": "+2.1% vs 40% for full credit (indicative) · calibrated ×1.41 on 85% (n=26)"
+            "contribution": 0.4,
+            "note": "+0.5% vs 40% for full credit (indicative) · calibrated ×1.41 on 85% (n=26)"
           },
           {
             "key": "total_subscription",
             "label": "Overall subscription",
-            "raw_value": 1.11,
-            "normalised": 0.0444,
+            "raw_value": 2.01,
+            "normalised": 0.0804,
             "base_weight": 15.0,
             "calibration_multiplier": 1.0,
             "effective_weight": 15.0,
-            "contribution": 0.58,
-            "note": "1.11x overall · not calibrated"
+            "contribution": 1.05,
+            "note": "2.01x overall · not calibrated"
           },
           {
             "key": "singhvi",
@@ -279,8 +279,8 @@
         ],
         "modifiers": [],
         "strongest_for": "Anil Singhvi has called it subscribe (78% (n=9))",
-        "strongest_against": "the QIB book is only 1.0x — institutions are not showing up, which is the single most reliable warning sign in this market",
-        "created_at": "2026-11-27T19:38:56.982778+00:00"
+        "strongest_against": "the QIB book is only 1.3x — institutions are not showing up, which is the single most reliable warning sign in this market",
+        "created_at": "2026-11-30T16:51:52.215530+00:00"
       },
       "flags": [],
       "delta": null
@@ -311,8 +311,8 @@
         "total": null,
         "updated_at": null
       },
-      "gmp": 31.0,
-      "gmp_pct": 18.0,
+      "gmp": 28.0,
+      "gmp_pct": 16.28,
       "gmp_source": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
       "detail_url": "https://www.chittorgarh.com/ipo/matangi-rubber-ipo/3136/",
       "exchange": "BSE, NSE",
@@ -344,7 +344,7 @@
           "source_name": "GMP signal",
           "stance": "APPLY",
           "stance_label": "Subscribe",
-          "rationale": "Indicative, unofficial grey-market premium: ₹31 premium (+18.0% of the upper band), per ipowatch.in.",
+          "rationale": "Indicative, unofficial grey-market premium: ₹28 premium (+16.3% of the upper band), per ipowatch.in.",
           "accuracy_pct": 84.6,
           "accuracy_n": 26,
           "accuracy_label": "85% (n=26)",
@@ -354,13 +354,13 @@
       ],
       "take": {
         "ipo_slug": "matangi-rubber",
-        "score": 45.0,
+        "score": 40.7,
         "verdict_key": "RISKY",
         "verdict_label": "PRELIMINARY — RISKY — high risk appetite only",
         "verdict_emoji": "⚪",
         "verdict_color": "#9A7407",
-        "paragraph": "The strongest argument for Matangi Rubber is that the grey market is quoting a 18% premium (indicative and unofficial, but it is the only forward-looking price we get). Against it: bidding data has not been published yet, so demand is unproven. Bidding has not opened yet, so this is a preliminary read that will move once QIB and grey-market numbers land. That is a thin case: worth a shot only if you carry genuine risk appetite and can sit on the position if listing disappoints. Final call is yours.",
-        "one_liner": "PRELIMINARY — RISKY — high risk appetite only (GMP +18%)",
+        "paragraph": "The strongest argument for Matangi Rubber is that the grey market is quoting a 16% premium (indicative and unofficial, but it is the only forward-looking price we get). Against it: bidding data has not been published yet, so demand is unproven. Bidding has not opened yet, so this is a preliminary read that will move once QIB and grey-market numbers land. That is a thin case: worth a shot only if you carry genuine risk appetite and can sit on the position if listing disappoints. Final call is yours.",
+        "one_liner": "PRELIMINARY — RISKY — high risk appetite only (GMP +16%)",
         "preliminary": true,
         "has_score": true,
         "flags": [],
@@ -368,21 +368,21 @@
           {
             "key": "gmp",
             "label": "Grey market premium",
-            "raw_value": 18.0,
-            "normalised": 0.45,
+            "raw_value": 16.28,
+            "normalised": 0.407,
             "base_weight": 25.0,
             "calibration_multiplier": 1.41,
             "effective_weight": 35.25,
-            "contribution": 45.0,
-            "note": "+18.0% vs 40% for full credit (indicative) · calibrated ×1.41 on 85% (n=26)"
+            "contribution": 40.7,
+            "note": "+16.3% vs 40% for full credit (indicative) · calibrated ×1.41 on 85% (n=26)"
           }
         ],
         "modifiers": [
           "PRELIMINARY — bidding data not published yet"
         ],
-        "strongest_for": "the grey market is quoting a 18% premium (indicative and unofficial, but it is the only forward-looking price we get)",
+        "strongest_for": "the grey market is quoting a 16% premium (indicative and unofficial, but it is the only forward-looking price we get)",
         "strongest_against": "bidding data has not been published yet, so demand is unproven",
-        "created_at": "2026-11-27T19:38:56.982862+00:00"
+        "created_at": "2026-11-30T16:51:52.215658+00:00"
       },
       "flags": [],
       "delta": null
@@ -413,8 +413,8 @@
         "total": null,
         "updated_at": null
       },
-      "gmp": 20.0,
-      "gmp_pct": 30.8,
+      "gmp": 17.0,
+      "gmp_pct": 26.15,
       "gmp_source": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
       "detail_url": "https://www.chittorgarh.com/ipo/monomark-engineering-ipo/2972/",
       "exchange": "BSE, NSE",
@@ -446,7 +446,7 @@
           "source_name": "GMP signal",
           "stance": "APPLY",
           "stance_label": "Subscribe",
-          "rationale": "Indicative, unofficial grey-market premium: ₹20 premium (+30.8% of the upper band), per ipowatch.in.",
+          "rationale": "Indicative, unofficial grey-market premium: ₹17 premium (+26.1% of the upper band), per ipowatch.in.",
           "accuracy_pct": 84.6,
           "accuracy_n": 26,
           "accuracy_label": "85% (n=26)",
@@ -456,13 +456,13 @@
       ],
       "take": {
         "ipo_slug": "monomark-engineering-india",
-        "score": 77.0,
-        "verdict_key": "APPLY",
-        "verdict_label": "PRELIMINARY — APPLY",
+        "score": 65.4,
+        "verdict_key": "LISTING_GAINS",
+        "verdict_label": "PRELIMINARY — LISTING GAINS ONLY",
         "verdict_emoji": "⚪",
-        "verdict_color": "#1E7A4B",
-        "paragraph": "The strongest argument for Monomark Engineering (India) is that the grey market is quoting a 31% premium (indicative and unofficial, but it is the only forward-looking price we get). Against it: bidding data has not been published yet, so demand is unproven. Bidding has not opened yet, so this is a preliminary read that will move once QIB and grey-market numbers land. On balance the case for applying holds up, with that risk priced in rather than ignored. Final call is yours.",
-        "one_liner": "PRELIMINARY — APPLY (GMP +31%)",
+        "verdict_color": "#1F5F9E",
+        "paragraph": "The strongest argument for Monomark Engineering (India) is that the grey market is quoting a 26% premium (indicative and unofficial, but it is the only forward-looking price we get). Against it: bidding data has not been published yet, so demand is unproven. Bidding has not opened yet, so this is a preliminary read that will move once QIB and grey-market numbers land. That reads as a listing-day trade rather than something to hold — take the pop if it comes and reassess. Final call is yours.",
+        "one_liner": "PRELIMINARY — LISTING GAINS ONLY (GMP +26%)",
         "preliminary": true,
         "has_score": true,
         "flags": [],
@@ -470,21 +470,21 @@
           {
             "key": "gmp",
             "label": "Grey market premium",
-            "raw_value": 30.8,
-            "normalised": 0.77,
+            "raw_value": 26.15,
+            "normalised": 0.6537,
             "base_weight": 25.0,
             "calibration_multiplier": 1.41,
             "effective_weight": 35.25,
-            "contribution": 77.0,
-            "note": "+30.8% vs 40% for full credit (indicative) · calibrated ×1.41 on 85% (n=26)"
+            "contribution": 65.37,
+            "note": "+26.1% vs 40% for full credit (indicative) · calibrated ×1.41 on 85% (n=26)"
           }
         ],
         "modifiers": [
           "PRELIMINARY — bidding data not published yet"
         ],
-        "strongest_for": "the grey market is quoting a 31% premium (indicative and unofficial, but it is the only forward-looking price we get)",
+        "strongest_for": "the grey market is quoting a 26% premium (indicative and unofficial, but it is the only forward-looking price we get)",
         "strongest_against": "bidding data has not been published yet, so demand is unproven",
-        "created_at": "2026-11-27T19:38:56.982930+00:00"
+        "created_at": "2026-11-30T16:51:52.215752+00:00"
       },
       "flags": [],
       "delta": null
@@ -515,8 +515,8 @@
         "total": null,
         "updated_at": null
       },
-      "gmp": 3.0,
-      "gmp_pct": 2.7,
+      "gmp": 1.0,
+      "gmp_pct": 0.9,
       "gmp_source": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
       "detail_url": "https://www.chittorgarh.com/ipo/swara-baby-products-ipo/3186/",
       "exchange": "BSE, NSE",
@@ -548,7 +548,7 @@
           "source_name": "GMP signal",
           "stance": "AVOID",
           "stance_label": "Avoid",
-          "rationale": "Indicative, unofficial grey-market premium: ₹3 premium (+2.7% of the upper band), per ipowatch.in.",
+          "rationale": "Indicative, unofficial grey-market premium: ₹1 premium (+0.9% of the upper band), per ipowatch.in.",
           "accuracy_pct": 84.6,
           "accuracy_n": 26,
           "accuracy_label": "85% (n=26)",
@@ -558,13 +558,13 @@
       ],
       "take": {
         "ipo_slug": "swara-baby-products",
-        "score": 6.8,
+        "score": 2.2,
         "verdict_key": "AVOID",
         "verdict_label": "PRELIMINARY — AVOID",
         "verdict_emoji": "⚪",
         "verdict_color": "#9E2B25",
-        "paragraph": "The strongest argument for Swara Baby Products is that only 38% is offer-for-sale, so most of the raise funds the business. Against it: the grey market premium is only 3%, so no listing pop is being priced in. Bidding has not opened yet, so this is a preliminary read that will move once QIB and grey-market numbers land. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
-        "one_liner": "PRELIMINARY — AVOID (GMP +3%)",
+        "paragraph": "The strongest argument for Swara Baby Products is that only 38% is offer-for-sale, so most of the raise funds the business. Against it: the grey market premium is only 1%, so no listing pop is being priced in. Bidding has not opened yet, so this is a preliminary read that will move once QIB and grey-market numbers land. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
+        "one_liner": "PRELIMINARY — AVOID (GMP +1%)",
         "preliminary": true,
         "has_score": true,
         "flags": [],
@@ -572,21 +572,282 @@
           {
             "key": "gmp",
             "label": "Grey market premium",
-            "raw_value": 2.7,
-            "normalised": 0.0675,
+            "raw_value": 0.9,
+            "normalised": 0.0225,
             "base_weight": 25.0,
             "calibration_multiplier": 1.41,
             "effective_weight": 35.25,
-            "contribution": 6.75,
-            "note": "+2.7% vs 40% for full credit (indicative) · calibrated ×1.41 on 85% (n=26)"
+            "contribution": 2.25,
+            "note": "+0.9% vs 40% for full credit (indicative) · calibrated ×1.41 on 85% (n=26)"
           }
         ],
         "modifiers": [
           "PRELIMINARY — bidding data not published yet"
         ],
         "strongest_for": "only 38% is offer-for-sale, so most of the raise funds the business",
-        "strongest_against": "the grey market premium is only 3%, so no listing pop is being priced in",
-        "created_at": "2026-11-27T19:38:56.982989+00:00"
+        "strongest_against": "the grey market premium is only 1%, so no listing pop is being priced in",
+        "created_at": "2026-11-30T16:51:52.215832+00:00"
+      },
+      "flags": [],
+      "delta": null
+    },
+    {
+      "name": "Encube Ethicals",
+      "slug": "encube-ethicals",
+      "segment": "MAINBOARD",
+      "status": "UPCOMING",
+      "open_date": "2026-12-03",
+      "close_date": "2026-12-07",
+      "allotment_date": null,
+      "listing_date": "2026-12-10",
+      "price_band_low": 625.0,
+      "price_band_high": 657.0,
+      "price_band_label": "₹625–₹657",
+      "lot_size": 22,
+      "min_investment": 14454.0,
+      "issue_size_cr": 43086594.0,
+      "fresh_issue_cr": 0.0,
+      "ofs_cr": 43086594.0,
+      "ofs_pct": 100.0,
+      "subscription": {
+        "qib": null,
+        "nii": null,
+        "retail": null,
+        "employee": null,
+        "total": null,
+        "updated_at": null
+      },
+      "gmp": 166.0,
+      "gmp_pct": 25.27,
+      "gmp_source": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "detail_url": "https://www.chittorgarh.com/ipo/encube-ethicals-ipo/3211/",
+      "exchange": "BSE, NSE",
+      "closing_tomorrow": false,
+      "evidence": [
+        {
+          "source_name": "Anil Singhvi",
+          "stance": "NO_VIEW",
+          "stance_label": "No view",
+          "rationale": "No Zee Business call found for this issue.",
+          "accuracy_pct": 77.8,
+          "accuracy_n": 9,
+          "accuracy_label": "78% (n=9)",
+          "url": null,
+          "is_synthetic": false
+        },
+        {
+          "source_name": "Sandeep Jain",
+          "stance": "NO_VIEW",
+          "stance_label": "No view",
+          "rationale": "No Zee Business call found for this issue.",
+          "accuracy_pct": null,
+          "accuracy_n": 0,
+          "accuracy_label": "insufficient history (n=0)",
+          "url": null,
+          "is_synthetic": false
+        },
+        {
+          "source_name": "GMP signal",
+          "stance": "APPLY",
+          "stance_label": "Subscribe",
+          "rationale": "Indicative, unofficial grey-market premium: ₹166 premium (+25.3% of the upper band), per ipowatch.in.",
+          "accuracy_pct": 84.6,
+          "accuracy_n": 26,
+          "accuracy_label": "85% (n=26)",
+          "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+          "is_synthetic": true
+        }
+      ],
+      "take": {
+        "ipo_slug": "encube-ethicals",
+        "score": 53.2,
+        "verdict_key": "LISTING_GAINS",
+        "verdict_label": "PRELIMINARY — LISTING GAINS ONLY",
+        "verdict_emoji": "⚪",
+        "verdict_color": "#1F5F9E",
+        "paragraph": "The strongest argument for Encube Ethicals is that the grey market is quoting a 25% premium (indicative and unofficial, but it is the only forward-looking price we get). Against it: 100% of the issue is promoters and existing holders selling down, not capital going into the company. Bidding has not opened yet, so this is a preliminary read that will move once QIB and grey-market numbers land. That reads as a listing-day trade rather than something to hold — take the pop if it comes and reassess. Final call is yours.",
+        "one_liner": "PRELIMINARY — LISTING GAINS ONLY (GMP +25%)",
+        "preliminary": true,
+        "has_score": true,
+        "flags": [],
+        "components": [
+          {
+            "key": "gmp",
+            "label": "Grey market premium",
+            "raw_value": 25.27,
+            "normalised": 0.6318,
+            "base_weight": 25.0,
+            "calibration_multiplier": 1.41,
+            "effective_weight": 35.25,
+            "contribution": 63.18,
+            "note": "+25.3% vs 40% for full credit (indicative) · calibrated ×1.41 on 85% (n=26)"
+          }
+        ],
+        "modifiers": [
+          "-10 — 100% of the issue is offer-for-sale",
+          "PRELIMINARY — bidding data not published yet"
+        ],
+        "strongest_for": "the grey market is quoting a 25% premium (indicative and unofficial, but it is the only forward-looking price we get)",
+        "strongest_against": "100% of the issue is promoters and existing holders selling down, not capital going into the company",
+        "created_at": "2026-11-30T16:51:52.215911+00:00"
+      },
+      "flags": [],
+      "delta": null
+    },
+    {
+      "name": "Integris Medtech",
+      "slug": "integris-medtech",
+      "segment": "MAINBOARD",
+      "status": "UPCOMING",
+      "open_date": "2026-12-04",
+      "close_date": "2026-12-08",
+      "allotment_date": null,
+      "listing_date": "2026-12-11",
+      "price_band_low": 450.0,
+      "price_band_high": 473.0,
+      "price_band_label": "₹450–₹473",
+      "lot_size": 31,
+      "min_investment": 14663.0,
+      "issue_size_cr": 23522255.0,
+      "fresh_issue_cr": 12684989.0,
+      "ofs_cr": 10837266.0,
+      "ofs_pct": 46.1,
+      "subscription": {
+        "qib": null,
+        "nii": null,
+        "retail": null,
+        "employee": null,
+        "total": null,
+        "updated_at": null
+      },
+      "gmp": null,
+      "gmp_pct": null,
+      "gmp_source": null,
+      "detail_url": "https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/",
+      "exchange": "BSE, NSE",
+      "closing_tomorrow": false,
+      "evidence": [
+        {
+          "source_name": "Anil Singhvi",
+          "stance": "NO_VIEW",
+          "stance_label": "No view",
+          "rationale": "No Zee Business call found for this issue.",
+          "accuracy_pct": 77.8,
+          "accuracy_n": 9,
+          "accuracy_label": "78% (n=9)",
+          "url": null,
+          "is_synthetic": false
+        },
+        {
+          "source_name": "Sandeep Jain",
+          "stance": "NO_VIEW",
+          "stance_label": "No view",
+          "rationale": "No Zee Business call found for this issue.",
+          "accuracy_pct": null,
+          "accuracy_n": 0,
+          "accuracy_label": "insufficient history (n=0)",
+          "url": null,
+          "is_synthetic": false
+        }
+      ],
+      "take": {
+        "ipo_slug": "integris-medtech",
+        "score": 0.0,
+        "verdict_key": "PRELIMINARY",
+        "verdict_label": "PRELIMINARY — no evidence yet",
+        "verdict_emoji": "⚪",
+        "verdict_color": "#6B6B63",
+        "paragraph": "Nothing has landed on Integris Medtech yet — no bidding data, no grey-market print and no named analyst on record. There is no honest score to give here, so this is a placeholder, not a call. Check back once the book opens. Final call is yours.",
+        "one_liner": "PRELIMINARY — no evidence yet",
+        "preliminary": true,
+        "has_score": false,
+        "flags": [],
+        "components": [],
+        "modifiers": [
+          "No scorable input available"
+        ],
+        "strongest_for": "nothing yet",
+        "strongest_against": "no data of any kind has been published",
+        "created_at": "2026-11-30T16:51:52.215949+00:00"
+      },
+      "flags": [],
+      "delta": null
+    },
+    {
+      "name": "Tmc Transformers (India)",
+      "slug": "tmc-transformers-india",
+      "segment": "MAINBOARD",
+      "status": "UPCOMING",
+      "open_date": "2026-12-04",
+      "close_date": "2026-12-08",
+      "allotment_date": null,
+      "listing_date": "2026-12-11",
+      "price_band_low": null,
+      "price_band_high": null,
+      "price_band_label": "—",
+      "lot_size": null,
+      "min_investment": null,
+      "issue_size_cr": 550.0,
+      "fresh_issue_cr": 550.0,
+      "ofs_cr": 0.0,
+      "ofs_pct": 0.0,
+      "subscription": {
+        "qib": null,
+        "nii": null,
+        "retail": null,
+        "employee": null,
+        "total": null,
+        "updated_at": null
+      },
+      "gmp": 0.0,
+      "gmp_pct": null,
+      "gmp_source": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "detail_url": "https://www.chittorgarh.com/ipo/tmc-transformers-india-ipo/3177/",
+      "exchange": "BSE, NSE",
+      "closing_tomorrow": false,
+      "evidence": [
+        {
+          "source_name": "Anil Singhvi",
+          "stance": "NO_VIEW",
+          "stance_label": "No view",
+          "rationale": "No Zee Business call found for this issue.",
+          "accuracy_pct": 77.8,
+          "accuracy_n": 9,
+          "accuracy_label": "78% (n=9)",
+          "url": null,
+          "is_synthetic": false
+        },
+        {
+          "source_name": "Sandeep Jain",
+          "stance": "NO_VIEW",
+          "stance_label": "No view",
+          "rationale": "No Zee Business call found for this issue.",
+          "accuracy_pct": null,
+          "accuracy_n": 0,
+          "accuracy_label": "insufficient history (n=0)",
+          "url": null,
+          "is_synthetic": false
+        }
+      ],
+      "take": {
+        "ipo_slug": "tmc-transformers-india",
+        "score": 0.0,
+        "verdict_key": "PRELIMINARY",
+        "verdict_label": "PRELIMINARY — no evidence yet",
+        "verdict_emoji": "⚪",
+        "verdict_color": "#6B6B63",
+        "paragraph": "Nothing has landed on Tmc Transformers (India) yet — no bidding data, no grey-market print and no named analyst on record. There is no honest score to give here, so this is a placeholder, not a call. Check back once the book opens. Final call is yours.",
+        "one_liner": "PRELIMINARY — no evidence yet",
+        "preliminary": true,
+        "has_score": false,
+        "flags": [],
+        "components": [],
+        "modifiers": [
+          "No scorable input available"
+        ],
+        "strongest_for": "nothing yet",
+        "strongest_against": "no data of any kind has been published",
+        "created_at": "2026-11-30T16:51:52.215961+00:00"
       },
       "flags": [],
       "delta": null
@@ -1190,18 +1451,18 @@
   "expert_coverage": [
     {
       "expert": "Anil Singhvi",
-      "queried": 4,
+      "queried": 7,
       "calls": 1,
-      "noView": 3,
-      "unreachable": 2,
+      "noView": 6,
+      "unreachable": 4,
       "droppedNoUrl": 0
     },
     {
       "expert": "Sandeep Jain",
-      "queried": 4,
+      "queried": 7,
       "calls": 0,
-      "noView": 4,
-      "unreachable": 2,
+      "noView": 7,
+      "unreachable": 4,
       "droppedNoUrl": 0
     }
   ],
@@ -1332,6 +1593,90 @@
           "quietRoutes": []
         }
       ]
+    },
+    {
+      "ipoSlug": "encube-ethicals",
+      "ipo_slug": "encube-ethicals",
+      "ipoName": "Encube Ethicals",
+      "reachable": true,
+      "expertsChecked": 2,
+      "expertsTotal": 2,
+      "routes": [
+        {
+          "expert": "Anil Singhvi",
+          "reachable": true,
+          "via": null,
+          "answeredRoutes": [
+            "Google News RSS"
+          ],
+          "quietRoutes": []
+        },
+        {
+          "expert": "Sandeep Jain",
+          "reachable": true,
+          "via": null,
+          "answeredRoutes": [
+            "Google News RSS"
+          ],
+          "quietRoutes": []
+        }
+      ]
+    },
+    {
+      "ipoSlug": "integris-medtech",
+      "ipo_slug": "integris-medtech",
+      "ipoName": "Integris Medtech",
+      "reachable": false,
+      "expertsChecked": 0,
+      "expertsTotal": 2,
+      "routes": [
+        {
+          "expert": "Anil Singhvi",
+          "reachable": false,
+          "via": null,
+          "answeredRoutes": [],
+          "quietRoutes": [
+            "Google News RSS"
+          ]
+        },
+        {
+          "expert": "Sandeep Jain",
+          "reachable": false,
+          "via": null,
+          "answeredRoutes": [],
+          "quietRoutes": [
+            "Google News RSS"
+          ]
+        }
+      ]
+    },
+    {
+      "ipoSlug": "tmc-transformers-india",
+      "ipo_slug": "tmc-transformers-india",
+      "ipoName": "Tmc Transformers (India)",
+      "reachable": false,
+      "expertsChecked": 0,
+      "expertsTotal": 2,
+      "routes": [
+        {
+          "expert": "Anil Singhvi",
+          "reachable": false,
+          "via": null,
+          "answeredRoutes": [],
+          "quietRoutes": [
+            "Google News RSS"
+          ]
+        },
+        {
+          "expert": "Sandeep Jain",
+          "reachable": false,
+          "via": null,
+          "answeredRoutes": [],
+          "quietRoutes": [
+            "Google News RSS"
+          ]
+        }
+      ]
     }
   ],
   "source_status": [
@@ -1350,7 +1695,7 @@
     {
       "source": "singhvi",
       "ok": true,
-      "reason": "zeebiz search: HTTP 404 — route dropped after 3 in a row; Google News RSS: 1 match(es) from 2/4 responses; DuckDuckGo: responded, nothing in the result set — route dropped after 3 in a row",
+      "reason": "zeebiz search: HTTP 404 — route dropped after 3 in a row; Google News RSS: 1 match(es) from 3/7 responses; DuckDuckGo: responded, nothing in the result set — route dropped after 3 in a row",
       "routes": [
         {
           "route": "zeebiz search",
@@ -1362,11 +1707,11 @@
         },
         {
           "route": "Google News RSS",
-          "attempted": 4,
-          "answered": 2,
+          "attempted": 7,
+          "answered": 3,
           "hits": 1,
           "dropped": false,
-          "reason": "1 match(es) from 2/4 responses"
+          "reason": "1 match(es) from 3/7 responses"
         },
         {
           "route": "DuckDuckGo",
@@ -1381,7 +1726,7 @@
     {
       "source": "sandeep_jain",
       "ok": true,
-      "reason": "zeebiz search: HTTP 404 — route dropped after 3 in a row; Google News RSS: responded 2/4, no matching item; DuckDuckGo: responded, nothing in the result set — route dropped after 3 in a row",
+      "reason": "zeebiz search: HTTP 404 — route dropped after 3 in a row; Google News RSS: responded 3/7, no matching item; DuckDuckGo: responded, nothing in the result set — route dropped after 3 in a row",
       "routes": [
         {
           "route": "zeebiz search",
@@ -1393,11 +1738,11 @@
         },
         {
           "route": "Google News RSS",
-          "attempted": 4,
-          "answered": 2,
+          "attempted": 7,
+          "answered": 3,
           "hits": 0,
           "dropped": false,
-          "reason": "responded 2/4, no matching item"
+          "reason": "responded 3/7, no matching item"
         },
         {
           "route": "DuckDuckGo",
