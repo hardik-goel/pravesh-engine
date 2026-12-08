@@ -1365,5 +1365,35 @@
     "resolved": false,
     "correct": null,
     "flags": []
+  },
+  {
+    "ipo_slug": "incred-holdings",
+    "ipo_name": "InCred Holdings",
+    "segment": "MAINBOARD",
+    "verdict_key": "AVOID",
+    "score": 0.0,
+    "created_at": "2026-12-08T22:04:50.028076+00:00",
+    "listing_date": "2026-12-16",
+    "issue_price": 130.0,
+    "listing_price": null,
+    "listing_gain_pct": null,
+    "resolved": false,
+    "correct": null,
+    "flags": []
+  },
+  {
+    "ipo_slug": "veritas-finance",
+    "ipo_name": "Veritas Finance",
+    "segment": "MAINBOARD",
+    "verdict_key": "AVOID",
+    "score": 0.0,
+    "created_at": "2026-12-08T22:04:50.028133+00:00",
+    "listing_date": "2026-12-16",
+    "issue_price": 351.0,
+    "listing_price": null,
+    "listing_gain_pct": null,
+    "resolved": false,
+    "correct": null,
+    "flags": []
   }
 ]
