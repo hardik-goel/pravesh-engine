@@ -4,18 +4,18 @@
     "name": "Trinetra Pravesh",
     "tagline": "IPO intelligence — evidence first."
   },
-  "generated_at": "2026-12-10T20:49:30.196143+00:00",
-  "generated_at_market": "11 Dec 2026, 02:18 IST",
-  "generated_at_ist": "2026-12-11T02:18:36.159815+05:30",
+  "generated_at": "2026-12-11T03:51:24.333095+00:00",
+  "generated_at_market": "11 Dec 2026, 09:19 IST",
+  "generated_at_ist": "2026-12-11T09:19:40.986134+05:30",
   "run_date": "2026-12-11",
-  "slot": "morning",
-  "slot_label": "morning report",
-  "slot_headline": "11 Dec · 02:18 IST · morning report",
+  "slot": "afternoon",
+  "slot_label": "afternoon update",
+  "slot_headline": "11 Dec · 09:19 IST · afternoon update",
   "counts": {
     "open": 6,
     "closing_tomorrow": 2,
-    "upcoming": 0,
-    "watch": 6
+    "upcoming": 3,
+    "watch": 9
   },
   "ipos": [
     {
@@ -137,10 +137,19 @@
         ],
         "strongest_for": "only 0% is offer-for-sale, so most of the raise funds the business",
         "strongest_against": "bidding data has not been published yet, so demand is unproven",
-        "created_at": "2026-12-10T20:49:30.193921+00:00"
+        "created_at": "2026-12-11T03:51:24.329963+00:00"
       },
       "flags": [],
-      "delta": null
+      "delta": {
+        "ipo_slug": "monomark-engineering-india",
+        "since_label": "since this morning",
+        "baseline_slot": "morning",
+        "parts": [
+          "now closing"
+        ],
+        "is_new": false,
+        "line": "since this morning · now closing"
+      }
     },
     {
       "name": "Swara Baby Products",
@@ -238,10 +247,19 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-10T20:49:30.193994+00:00"
+        "created_at": "2026-12-11T03:51:24.330060+00:00"
       },
       "flags": [],
-      "delta": null
+      "delta": {
+        "ipo_slug": "swara-baby-products",
+        "since_label": "since this morning",
+        "baseline_slot": "morning",
+        "parts": [
+          "now closing"
+        ],
+        "is_new": false,
+        "line": "since this morning · now closing"
+      }
     },
     {
       "name": "Encube Ethicals",
@@ -339,20 +357,29 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-10T20:49:30.194014+00:00"
+        "created_at": "2026-12-11T03:51:24.330089+00:00"
       },
       "flags": [],
-      "delta": null
+      "delta": {
+        "ipo_slug": "encube-ethicals",
+        "since_label": "since this morning",
+        "baseline_slot": "morning",
+        "parts": [
+          "now closing"
+        ],
+        "is_new": false,
+        "line": "since this morning · now closing"
+      }
     },
     {
       "name": "Integris Medtech",
       "slug": "integris-medtech",
       "segment": "MAINBOARD",
-      "status": "LISTED",
+      "status": "CLOSED",
       "open_date": "2026-12-04",
       "close_date": "2026-12-08",
       "allotment_date": null,
-      "listing_date": "2026-12-11",
+      "listing_date": null,
       "price_band_low": 450.0,
       "price_band_high": 473.0,
       "price_band_label": "₹450–₹473",
@@ -463,20 +490,29 @@
         ],
         "strongest_for": "there is no strong positive signal on the table yet",
         "strongest_against": "bidding data has not been published yet, so demand is unproven",
-        "created_at": "2026-12-10T20:49:30.194107+00:00"
+        "created_at": "2026-12-11T03:51:24.330273+00:00"
       },
       "flags": [],
-      "delta": null
+      "delta": {
+        "ipo_slug": "integris-medtech",
+        "since_label": "since this morning",
+        "baseline_slot": "morning",
+        "parts": [
+          "now closing"
+        ],
+        "is_new": false,
+        "line": "since this morning · now closing"
+      }
     },
     {
       "name": "TMC Transformers (India)",
       "slug": "tmc-transformers-india",
       "segment": "MAINBOARD",
-      "status": "LISTED",
+      "status": "CLOSED",
       "open_date": "2026-12-04",
       "close_date": "2026-12-08",
       "allotment_date": null,
-      "listing_date": "2026-12-11",
+      "listing_date": null,
       "price_band_low": 611.0,
       "price_band_high": 642.0,
       "price_band_label": "₹611–₹642",
@@ -564,20 +600,29 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-10T20:49:30.194154+00:00"
+        "created_at": "2026-12-11T03:51:24.330350+00:00"
       },
       "flags": [],
-      "delta": null
+      "delta": {
+        "ipo_slug": "tmc-transformers-india",
+        "since_label": "since this morning",
+        "baseline_slot": "morning",
+        "parts": [
+          "now closing"
+        ],
+        "is_new": false,
+        "line": "since this morning · now closing"
+      }
     },
     {
       "name": "Travelstack Tech",
       "slug": "travelstack-tech",
       "segment": "MAINBOARD",
-      "status": "LISTED",
+      "status": "CLOSED",
       "open_date": "2026-12-04",
       "close_date": "2026-12-08",
       "allotment_date": null,
-      "listing_date": "2026-12-11",
+      "listing_date": null,
       "price_band_low": 166.0,
       "price_band_high": 175.0,
       "price_band_label": "₹166–₹175",
@@ -688,10 +733,19 @@
         ],
         "strongest_for": "there is no strong positive signal on the table yet",
         "strongest_against": "bidding data has not been published yet, so demand is unproven",
-        "created_at": "2026-12-10T20:49:30.194236+00:00"
+        "created_at": "2026-12-11T03:51:24.330499+00:00"
       },
       "flags": [],
-      "delta": null
+      "delta": {
+        "ipo_slug": "travelstack-tech",
+        "since_label": "since this morning",
+        "baseline_slot": "morning",
+        "parts": [
+          "now closing"
+        ],
+        "is_new": false,
+        "line": "since this morning · now closing"
+      }
     },
     {
       "name": "Gujarat Victory Forging",
@@ -801,10 +855,19 @@
         ],
         "strongest_for": "there is no strong positive signal on the table yet",
         "strongest_against": "the grey market premium is only 0%, so no listing pop is being priced in",
-        "created_at": "2026-12-10T20:49:30.194316+00:00"
+        "created_at": "2026-12-11T03:51:24.330635+00:00"
       },
       "flags": [],
-      "delta": null
+      "delta": {
+        "ipo_slug": "gujarat-victory-forging",
+        "since_label": "since this morning",
+        "baseline_slot": "morning",
+        "parts": [
+          "now closing"
+        ],
+        "is_new": false,
+        "line": "since this morning · now closing"
+      }
     },
     {
       "name": "Mehta Hitech Industries",
@@ -832,8 +895,8 @@
         "total": null,
         "updated_at": null
       },
-      "gmp": 23.0,
-      "gmp_pct": 9.58,
+      "gmp": 21.0,
+      "gmp_pct": 8.75,
       "gmp_source": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
       "detail_url": "https://www.chittorgarh.com/ipo/mehta-hitech-ipo/2833/",
       "exchange": "BSE, NSE",
@@ -865,7 +928,7 @@
           "source_name": "GMP signal",
           "stance": "NEUTRAL",
           "stance_label": "Neutral",
-          "rationale": "Indicative, unofficial grey-market premium: ₹23 premium (+9.6% of the upper band), per ipowatch.in.",
+          "rationale": "Indicative, unofficial grey-market premium: ₹21 premium (+8.8% of the upper band), per ipowatch.in.",
           "accuracy_pct": 84.6,
           "accuracy_n": 26,
           "accuracy_label": "85% (n=26)",
@@ -886,13 +949,13 @@
       ],
       "take": {
         "ipo_slug": "mehta-hitech-industries",
-        "score": 23.9,
+        "score": 21.9,
         "verdict_key": "AVOID",
         "verdict_label": "PRELIMINARY — AVOID",
         "verdict_emoji": "⚪",
         "verdict_color": "#9E2B25",
-        "paragraph": "The strongest argument for Mehta Hitech Industries is that the grey market is quoting a 10% premium (indicative and unofficial, but it is the only forward-looking price we get). Against it: bidding data has not been published yet, so demand is unproven. Bidding has not opened yet, so this is a preliminary read that will move once QIB and grey-market numbers land. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
-        "one_liner": "PRELIMINARY — AVOID (GMP +10%)",
+        "paragraph": "The strongest argument for Mehta Hitech Industries is that the grey market is quoting a 9% premium (indicative and unofficial, but it is the only forward-looking price we get). Against it: bidding data has not been published yet, so demand is unproven. Bidding has not opened yet, so this is a preliminary read that will move once QIB and grey-market numbers land. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
+        "one_liner": "PRELIMINARY — AVOID (GMP +9%)",
         "preliminary": true,
         "has_score": true,
         "flags": [],
@@ -900,24 +963,34 @@
           {
             "key": "gmp",
             "label": "Grey market premium",
-            "raw_value": 9.58,
-            "normalised": 0.2395,
+            "raw_value": 8.75,
+            "normalised": 0.2188,
             "base_weight": 25.0,
             "calibration_multiplier": 1.41,
             "effective_weight": 35.25,
-            "contribution": 23.95,
-            "note": "+9.6% vs 40% for full credit (indicative) · calibrated ×1.41 on 85% (n=26)"
+            "contribution": 21.88,
+            "note": "+8.8% vs 40% for full credit (indicative) · calibrated ×1.41 on 85% (n=26)"
           }
         ],
         "modifiers": [
           "PRELIMINARY — bidding data not published yet"
         ],
-        "strongest_for": "the grey market is quoting a 10% premium (indicative and unofficial, but it is the only forward-looking price we get)",
+        "strongest_for": "the grey market is quoting a 9% premium (indicative and unofficial, but it is the only forward-looking price we get)",
         "strongest_against": "bidding data has not been published yet, so demand is unproven",
-        "created_at": "2026-12-10T20:49:30.194435+00:00"
+        "created_at": "2026-12-11T03:51:24.330769+00:00"
       },
       "flags": [],
-      "delta": null
+      "delta": {
+        "ipo_slug": "mehta-hitech-industries",
+        "since_label": "since this morning",
+        "baseline_slot": "morning",
+        "parts": [
+          "now closing",
+          "GMP +9.6% → +8.8%"
+        ],
+        "is_new": false,
+        "line": "since this morning · now closing · GMP +9.6% → +8.8%"
+      }
     },
     {
       "name": "Milestone Gears",
@@ -1027,10 +1100,19 @@
         ],
         "strongest_for": "only 18% is offer-for-sale, so most of the raise funds the business",
         "strongest_against": "the grey market premium is only 0%, so no listing pop is being priced in",
-        "created_at": "2026-12-10T20:49:30.194511+00:00"
+        "created_at": "2026-12-11T03:51:24.330896+00:00"
       },
       "flags": [],
-      "delta": null
+      "delta": {
+        "ipo_slug": "milestone-gears",
+        "since_label": "since this morning",
+        "baseline_slot": "morning",
+        "parts": [
+          "now closing"
+        ],
+        "is_new": false,
+        "line": "since this morning · now closing"
+      }
     },
     {
       "name": "InCred Holdings",
@@ -1058,8 +1140,8 @@
         "total": 0.52,
         "updated_at": "NSE · INCRDFIN"
       },
-      "gmp": 2.0,
-      "gmp_pct": 1.54,
+      "gmp": 1.0,
+      "gmp_pct": 0.77,
       "gmp_source": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
       "detail_url": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/",
       "exchange": "BSE, NSE",
@@ -1091,7 +1173,7 @@
           "source_name": "GMP signal",
           "stance": "AVOID",
           "stance_label": "Avoid",
-          "rationale": "Indicative, unofficial grey-market premium: ₹2 premium (+1.5% of the upper band), per ipowatch.in.",
+          "rationale": "Indicative, unofficial grey-market premium: ₹1 premium (+0.8% of the upper band), per ipowatch.in.",
           "accuracy_pct": 84.6,
           "accuracy_n": 26,
           "accuracy_label": "85% (n=26)",
@@ -1112,13 +1194,13 @@
       ],
       "take": {
         "ipo_slug": "incred-holdings",
-        "score": 5.7,
+        "score": 4.9,
         "verdict_key": "AVOID",
         "verdict_label": "AVOID",
         "verdict_emoji": "🔴",
         "verdict_color": "#9E2B25",
         "paragraph": "The strongest argument for InCred Holdings is that there is no strong positive signal on the table yet. Against it: the QIB book is only 1.7x — institutions are not showing up, which is the single most reliable warning sign in this market. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
-        "one_liner": "AVOID (QIB 1.7x · total 0.5x · GMP +2%)",
+        "one_liner": "AVOID (QIB 1.7x · total 0.5x · GMP +1%)",
         "preliminary": false,
         "has_score": true,
         "flags": [],
@@ -1137,13 +1219,13 @@
           {
             "key": "gmp",
             "label": "Grey market premium",
-            "raw_value": 1.54,
-            "normalised": 0.0385,
+            "raw_value": 0.77,
+            "normalised": 0.0192,
             "base_weight": 25.0,
             "calibration_multiplier": 1.41,
             "effective_weight": 35.25,
-            "contribution": 1.51,
-            "note": "+1.5% vs 40% for full credit (indicative) · calibrated ×1.41 on 85% (n=26)"
+            "contribution": 0.75,
+            "note": "+0.8% vs 40% for full credit (indicative) · calibrated ×1.41 on 85% (n=26)"
           },
           {
             "key": "total_subscription",
@@ -1160,10 +1242,19 @@
         "modifiers": [],
         "strongest_for": "there is no strong positive signal on the table yet",
         "strongest_against": "the QIB book is only 1.7x — institutions are not showing up, which is the single most reliable warning sign in this market",
-        "created_at": "2026-12-10T20:49:30.194611+00:00"
+        "created_at": "2026-12-11T03:51:24.331054+00:00"
       },
       "flags": [],
-      "delta": null
+      "delta": {
+        "ipo_slug": "incred-holdings",
+        "since_label": "since this morning",
+        "baseline_slot": "morning",
+        "parts": [
+          "GMP +1.5% → +0.8%"
+        ],
+        "is_new": false,
+        "line": "since this morning · GMP +1.5% → +0.8%"
+      }
     },
     {
       "name": "Veritas Finance",
@@ -1293,7 +1384,7 @@
         "modifiers": [],
         "strongest_for": "only 24% is offer-for-sale, so most of the raise funds the business",
         "strongest_against": "the QIB book is only 0.3x — institutions are not showing up, which is the single most reliable warning sign in this market",
-        "created_at": "2026-12-10T20:49:30.194705+00:00"
+        "created_at": "2026-12-11T03:51:24.331239+00:00"
       },
       "flags": [],
       "delta": null
@@ -1415,7 +1506,7 @@
         "modifiers": [],
         "strongest_for": "only 30% is offer-for-sale, so most of the raise funds the business",
         "strongest_against": "the QIB book is only 0.0x — institutions are not showing up, which is the single most reliable warning sign in this market",
-        "created_at": "2026-12-10T20:49:30.194828+00:00"
+        "created_at": "2026-12-11T03:51:24.331377+00:00"
       },
       "flags": [],
       "delta": null
@@ -1537,7 +1628,7 @@
         "modifiers": [],
         "strongest_for": "there is no strong positive signal on the table yet",
         "strongest_against": "the QIB book is only 0.4x — institutions are not showing up, which is the single most reliable warning sign in this market",
-        "created_at": "2026-12-10T20:49:30.194943+00:00"
+        "created_at": "2026-12-11T03:51:24.331509+00:00"
       },
       "flags": [],
       "delta": null
@@ -1637,7 +1728,7 @@
         "modifiers": [],
         "strongest_for": "there is no strong positive signal on the table yet",
         "strongest_against": "nothing in the evidence stands out as a red flag, which is itself worth double-checking",
-        "created_at": "2026-12-10T20:49:30.195020+00:00"
+        "created_at": "2026-12-11T03:51:24.331617+00:00"
       },
       "flags": [],
       "delta": null
@@ -1726,10 +1817,284 @@
         "modifiers": [],
         "strongest_for": "only 0% is offer-for-sale, so most of the raise funds the business",
         "strongest_against": "nothing in the evidence stands out as a red flag, which is itself worth double-checking",
-        "created_at": "2026-12-10T20:49:30.195090+00:00"
+        "created_at": "2026-12-11T03:51:24.331723+00:00"
       },
       "flags": [],
       "delta": null
+    },
+    {
+      "name": "Sillverton Industries",
+      "slug": "sillverton-industries",
+      "segment": "MAINBOARD",
+      "status": "UPCOMING",
+      "open_date": "2026-12-16",
+      "close_date": "2026-12-18",
+      "allotment_date": null,
+      "listing_date": "2026-12-23",
+      "price_band_low": 68.0,
+      "price_band_high": 72.0,
+      "price_band_label": "₹68–₹72",
+      "lot_size": 208,
+      "min_investment": 14976.0,
+      "issue_size_cr": 59027777.0,
+      "fresh_issue_cr": 35527777.0,
+      "ofs_cr": 23500000.0,
+      "ofs_pct": 39.8,
+      "subscription": {
+        "qib": null,
+        "nii": null,
+        "retail": null,
+        "employee": null,
+        "total": null,
+        "updated_at": null
+      },
+      "gmp": null,
+      "gmp_pct": null,
+      "gmp_source": null,
+      "detail_url": "https://www.chittorgarh.com/ipo/sillverton-industries-ipo/2499/",
+      "exchange": "BSE, NSE",
+      "closing_tomorrow": false,
+      "evidence": [
+        {
+          "source_name": "Anil Singhvi",
+          "stance": "NO_VIEW",
+          "stance_label": "No view",
+          "rationale": "No Zee Business call found for this issue.",
+          "accuracy_pct": 77.8,
+          "accuracy_n": 9,
+          "accuracy_label": "78% (n=9)",
+          "url": null,
+          "is_synthetic": false
+        },
+        {
+          "source_name": "Sandeep Jain",
+          "stance": "NO_VIEW",
+          "stance_label": "No view",
+          "rationale": "No Zee Business call found for this issue.",
+          "accuracy_pct": null,
+          "accuracy_n": 0,
+          "accuracy_label": "insufficient history (n=0)",
+          "url": null,
+          "is_synthetic": false
+        }
+      ],
+      "take": {
+        "ipo_slug": "sillverton-industries",
+        "score": 0.0,
+        "verdict_key": "PRELIMINARY",
+        "verdict_label": "PRELIMINARY — no evidence yet",
+        "verdict_emoji": "⚪",
+        "verdict_color": "#6B6B63",
+        "paragraph": "Nothing has landed on Sillverton Industries yet — no bidding data, no grey-market print and no named analyst on record. There is no honest score to give here, so this is a placeholder, not a call. Check back once the book opens. Final call is yours.",
+        "one_liner": "PRELIMINARY — no evidence yet",
+        "preliminary": true,
+        "has_score": false,
+        "flags": [],
+        "components": [],
+        "modifiers": [
+          "No scorable input available"
+        ],
+        "strongest_for": "nothing yet",
+        "strongest_against": "no data of any kind has been published",
+        "created_at": "2026-12-11T03:51:24.331782+00:00"
+      },
+      "flags": [],
+      "delta": {
+        "ipo_slug": "sillverton-industries",
+        "since_label": "since this morning",
+        "baseline_slot": "morning",
+        "parts": [],
+        "is_new": true,
+        "line": "new since this morning"
+      }
+    },
+    {
+      "name": "Svatantra Microfin",
+      "slug": "svatantra-microfin",
+      "segment": "MAINBOARD",
+      "status": "UPCOMING",
+      "open_date": "2026-12-16",
+      "close_date": "2026-12-18",
+      "allotment_date": null,
+      "listing_date": "2026-12-23",
+      "price_band_low": 104.0,
+      "price_band_high": 110.0,
+      "price_band_label": "₹104–₹110",
+      "lot_size": 136,
+      "min_investment": 14960.0,
+      "issue_size_cr": 192382725.0,
+      "fresh_issue_cr": 124200909.0,
+      "ofs_cr": 68181816.0,
+      "ofs_pct": 35.4,
+      "subscription": {
+        "qib": null,
+        "nii": null,
+        "retail": null,
+        "employee": null,
+        "total": null,
+        "updated_at": null
+      },
+      "gmp": null,
+      "gmp_pct": null,
+      "gmp_source": null,
+      "detail_url": "https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/",
+      "exchange": "BSE, NSE",
+      "closing_tomorrow": false,
+      "evidence": [
+        {
+          "source_name": "Anil Singhvi",
+          "stance": "NO_VIEW",
+          "stance_label": "No view",
+          "rationale": "No Zee Business call found for this issue.",
+          "accuracy_pct": 77.8,
+          "accuracy_n": 9,
+          "accuracy_label": "78% (n=9)",
+          "url": null,
+          "is_synthetic": false
+        },
+        {
+          "source_name": "Sandeep Jain",
+          "stance": "NO_VIEW",
+          "stance_label": "No view",
+          "rationale": "No Zee Business call found for this issue.",
+          "accuracy_pct": null,
+          "accuracy_n": 0,
+          "accuracy_label": "insufficient history (n=0)",
+          "url": null,
+          "is_synthetic": false
+        }
+      ],
+      "take": {
+        "ipo_slug": "svatantra-microfin",
+        "score": 0.0,
+        "verdict_key": "PRELIMINARY",
+        "verdict_label": "PRELIMINARY — no evidence yet",
+        "verdict_emoji": "⚪",
+        "verdict_color": "#6B6B63",
+        "paragraph": "Nothing has landed on Svatantra Microfin yet — no bidding data, no grey-market print and no named analyst on record. There is no honest score to give here, so this is a placeholder, not a call. Check back once the book opens. Final call is yours.",
+        "one_liner": "PRELIMINARY — no evidence yet",
+        "preliminary": true,
+        "has_score": false,
+        "flags": [],
+        "components": [],
+        "modifiers": [
+          "No scorable input available"
+        ],
+        "strongest_for": "nothing yet",
+        "strongest_against": "no data of any kind has been published",
+        "created_at": "2026-12-11T03:51:24.331798+00:00"
+      },
+      "flags": [],
+      "delta": {
+        "ipo_slug": "svatantra-microfin",
+        "since_label": "since this morning",
+        "baseline_slot": "morning",
+        "parts": [],
+        "is_new": true,
+        "line": "new since this morning"
+      }
+    },
+    {
+      "name": "Appl Containers",
+      "slug": "appl-containers",
+      "segment": "MAINBOARD",
+      "status": "UPCOMING",
+      "open_date": "2026-12-17",
+      "close_date": "2026-12-21",
+      "allotment_date": null,
+      "listing_date": "2026-12-24",
+      "price_band_low": 774.0,
+      "price_band_high": 819.0,
+      "price_band_label": "₹774–₹819",
+      "lot_size": 18,
+      "min_investment": 14742.0,
+      "issue_size_cr": 3745000.0,
+      "fresh_issue_cr": 1230000.0,
+      "ofs_cr": 2515000.0,
+      "ofs_pct": 67.2,
+      "subscription": {
+        "qib": null,
+        "nii": null,
+        "retail": null,
+        "employee": null,
+        "total": null,
+        "updated_at": null
+      },
+      "gmp": null,
+      "gmp_pct": null,
+      "gmp_source": null,
+      "detail_url": "https://www.chittorgarh.com/ipo/appl-containers-ipo/2643/",
+      "exchange": "BSE, NSE",
+      "closing_tomorrow": false,
+      "evidence": [
+        {
+          "source_name": "Anil Singhvi",
+          "stance": "AVOID",
+          "stance_label": "Avoid",
+          "rationale": "Zee Business: “Lohia Corp IPO: Apply or avoid? Anil Singhvi shares his view - Zee Business”",
+          "accuracy_pct": 77.8,
+          "accuracy_n": 9,
+          "accuracy_label": "78% (n=9)",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb3c4cXpGaUZuSnEtQi1udURaNGVMdV9Ncm9vWnB3V21wcVYzSWJTcUhNcjdNYW1yaWM5X1owWGdBN2xDZnV6azF4WG1uSUZ2dW9ibzI5ZWpGVVVpNEFEajllSTZITlRIallHSWFwWEg5Z2RuYWFnN2MxUHQwamRHTmE5N3VTb2tieVF1clhvblh2Q3pvTVNEMGJmOGpQaFdhaEU4c0ZQaE8?oc=5",
+          "is_synthetic": false
+        },
+        {
+          "source_name": "Sandeep Jain",
+          "stance": "NO_VIEW",
+          "stance_label": "No view",
+          "rationale": "No Zee Business call found for this issue.",
+          "accuracy_pct": null,
+          "accuracy_n": 0,
+          "accuracy_label": "insufficient history (n=0)",
+          "url": null,
+          "is_synthetic": false
+        }
+      ],
+      "take": {
+        "ipo_slug": "appl-containers",
+        "score": 0.0,
+        "verdict_key": "AVOID",
+        "verdict_label": "PRELIMINARY — AVOID",
+        "verdict_emoji": "⚪",
+        "verdict_color": "#9E2B25",
+        "paragraph": "Read the red banner above first — Anil Singhvi, a source with a real track record, is against this one. The strongest argument for Appl Containers is that there is no strong positive signal on the table yet. Against it: Anil Singhvi has told viewers to avoid it (78% (n=9)). Bidding has not opened yet, so this is a preliminary read that will move once QIB and grey-market numbers land. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
+        "one_liner": "PRELIMINARY — AVOID (Singhvi: Avoid)",
+        "preliminary": true,
+        "has_score": true,
+        "flags": [
+          "⚠ Anil Singhvi says AVOID"
+        ],
+        "components": [
+          {
+            "key": "singhvi",
+            "label": "Anil Singhvi",
+            "raw_value": null,
+            "normalised": 0.0,
+            "base_weight": 7.5,
+            "calibration_multiplier": 1.0,
+            "effective_weight": 7.5,
+            "contribution": 0.0,
+            "note": "called it Avoid · uncalibrated (n=9 < 10)"
+          }
+        ],
+        "modifiers": [
+          "PRELIMINARY — bidding data not published yet"
+        ],
+        "strongest_for": "there is no strong positive signal on the table yet",
+        "strongest_against": "Anil Singhvi has told viewers to avoid it (78% (n=9))",
+        "created_at": "2026-12-11T03:51:24.331879+00:00"
+      },
+      "flags": [
+        "⚠ Anil Singhvi says AVOID"
+      ],
+      "delta": {
+        "ipo_slug": "appl-containers",
+        "since_label": "since this morning",
+        "baseline_slot": "morning",
+        "parts": [],
+        "is_new": true,
+        "line": "new since this morning"
+      }
     }
   ],
   "leaderboard": [
@@ -2308,22 +2673,40 @@
     "chittorgarh: listing performance table empty — check SELECTORS"
   ],
   "calendar_readable": true,
-  "expert_calls": [],
+  "expert_calls": [
+    {
+      "symbol": null,
+      "ipoSlug": "appl-containers",
+      "ipoName": "Appl Containers",
+      "segment": "MAINBOARD",
+      "expert": "Anil Singhvi",
+      "call": "avoid",
+      "stanceNormalised": "AVOID",
+      "target": null,
+      "stop": null,
+      "rationale": "Zee Business: “Lohia Corp IPO: Apply or avoid? Anil Singhvi shares his view - Zee Business”",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb3c4cXpGaUZuSnEtQi1udURaNGVMdV9Ncm9vWnB3V21wcVYzSWJTcUhNcjdNYW1yaWM5X1owWGdBN2xDZnV6azF4WG1uSUZ2dW9ibzI5ZWpGVVVpNEFEajllSTZITlRIallHSWFwWEg5Z2RuYWFnN2MxUHQwamRHTmE5N3VTb2tieVF1clhvblh2Q3pvTVNEMGJmOGpQaFdhaEU4c0ZQaE8?oc=5",
+      "seenAt": "2026-07-24T07:00:00+00:00",
+      "capturedAt": "2026-12-11T03:50:34.196263+00:00",
+      "source": "Zee Business",
+      "listingDate": "2026-12-24"
+    }
+  ],
   "expert_coverage": [
     {
       "expert": "Anil Singhvi",
-      "queried": 6,
-      "calls": 0,
-      "noView": 6,
-      "unreachable": 1,
+      "queried": 9,
+      "calls": 1,
+      "noView": 8,
+      "unreachable": 2,
       "droppedNoUrl": 0
     },
     {
       "expert": "Sandeep Jain",
-      "queried": 6,
+      "queried": 9,
       "calls": 0,
-      "noView": 6,
-      "unreachable": 3,
+      "noView": 9,
+      "unreachable": 6,
       "droppedNoUrl": 0
     }
   ],
@@ -2461,16 +2844,17 @@
       "ipo_slug": "atomberg-technologies",
       "ipoName": "Atomberg Technologies",
       "reachable": true,
-      "expertsChecked": 1,
+      "expertsChecked": 2,
       "expertsTotal": 2,
       "routes": [
         {
           "expert": "Anil Singhvi",
-          "reachable": false,
+          "reachable": true,
           "via": null,
-          "answeredRoutes": [],
+          "answeredRoutes": [
+            "Google News RSS"
+          ],
           "quietRoutes": [
-            "Google News RSS",
             "DuckDuckGo"
           ]
         },
@@ -2512,6 +2896,88 @@
           ]
         }
       ]
+    },
+    {
+      "ipoSlug": "sillverton-industries",
+      "ipo_slug": "sillverton-industries",
+      "ipoName": "Sillverton Industries",
+      "reachable": false,
+      "expertsChecked": 0,
+      "expertsTotal": 2,
+      "routes": [
+        {
+          "expert": "Anil Singhvi",
+          "reachable": false,
+          "via": null,
+          "answeredRoutes": [],
+          "quietRoutes": [
+            "Google News RSS"
+          ]
+        },
+        {
+          "expert": "Sandeep Jain",
+          "reachable": false,
+          "via": null,
+          "answeredRoutes": [],
+          "quietRoutes": [
+            "Google News RSS"
+          ]
+        }
+      ]
+    },
+    {
+      "ipoSlug": "svatantra-microfin",
+      "ipo_slug": "svatantra-microfin",
+      "ipoName": "Svatantra Microfin",
+      "reachable": false,
+      "expertsChecked": 0,
+      "expertsTotal": 2,
+      "routes": [
+        {
+          "expert": "Anil Singhvi",
+          "reachable": false,
+          "via": null,
+          "answeredRoutes": [],
+          "quietRoutes": [
+            "Google News RSS"
+          ]
+        },
+        {
+          "expert": "Sandeep Jain",
+          "reachable": false,
+          "via": null,
+          "answeredRoutes": [],
+          "quietRoutes": [
+            "Google News RSS"
+          ]
+        }
+      ]
+    },
+    {
+      "ipoSlug": "appl-containers",
+      "ipo_slug": "appl-containers",
+      "ipoName": "Appl Containers",
+      "reachable": true,
+      "expertsChecked": 1,
+      "expertsTotal": 2,
+      "routes": [
+        {
+          "expert": "Anil Singhvi",
+          "reachable": true,
+          "via": "Google News RSS",
+          "answeredRoutes": [
+            "Google News RSS"
+          ],
+          "quietRoutes": []
+        },
+        {
+          "expert": "Sandeep Jain",
+          "reachable": false,
+          "via": null,
+          "answeredRoutes": [],
+          "quietRoutes": []
+        }
+      ]
     }
   ],
   "source_status": [
@@ -2530,7 +2996,7 @@
     {
       "source": "singhvi",
       "ok": true,
-      "reason": "zeebiz search: HTTP 404 — route dropped after 3 in a row; Google News RSS: 3 match(es) from 5/6 responses; DuckDuckGo: responded, nothing in the result set — route dropped after 3 in a row",
+      "reason": "zeebiz search: HTTP 404 — route dropped after 3 in a row; Google News RSS: 4 match(es) from 7/9 responses; DuckDuckGo: responded, nothing in the result set — route dropped after 3 in a row",
       "routes": [
         {
           "route": "zeebiz search",
@@ -2542,11 +3008,11 @@
         },
         {
           "route": "Google News RSS",
-          "attempted": 6,
-          "answered": 5,
-          "hits": 3,
+          "attempted": 9,
+          "answered": 7,
+          "hits": 4,
           "dropped": false,
-          "reason": "3 match(es) from 5/6 responses"
+          "reason": "4 match(es) from 7/9 responses"
         },
         {
           "route": "DuckDuckGo",
@@ -2561,7 +3027,7 @@
     {
       "source": "sandeep_jain",
       "ok": true,
-      "reason": "zeebiz search: HTTP 404 — route dropped after 3 in a row; Google News RSS: responded 3/6, no matching item; DuckDuckGo: responded, nothing in the result set — route dropped after 3 in a row",
+      "reason": "zeebiz search: HTTP 404 — route dropped after 3 in a row; Google News RSS: responded 3/8, no matching item — route dropped after 3 in a row; DuckDuckGo: responded, nothing in the result set — route dropped after 3 in a row",
       "routes": [
         {
           "route": "zeebiz search",
@@ -2573,11 +3039,11 @@
         },
         {
           "route": "Google News RSS",
-          "attempted": 6,
+          "attempted": 8,
           "answered": 3,
           "hits": 0,
-          "dropped": false,
-          "reason": "responded 3/6, no matching item"
+          "dropped": true,
+          "reason": "responded 3/8, no matching item — route dropped after 3 in a row"
         },
         {
           "route": "DuckDuckGo",
