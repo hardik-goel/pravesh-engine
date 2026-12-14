@@ -1431,7 +1431,7 @@
     "ipo_name": "Atomberg Technologies",
     "segment": "MAINBOARD",
     "verdict_key": "RISKY",
-    "score": 40.2,
+    "score": 44.0,
     "created_at": "2026-12-10T20:49:30.195020+00:00",
     "listing_date": "2026-12-18",
     "issue_price": 127.0,
@@ -1439,14 +1439,16 @@
     "listing_gain_pct": null,
     "resolved": false,
     "correct": null,
-    "flags": []
+    "flags": [
+      "⚠ Anil Singhvi says AVOID"
+    ]
   },
   {
     "ipo_slug": "oravel-stays-oyo",
     "ipo_name": "Oravel Stays (OYO)",
     "segment": "MAINBOARD",
     "verdict_key": "AVOID",
-    "score": 4.7,
+    "score": 5.4,
     "created_at": "2026-12-10T20:49:30.195090+00:00",
     "listing_date": "2026-12-18",
     "issue_price": 13.0,
