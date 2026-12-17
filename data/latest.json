@@ -4,13 +4,13 @@
     "name": "Trinetra Pravesh",
     "tagline": "IPO intelligence — evidence first."
   },
-  "generated_at": "2026-12-16T20:03:05.837157+00:00",
-  "generated_at_market": "17 Dec 2026, 01:31 IST",
-  "generated_at_ist": "2026-12-17T01:31:28.451347+05:30",
+  "generated_at": "2026-12-17T11:50:21.962219+00:00",
+  "generated_at_market": "17 Dec 2026, 17:08 IST",
+  "generated_at_ist": "2026-12-17T17:08:32.468437+05:30",
   "run_date": "2026-12-17",
-  "slot": "afternoon",
-  "slot_label": "afternoon update",
-  "slot_headline": "17 Dec · 01:31 IST · afternoon update",
+  "slot": "morning",
+  "slot_label": "morning report",
+  "slot_headline": "17 Dec · 17:08 IST · morning report",
   "counts": {
     "open": 6,
     "closing_tomorrow": 2,
@@ -114,7 +114,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-16T20:03:05.834396+00:00"
+        "created_at": "2026-12-17T11:50:21.959378+00:00"
       },
       "flags": [],
       "delta": null
@@ -215,7 +215,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-16T20:03:05.834437+00:00"
+        "created_at": "2026-12-17T11:50:21.959410+00:00"
       },
       "flags": [],
       "delta": null
@@ -316,7 +316,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-16T20:03:05.834456+00:00"
+        "created_at": "2026-12-17T11:50:21.959420+00:00"
       },
       "flags": [],
       "delta": null
@@ -417,7 +417,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-16T20:03:05.834470+00:00"
+        "created_at": "2026-12-17T11:50:21.959428+00:00"
       },
       "flags": [],
       "delta": null
@@ -518,7 +518,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-16T20:03:05.834484+00:00"
+        "created_at": "2026-12-17T11:50:21.959436+00:00"
       },
       "flags": [],
       "delta": null
@@ -619,7 +619,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-16T20:03:05.834497+00:00"
+        "created_at": "2026-12-17T11:50:21.959442+00:00"
       },
       "flags": [],
       "delta": null
@@ -650,9 +650,9 @@
         "total": null,
         "updated_at": null
       },
-      "gmp": 56.0,
-      "gmp_pct": 44.1,
-      "gmp_source": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "gmp": null,
+      "gmp_pct": null,
+      "gmp_source": null,
       "detail_url": "https://www.chittorgarh.com/ipo/atomberg-technologies-ipo/3227/",
       "exchange": null,
       "closing_tomorrow": false,
@@ -704,30 +704,19 @@
       ],
       "take": {
         "ipo_slug": "atomberg-technologies",
-        "score": 82.5,
-        "verdict_key": "APPLY",
-        "verdict_label": "PRELIMINARY — APPLY",
+        "score": 0.0,
+        "verdict_key": "AVOID",
+        "verdict_label": "PRELIMINARY — AVOID",
         "verdict_emoji": "⚪",
-        "verdict_color": "#1E7A4B",
-        "paragraph": "Read the red banner above first — Anil Singhvi, a source with a real track record, is against this one. The strongest argument for Atomberg Technologies is that the grey market is quoting a 44% premium (indicative and unofficial, but it is the only forward-looking price we get). Against it: Anil Singhvi has told viewers to avoid it (78% (n=9)). Bidding has not opened yet, so this is a preliminary read that will move once QIB and grey-market numbers land. On balance the case for applying holds up, with that risk priced in rather than ignored. Final call is yours.",
-        "one_liner": "PRELIMINARY — APPLY (GMP +44% · Singhvi: Avoid)",
+        "verdict_color": "#9E2B25",
+        "paragraph": "Read the red banner above first — Anil Singhvi, a source with a real track record, is against this one. The strongest argument for Atomberg Technologies is that there is no strong positive signal on the table yet. Against it: Anil Singhvi has told viewers to avoid it (78% (n=9)). Bidding has not opened yet, so this is a preliminary read that will move once QIB and grey-market numbers land. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
+        "one_liner": "PRELIMINARY — AVOID (Singhvi: Avoid)",
         "preliminary": true,
         "has_score": true,
         "flags": [
           "⚠ Anil Singhvi says AVOID"
         ],
         "components": [
-          {
-            "key": "gmp",
-            "label": "Grey market premium",
-            "raw_value": 44.1,
-            "normalised": 1.0,
-            "base_weight": 25.0,
-            "calibration_multiplier": 1.41,
-            "effective_weight": 35.25,
-            "contribution": 82.46,
-            "note": "+44.1% vs 40% for full credit (indicative) · calibrated ×1.41 on 85% (n=26)"
-          },
           {
             "key": "singhvi",
             "label": "Anil Singhvi",
@@ -743,9 +732,9 @@
         "modifiers": [
           "PRELIMINARY — bidding data not published yet"
         ],
-        "strongest_for": "the grey market is quoting a 44% premium (indicative and unofficial, but it is the only forward-looking price we get)",
+        "strongest_for": "there is no strong positive signal on the table yet",
         "strongest_against": "Anil Singhvi has told viewers to avoid it (78% (n=9))",
-        "created_at": "2026-12-16T20:03:05.834618+00:00"
+        "created_at": "2026-12-17T11:50:21.959513+00:00"
       },
       "flags": [
         "⚠ Anil Singhvi says AVOID"
@@ -778,9 +767,9 @@
         "total": null,
         "updated_at": null
       },
-      "gmp": 0.3,
-      "gmp_pct": 2.3,
-      "gmp_source": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "gmp": null,
+      "gmp_pct": null,
+      "gmp_source": null,
       "detail_url": "https://www.chittorgarh.com/ipo/oyo-ipo/2843/",
       "exchange": null,
       "closing_tomorrow": false,
@@ -832,35 +821,23 @@
       ],
       "take": {
         "ipo_slug": "oravel-stays-oyo",
-        "score": 5.8,
-        "verdict_key": "AVOID",
-        "verdict_label": "PRELIMINARY — AVOID",
+        "score": 0.0,
+        "verdict_key": "PRELIMINARY",
+        "verdict_label": "PRELIMINARY — no evidence yet",
         "verdict_emoji": "⚪",
-        "verdict_color": "#9E2B25",
-        "paragraph": "The strongest argument for Oravel Stays (OYO) is that there is no strong positive signal on the table yet. Against it: the grey market premium is only 2%, so no listing pop is being priced in. Bidding has not opened yet, so this is a preliminary read that will move once QIB and grey-market numbers land. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
-        "one_liner": "PRELIMINARY — AVOID (GMP +2%)",
+        "verdict_color": "#6B6B63",
+        "paragraph": "Nothing has landed on Oravel Stays (OYO) yet — no bidding data, no grey-market print and no named analyst on record. There is no honest score to give here, so this is a placeholder, not a call. Check back once the book opens. Final call is yours.",
+        "one_liner": "PRELIMINARY — no evidence yet",
         "preliminary": true,
-        "has_score": true,
+        "has_score": false,
         "flags": [],
-        "components": [
-          {
-            "key": "gmp",
-            "label": "Grey market premium",
-            "raw_value": 2.3,
-            "normalised": 0.0575,
-            "base_weight": 25.0,
-            "calibration_multiplier": 1.41,
-            "effective_weight": 35.25,
-            "contribution": 5.75,
-            "note": "+2.3% vs 40% for full credit (indicative) · calibrated ×1.41 on 85% (n=26)"
-          }
-        ],
+        "components": [],
         "modifiers": [
-          "PRELIMINARY — bidding data not published yet"
+          "No scorable input available"
         ],
-        "strongest_for": "there is no strong positive signal on the table yet",
-        "strongest_against": "the grey market premium is only 2%, so no listing pop is being priced in",
-        "created_at": "2026-12-16T20:03:05.834759+00:00"
+        "strongest_for": "nothing yet",
+        "strongest_against": "no data of any kind has been published",
+        "created_at": "2026-12-17T11:50:21.959548+00:00"
       },
       "flags": [],
       "delta": null
@@ -884,29 +861,29 @@
       "ofs_cr": null,
       "ofs_pct": null,
       "subscription": {
-        "qib": 0.75,
-        "nii": 0.71,
-        "retail": 0.39,
+        "qib": 1.63,
+        "nii": 1.96,
+        "retail": 1.1,
         "employee": null,
-        "total": 0.9,
+        "total": 1.74,
         "updated_at": "NSE · SILLVERTON"
       },
-      "gmp": 10.0,
-      "gmp_pct": 13.9,
-      "gmp_source": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "gmp": null,
+      "gmp_pct": null,
+      "gmp_source": null,
       "detail_url": "https://www.chittorgarh.com/ipo/sillverton-industries-ipo/2499/",
       "exchange": null,
       "closing_tomorrow": true,
       "evidence": [
         {
           "source_name": "Anil Singhvi",
-          "stance": "NO_VIEW",
-          "stance_label": "No view",
-          "rationale": "No Zee Business call found for this issue.",
+          "stance": "APPLY",
+          "stance_label": "Subscribe",
+          "rationale": "Zee Business: “Sillverton Industries IPO Opens: Issue subscribed 19% so far; should you apply? Anil Singhvi shares his view - Zee Business”",
           "accuracy_pct": 77.8,
           "accuracy_n": 9,
           "accuracy_label": "78% (n=9)",
-          "url": null,
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdzNOMlloeTl2cnY1YlZQeGlndFRYY3lyUm1qNkxlRlRXbFJDMmsxSUlSejdNUV9zc2pKVlZSVjB0SHZPeDl1eVpMZy1paXNyTzh6MExhMmh0VGhIeXdEaFhUT3lmb0ZzbGtiUWJoZXY0VkJQQmQ2MlljdnQ2RS1ZWDFobEtySHpSbm9qR1lWM2FkQmxrRVZHSFR4Ykp3NGFpNGpUWEpFZkVJazA3cWxVQ19JcEFrVVJWOFlFcWNXaC1tOFpMenpsZktFMUNaY0NXZVlSREl5enNiTWlRNGhxbGM0bmVmdw?oc=5",
           "is_synthetic": false
         },
         {
@@ -935,7 +912,7 @@
           "source_name": "QIB signal",
           "stance": "AVOID",
           "stance_label": "Avoid",
-          "rationale": "QIB book at 0.75x · overall 0.90x; institutional demand below 3x — thin.",
+          "rationale": "QIB book at 1.63x · overall 1.74x; institutional demand below 3x — thin.",
           "accuracy_pct": 79.3,
           "accuracy_n": 29,
           "accuracy_label": "79% (n=29)",
@@ -945,13 +922,13 @@
       ],
       "take": {
         "ipo_slug": "sillverton-industries",
-        "score": 15.9,
+        "score": 18.9,
         "verdict_key": "AVOID",
         "verdict_label": "AVOID",
         "verdict_emoji": "🔴",
         "verdict_color": "#9E2B25",
-        "paragraph": "The strongest argument for Sillverton Industries is that the grey market is quoting a 14% premium (indicative and unofficial, but it is the only forward-looking price we get). Against it: the QIB book is only 0.8x — institutions are not showing up, which is the single most reliable warning sign in this market. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
-        "one_liner": "AVOID (QIB 0.8x · total 0.9x · GMP +14%)",
+        "paragraph": "The strongest argument for Sillverton Industries is that Anil Singhvi has called it subscribe (78% (n=9)). Against it: the QIB book is only 1.6x — institutions are not showing up, which is the single most reliable warning sign in this market. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
+        "one_liner": "AVOID (QIB 1.6x · total 1.7x · Singhvi: Subscribe)",
         "preliminary": false,
         "has_score": true,
         "flags": [],
@@ -959,41 +936,41 @@
           {
             "key": "qib",
             "label": "QIB subscription",
-            "raw_value": 0.75,
-            "normalised": 0.0375,
+            "raw_value": 1.63,
+            "normalised": 0.0815,
             "base_weight": 30.0,
             "calibration_multiplier": 1.322,
             "effective_weight": 39.66,
-            "contribution": 1.65,
-            "note": "0.75x vs 20x for full credit · calibrated ×1.32 on 79% (n=29)"
-          },
-          {
-            "key": "gmp",
-            "label": "Grey market premium",
-            "raw_value": 13.9,
-            "normalised": 0.3475,
-            "base_weight": 25.0,
-            "calibration_multiplier": 1.41,
-            "effective_weight": 35.25,
-            "contribution": 13.62,
-            "note": "+13.9% vs 40% for full credit (indicative) · calibrated ×1.41 on 85% (n=26)"
+            "contribution": 5.2,
+            "note": "1.63x vs 20x for full credit · calibrated ×1.32 on 79% (n=29)"
           },
           {
             "key": "total_subscription",
             "label": "Overall subscription",
-            "raw_value": 0.9,
-            "normalised": 0.036,
+            "raw_value": 1.74,
+            "normalised": 0.0696,
             "base_weight": 15.0,
             "calibration_multiplier": 1.0,
             "effective_weight": 15.0,
-            "contribution": 0.6,
-            "note": "0.90x overall · not calibrated"
+            "contribution": 1.68,
+            "note": "1.74x overall · not calibrated"
+          },
+          {
+            "key": "singhvi",
+            "label": "Anil Singhvi",
+            "raw_value": null,
+            "normalised": 1.0,
+            "base_weight": 7.5,
+            "calibration_multiplier": 1.0,
+            "effective_weight": 7.5,
+            "contribution": 12.07,
+            "note": "called it Subscribe · uncalibrated (n=9 < 10)"
           }
         ],
         "modifiers": [],
-        "strongest_for": "the grey market is quoting a 14% premium (indicative and unofficial, but it is the only forward-looking price we get)",
-        "strongest_against": "the QIB book is only 0.8x — institutions are not showing up, which is the single most reliable warning sign in this market",
-        "created_at": "2026-12-16T20:03:05.834937+00:00"
+        "strongest_for": "Anil Singhvi has called it subscribe (78% (n=9))",
+        "strongest_against": "the QIB book is only 1.6x — institutions are not showing up, which is the single most reliable warning sign in this market",
+        "created_at": "2026-12-17T11:50:21.959621+00:00"
       },
       "flags": [],
       "delta": null
@@ -1017,16 +994,16 @@
       "ofs_cr": null,
       "ofs_pct": null,
       "subscription": {
-        "qib": 0.28,
-        "nii": 0.06,
-        "retail": 0.07,
-        "employee": 0.21,
-        "total": 0.12,
+        "qib": 0.29,
+        "nii": 0.16,
+        "retail": 0.15,
+        "employee": 0.35,
+        "total": 0.18,
         "updated_at": "NSE · SVATANTRA"
       },
-      "gmp": 2.0,
-      "gmp_pct": 1.8,
-      "gmp_source": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "gmp": null,
+      "gmp_pct": null,
+      "gmp_source": null,
       "detail_url": "https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/",
       "exchange": null,
       "closing_tomorrow": true,
@@ -1035,11 +1012,11 @@
           "source_name": "Anil Singhvi",
           "stance": "NO_VIEW",
           "stance_label": "No view",
-          "rationale": "No Zee Business call found for this issue.",
+          "rationale": "IPO से मिलने वाले पैसों का इस्तेमाल कैसे करेगी Svatantra Microfin? देखिए Svatantra Microfin की Chairperson and Non-Executive Director Ananya Birla से अनिल…",
           "accuracy_pct": 77.8,
           "accuracy_n": 9,
           "accuracy_label": "78% (n=9)",
-          "url": null,
+          "url": "https://news.google.com/rss/articles/CBMijAVBVV95cUxQeS1JXzNEdjBmMDQxaW1PTUdCb3RjMHNnZG41ekMydFdmenJOQVNvWHJFVlV2ZkFIY2tZTFNYSTluSFFEcnZPS2dMaDI2aFZKM0FpQ0FqbS1PMXpjZzFKUzJLa1JfQ2ZOZUZmOFZ6OTZ3emF1OElnSkRFV09WMVNPa3dZV051aWNGcmQzRTFQNEtrZUc4UTRWbHhzX0pYMGZHRDhnYXVtTkNWTEdOa1N2cEwtZ2hka2FXTzcxVy1ILUVMdlh0eGR2emM1UHB5NXZOMjlUX05vb0FuenR2N0hQS01YdFE3ZTRrMGhlMHpybzVUOTRjbElYXzNldTNZTFZtRm1ha2dqZEw2Z3k0UjVZUktDeTIxLUNPT1o2WjRpTDVudk50ZGNGbjF5Zk1vTDA5ZGpQaXlWZ1FRdHk3VF9xa1JOUnk3TDdWRTNjOGVHb1hud3ZCazNWTFhTYng0QjhKMHZUNTVqV0twSFRmRURHanUtbVI4MV93MUtwaGVLREFhRjA4RVlYX1RURl9lSWlWWHZOZ2Frb0ZTZWRTVkhZX283VEtiNmh4ZThtaHZjeElCTDN2WTc3OGNWVWZFekZXVHR1NzdoN1pveUJCWDhtcFh3dEdVM0ZOOFpMaTcxMEdxN1NWYkJGbERRTUtnbUF3VjUwUjkxM2FMR2hTWm5IS3pUbFR1ZVR3RzhhRFc1bExSdTNwbkFvLTk1YWdvd0lCWVdXSEpzOUhndEdLcmtsQkd0R1VYS2NEQnZ1YUVneENzN3Q5YV9YbGw4MzVzYm5xTGxoRm9jU0c5YzlfWWsxZWNjWmVuOUlvV2Z0Q0ZaQm52ajcxLUZpcVluQWpBRFpSclA1b2NISkkyVTVq?oc=5",
           "is_synthetic": false
         },
         {
@@ -1068,7 +1045,7 @@
           "source_name": "QIB signal",
           "stance": "AVOID",
           "stance_label": "Avoid",
-          "rationale": "QIB book at 0.28x · overall 0.12x; institutional demand below 3x — thin.",
+          "rationale": "QIB book at 0.29x · overall 0.18x; institutional demand below 3x — thin.",
           "accuracy_pct": 79.3,
           "accuracy_n": 29,
           "accuracy_label": "79% (n=29)",
@@ -1078,13 +1055,13 @@
       ],
       "take": {
         "ipo_slug": "svatantra-microfin",
-        "score": 2.5,
+        "score": 1.2,
         "verdict_key": "AVOID",
         "verdict_label": "AVOID",
         "verdict_emoji": "🔴",
         "verdict_color": "#9E2B25",
         "paragraph": "The strongest argument for Svatantra Microfin is that there is no strong positive signal on the table yet. Against it: the QIB book is only 0.3x — institutions are not showing up, which is the single most reliable warning sign in this market. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
-        "one_liner": "AVOID (QIB 0.3x · total 0.1x · GMP +2%)",
+        "one_liner": "AVOID (QIB 0.3x · total 0.2x)",
         "preliminary": false,
         "has_score": true,
         "flags": [],
@@ -1092,41 +1069,30 @@
           {
             "key": "qib",
             "label": "QIB subscription",
-            "raw_value": 0.28,
-            "normalised": 0.014,
+            "raw_value": 0.29,
+            "normalised": 0.0145,
             "base_weight": 30.0,
             "calibration_multiplier": 1.322,
             "effective_weight": 39.66,
-            "contribution": 0.62,
-            "note": "0.28x vs 20x for full credit · calibrated ×1.32 on 79% (n=29)"
-          },
-          {
-            "key": "gmp",
-            "label": "Grey market premium",
-            "raw_value": 1.8,
-            "normalised": 0.045,
-            "base_weight": 25.0,
-            "calibration_multiplier": 1.41,
-            "effective_weight": 35.25,
-            "contribution": 1.76,
-            "note": "+1.8% vs 40% for full credit (indicative) · calibrated ×1.41 on 85% (n=26)"
+            "contribution": 1.05,
+            "note": "0.29x vs 20x for full credit · calibrated ×1.32 on 79% (n=29)"
           },
           {
             "key": "total_subscription",
             "label": "Overall subscription",
-            "raw_value": 0.12,
-            "normalised": 0.0048,
+            "raw_value": 0.18,
+            "normalised": 0.0072,
             "base_weight": 15.0,
             "calibration_multiplier": 1.0,
             "effective_weight": 15.0,
-            "contribution": 0.08,
-            "note": "0.12x overall · not calibrated"
+            "contribution": 0.2,
+            "note": "0.18x overall · not calibrated"
           }
         ],
         "modifiers": [],
         "strongest_for": "there is no strong positive signal on the table yet",
         "strongest_against": "the QIB book is only 0.3x — institutions are not showing up, which is the single most reliable warning sign in this market",
-        "created_at": "2026-12-16T20:03:05.835114+00:00"
+        "created_at": "2026-12-17T11:50:21.959685+00:00"
       },
       "flags": [],
       "delta": null
@@ -1150,16 +1116,16 @@
       "ofs_cr": null,
       "ofs_pct": null,
       "subscription": {
-        "qib": null,
-        "nii": null,
-        "retail": null,
+        "qib": 3.71,
+        "nii": 0.21,
+        "retail": 0.16,
         "employee": null,
-        "total": 0.0,
+        "total": 1.17,
         "updated_at": "NSE · APPLCONTNR"
       },
-      "gmp": 24.0,
-      "gmp_pct": 2.9,
-      "gmp_source": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "gmp": null,
+      "gmp_pct": null,
+      "gmp_source": null,
       "detail_url": "https://www.chittorgarh.com/ipo/appl-containers-ipo/2643/",
       "exchange": null,
       "closing_tomorrow": false,
@@ -1196,17 +1162,28 @@
           "accuracy_label": "85% (n=26)",
           "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
           "is_synthetic": true
+        },
+        {
+          "source_name": "QIB signal",
+          "stance": "NEUTRAL",
+          "stance_label": "Neutral",
+          "rationale": "QIB book at 3.71x · overall 1.17x; institutions are in but short of the 10x bar.",
+          "accuracy_pct": 79.3,
+          "accuracy_n": 29,
+          "accuracy_label": "79% (n=29)",
+          "url": "https://www.chittorgarh.com/ipo/appl-containers-ipo/2643/",
+          "is_synthetic": true
         }
       ],
       "take": {
         "ipo_slug": "appl-containers",
-        "score": 4.4,
+        "score": 13.0,
         "verdict_key": "AVOID",
         "verdict_label": "AVOID",
         "verdict_emoji": "🔴",
         "verdict_color": "#9E2B25",
         "paragraph": "Read the red banner above first — Anil Singhvi, a source with a real track record, is against this one. The strongest argument for Appl Containers is that there is no strong positive signal on the table yet. Against it: Anil Singhvi has told viewers to avoid it (78% (n=9)). That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
-        "one_liner": "AVOID (total 0.0x · GMP +3% · Singhvi: Avoid)",
+        "one_liner": "AVOID (QIB 3.7x · total 1.2x · Singhvi: Avoid)",
         "preliminary": false,
         "has_score": true,
         "flags": [
@@ -1214,26 +1191,26 @@
         ],
         "components": [
           {
-            "key": "gmp",
-            "label": "Grey market premium",
-            "raw_value": 2.9,
-            "normalised": 0.0725,
-            "base_weight": 25.0,
-            "calibration_multiplier": 1.41,
-            "effective_weight": 35.25,
-            "contribution": 4.43,
-            "note": "+2.9% vs 40% for full credit (indicative) · calibrated ×1.41 on 85% (n=26)"
+            "key": "qib",
+            "label": "QIB subscription",
+            "raw_value": 3.71,
+            "normalised": 0.1855,
+            "base_weight": 30.0,
+            "calibration_multiplier": 1.322,
+            "effective_weight": 39.66,
+            "contribution": 11.84,
+            "note": "3.71x vs 20x for full credit · calibrated ×1.32 on 79% (n=29)"
           },
           {
             "key": "total_subscription",
             "label": "Overall subscription",
-            "raw_value": 0.0,
-            "normalised": 0.0,
+            "raw_value": 1.17,
+            "normalised": 0.0468,
             "base_weight": 15.0,
             "calibration_multiplier": 1.0,
             "effective_weight": 15.0,
-            "contribution": 0.0,
-            "note": "0.00x overall · not calibrated"
+            "contribution": 1.13,
+            "note": "1.17x overall · not calibrated"
           },
           {
             "key": "singhvi",
@@ -1250,7 +1227,7 @@
         "modifiers": [],
         "strongest_for": "there is no strong positive signal on the table yet",
         "strongest_against": "Anil Singhvi has told viewers to avoid it (78% (n=9))",
-        "created_at": "2026-12-16T20:03:05.835265+00:00"
+        "created_at": "2026-12-17T11:50:21.959750+00:00"
       },
       "flags": [
         "⚠ Anil Singhvi says AVOID"
@@ -1276,16 +1253,16 @@
       "ofs_cr": null,
       "ofs_pct": null,
       "subscription": {
-        "qib": null,
-        "nii": null,
-        "retail": null,
+        "qib": 0.17,
+        "nii": 1.36,
+        "retail": 0.54,
         "employee": null,
-        "total": 0.0,
+        "total": 0.56,
         "updated_at": "NSE · CARLINDIA"
       },
-      "gmp": 101.0,
-      "gmp_pct": 23.8,
-      "gmp_source": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "gmp": null,
+      "gmp_pct": null,
+      "gmp_source": null,
       "detail_url": "https://www.chittorgarh.com/ipo/carlsberg-india-ipo/3190/",
       "exchange": null,
       "closing_tomorrow": false,
@@ -1322,48 +1299,59 @@
           "accuracy_label": "85% (n=26)",
           "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
           "is_synthetic": true
+        },
+        {
+          "source_name": "QIB signal",
+          "stance": "AVOID",
+          "stance_label": "Avoid",
+          "rationale": "QIB book at 0.17x · overall 0.56x; institutional demand below 3x — thin.",
+          "accuracy_pct": 79.3,
+          "accuracy_n": 29,
+          "accuracy_label": "79% (n=29)",
+          "url": "https://www.chittorgarh.com/ipo/carlsberg-india-ipo/3190/",
+          "is_synthetic": true
         }
       ],
       "take": {
         "ipo_slug": "carlsberg-india",
-        "score": 41.7,
-        "verdict_key": "RISKY",
-        "verdict_label": "RISKY — high risk appetite only",
-        "verdict_emoji": "🟡",
-        "verdict_color": "#9A7407",
-        "paragraph": "The strongest argument for Carlsberg India is that the grey market is quoting a 24% premium (indicative and unofficial, but it is the only forward-looking price we get). Against it: nothing in the evidence stands out as a red flag, which is itself worth double-checking. That is a thin case: worth a shot only if you carry genuine risk appetite and can sit on the position if listing disappoints. Final call is yours.",
-        "one_liner": "RISKY — high risk appetite only (total 0.0x · GMP +24%)",
+        "score": 1.2,
+        "verdict_key": "AVOID",
+        "verdict_label": "AVOID",
+        "verdict_emoji": "🔴",
+        "verdict_color": "#9E2B25",
+        "paragraph": "The strongest argument for Carlsberg India is that there is no strong positive signal on the table yet. Against it: the QIB book is only 0.2x — institutions are not showing up, which is the single most reliable warning sign in this market. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
+        "one_liner": "AVOID (QIB 0.2x · total 0.6x)",
         "preliminary": false,
         "has_score": true,
         "flags": [],
         "components": [
           {
-            "key": "gmp",
-            "label": "Grey market premium",
-            "raw_value": 23.8,
-            "normalised": 0.595,
-            "base_weight": 25.0,
-            "calibration_multiplier": 1.41,
-            "effective_weight": 35.25,
-            "contribution": 41.74,
-            "note": "+23.8% vs 40% for full credit (indicative) · calibrated ×1.41 on 85% (n=26)"
+            "key": "qib",
+            "label": "QIB subscription",
+            "raw_value": 0.17,
+            "normalised": 0.0085,
+            "base_weight": 30.0,
+            "calibration_multiplier": 1.322,
+            "effective_weight": 39.66,
+            "contribution": 0.62,
+            "note": "0.17x vs 20x for full credit · calibrated ×1.32 on 79% (n=29)"
           },
           {
             "key": "total_subscription",
             "label": "Overall subscription",
-            "raw_value": 0.0,
-            "normalised": 0.0,
+            "raw_value": 0.56,
+            "normalised": 0.0224,
             "base_weight": 15.0,
             "calibration_multiplier": 1.0,
             "effective_weight": 15.0,
-            "contribution": 0.0,
-            "note": "0.00x overall · not calibrated"
+            "contribution": 0.61,
+            "note": "0.56x overall · not calibrated"
           }
         ],
         "modifiers": [],
-        "strongest_for": "the grey market is quoting a 24% premium (indicative and unofficial, but it is the only forward-looking price we get)",
-        "strongest_against": "nothing in the evidence stands out as a red flag, which is itself worth double-checking",
-        "created_at": "2026-12-16T20:03:05.835406+00:00"
+        "strongest_for": "there is no strong positive signal on the table yet",
+        "strongest_against": "the QIB book is only 0.2x — institutions are not showing up, which is the single most reliable warning sign in this market",
+        "created_at": "2026-12-17T11:50:21.959804+00:00"
       },
       "flags": [],
       "delta": null
@@ -1387,16 +1375,16 @@
       "ofs_cr": null,
       "ofs_pct": null,
       "subscription": {
-        "qib": null,
-        "nii": null,
-        "retail": null,
+        "qib": 0.0,
+        "nii": 0.01,
+        "retail": 0.02,
         "employee": null,
-        "total": 0.0,
+        "total": 0.04,
         "updated_at": "NSE · HOTELPOLO"
       },
-      "gmp": 0.0,
-      "gmp_pct": 0.0,
-      "gmp_source": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "gmp": null,
+      "gmp_pct": null,
+      "gmp_source": null,
       "detail_url": "https://www.chittorgarh.com/ipo/hotel-polo-towers-ipo/2649/",
       "exchange": null,
       "closing_tomorrow": false,
@@ -1433,6 +1421,17 @@
           "accuracy_label": "85% (n=26)",
           "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
           "is_synthetic": true
+        },
+        {
+          "source_name": "QIB signal",
+          "stance": "AVOID",
+          "stance_label": "Avoid",
+          "rationale": "QIB book at 0.00x · overall 0.04x; institutional demand below 3x — thin.",
+          "accuracy_pct": 79.3,
+          "accuracy_n": 29,
+          "accuracy_label": "79% (n=29)",
+          "url": "https://www.chittorgarh.com/ipo/hotel-polo-towers-ipo/2649/",
+          "is_synthetic": true
         }
       ],
       "take": {
@@ -1442,39 +1441,39 @@
         "verdict_label": "AVOID",
         "verdict_emoji": "🔴",
         "verdict_color": "#9E2B25",
-        "paragraph": "The strongest argument for Hotel Polo Towers is that there is no strong positive signal on the table yet. Against it: the grey market premium is only 0%, so no listing pop is being priced in. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
-        "one_liner": "AVOID (total 0.0x · GMP +0%)",
+        "paragraph": "The strongest argument for Hotel Polo Towers is that there is no strong positive signal on the table yet. Against it: the QIB book is only 0.0x — institutions are not showing up, which is the single most reliable warning sign in this market. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
+        "one_liner": "AVOID (QIB 0.0x · total 0.0x)",
         "preliminary": false,
         "has_score": true,
         "flags": [],
         "components": [
           {
-            "key": "gmp",
-            "label": "Grey market premium",
+            "key": "qib",
+            "label": "QIB subscription",
             "raw_value": 0.0,
             "normalised": 0.0,
-            "base_weight": 25.0,
-            "calibration_multiplier": 1.41,
-            "effective_weight": 35.25,
+            "base_weight": 30.0,
+            "calibration_multiplier": 1.322,
+            "effective_weight": 39.66,
             "contribution": 0.0,
-            "note": "+0.0% vs 40% for full credit (indicative) · calibrated ×1.41 on 85% (n=26)"
+            "note": "0.00x vs 20x for full credit · calibrated ×1.32 on 79% (n=29)"
           },
           {
             "key": "total_subscription",
             "label": "Overall subscription",
-            "raw_value": 0.0,
-            "normalised": 0.0,
+            "raw_value": 0.04,
+            "normalised": 0.0016,
             "base_weight": 15.0,
             "calibration_multiplier": 1.0,
             "effective_weight": 15.0,
-            "contribution": 0.0,
-            "note": "0.00x overall · not calibrated"
+            "contribution": 0.04,
+            "note": "0.04x overall · not calibrated"
           }
         ],
         "modifiers": [],
         "strongest_for": "there is no strong positive signal on the table yet",
-        "strongest_against": "the grey market premium is only 0%, so no listing pop is being priced in",
-        "created_at": "2026-12-16T20:03:05.835543+00:00"
+        "strongest_against": "the QIB book is only 0.0x — institutions are not showing up, which is the single most reliable warning sign in this market",
+        "created_at": "2026-12-17T11:50:21.959857+00:00"
       },
       "flags": [],
       "delta": null
@@ -1498,16 +1497,16 @@
       "ofs_cr": null,
       "ofs_pct": null,
       "subscription": {
-        "qib": null,
-        "nii": null,
-        "retail": null,
+        "qib": 0.0,
+        "nii": 0.12,
+        "retail": 0.11,
         "employee": null,
-        "total": 0.0,
+        "total": 0.25,
         "updated_at": "NSE · UJINPHARMA"
       },
-      "gmp": 5.0,
-      "gmp_pct": 3.3,
-      "gmp_source": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "gmp": null,
+      "gmp_pct": null,
+      "gmp_source": null,
       "detail_url": "https://www.chittorgarh.com/ipo/ujin-pharma-ipo/3154/",
       "exchange": null,
       "closing_tomorrow": false,
@@ -1544,48 +1543,59 @@
           "accuracy_label": "85% (n=26)",
           "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
           "is_synthetic": true
+        },
+        {
+          "source_name": "QIB signal",
+          "stance": "AVOID",
+          "stance_label": "Avoid",
+          "rationale": "QIB book at 0.00x · overall 0.25x; institutional demand below 3x — thin.",
+          "accuracy_pct": 79.3,
+          "accuracy_n": 29,
+          "accuracy_label": "79% (n=29)",
+          "url": "https://www.chittorgarh.com/ipo/ujin-pharma-ipo/3154/",
+          "is_synthetic": true
         }
       ],
       "take": {
         "ipo_slug": "ujin-pharma",
-        "score": 5.8,
+        "score": 0.3,
         "verdict_key": "AVOID",
         "verdict_label": "AVOID",
         "verdict_emoji": "🔴",
         "verdict_color": "#9E2B25",
-        "paragraph": "The strongest argument for Ujin Pharma is that there is no strong positive signal on the table yet. Against it: the grey market premium is only 3%, so no listing pop is being priced in. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
-        "one_liner": "AVOID (total 0.0x · GMP +3%)",
+        "paragraph": "The strongest argument for Ujin Pharma is that there is no strong positive signal on the table yet. Against it: the QIB book is only 0.0x — institutions are not showing up, which is the single most reliable warning sign in this market. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
+        "one_liner": "AVOID (QIB 0.0x · total 0.2x)",
         "preliminary": false,
         "has_score": true,
         "flags": [],
         "components": [
           {
-            "key": "gmp",
-            "label": "Grey market premium",
-            "raw_value": 3.3,
-            "normalised": 0.0825,
-            "base_weight": 25.0,
-            "calibration_multiplier": 1.41,
-            "effective_weight": 35.25,
-            "contribution": 5.79,
-            "note": "+3.3% vs 40% for full credit (indicative) · calibrated ×1.41 on 85% (n=26)"
+            "key": "qib",
+            "label": "QIB subscription",
+            "raw_value": 0.0,
+            "normalised": 0.0,
+            "base_weight": 30.0,
+            "calibration_multiplier": 1.322,
+            "effective_weight": 39.66,
+            "contribution": 0.0,
+            "note": "0.00x vs 20x for full credit · calibrated ×1.32 on 79% (n=29)"
           },
           {
             "key": "total_subscription",
             "label": "Overall subscription",
-            "raw_value": 0.0,
-            "normalised": 0.0,
+            "raw_value": 0.25,
+            "normalised": 0.01,
             "base_weight": 15.0,
             "calibration_multiplier": 1.0,
             "effective_weight": 15.0,
-            "contribution": 0.0,
-            "note": "0.00x overall · not calibrated"
+            "contribution": 0.27,
+            "note": "0.25x overall · not calibrated"
           }
         ],
         "modifiers": [],
         "strongest_for": "there is no strong positive signal on the table yet",
-        "strongest_against": "the grey market premium is only 3%, so no listing pop is being priced in",
-        "created_at": "2026-12-16T20:03:05.835680+00:00"
+        "strongest_against": "the QIB book is only 0.0x — institutions are not showing up, which is the single most reliable warning sign in this market",
+        "created_at": "2026-12-17T11:50:21.959907+00:00"
       },
       "flags": [],
       "delta": null
@@ -1675,7 +1685,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-16T20:03:05.835748+00:00"
+        "created_at": "2026-12-17T11:50:21.959950+00:00"
       },
       "flags": [],
       "delta": null
@@ -1765,7 +1775,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-16T20:03:05.835769+00:00"
+        "created_at": "2026-12-17T11:50:21.959958+00:00"
       },
       "flags": [],
       "delta": null
@@ -1796,9 +1806,9 @@
         "total": null,
         "updated_at": null
       },
-      "gmp": 0.0,
+      "gmp": null,
       "gmp_pct": null,
-      "gmp_source": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "gmp_source": null,
       "detail_url": "https://www.chittorgarh.com/ipo/krishna-buildspace-ipo/2839/",
       "exchange": null,
       "closing_tomorrow": false,
@@ -1844,7 +1854,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-16T20:03:05.835783+00:00"
+        "created_at": "2026-12-17T11:50:21.959964+00:00"
       },
       "flags": [],
       "delta": null
@@ -1875,9 +1885,9 @@
         "total": null,
         "updated_at": null
       },
-      "gmp": 20.0,
-      "gmp_pct": 20.4,
-      "gmp_source": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "gmp": null,
+      "gmp_pct": null,
+      "gmp_source": null,
       "detail_url": "https://www.chittorgarh.com/ipo/sagar-defence-engineering-ipo/3233/",
       "exchange": null,
       "closing_tomorrow": false,
@@ -1918,35 +1928,23 @@
       ],
       "take": {
         "ipo_slug": "sagar-defence-engineering",
-        "score": 51.0,
-        "verdict_key": "LISTING_GAINS",
-        "verdict_label": "PRELIMINARY — LISTING GAINS ONLY",
+        "score": 0.0,
+        "verdict_key": "PRELIMINARY",
+        "verdict_label": "PRELIMINARY — no evidence yet",
         "verdict_emoji": "⚪",
-        "verdict_color": "#1F5F9E",
-        "paragraph": "The strongest argument for Sagar Defence Engineering is that the grey market is quoting a 20% premium (indicative and unofficial, but it is the only forward-looking price we get). Against it: bidding data has not been published yet, so demand is unproven. Bidding has not opened yet, so this is a preliminary read that will move once QIB and grey-market numbers land. That reads as a listing-day trade rather than something to hold — take the pop if it comes and reassess. Final call is yours.",
-        "one_liner": "PRELIMINARY — LISTING GAINS ONLY (GMP +20%)",
+        "verdict_color": "#6B6B63",
+        "paragraph": "Nothing has landed on Sagar Defence Engineering yet — no bidding data, no grey-market print and no named analyst on record. There is no honest score to give here, so this is a placeholder, not a call. Check back once the book opens. Final call is yours.",
+        "one_liner": "PRELIMINARY — no evidence yet",
         "preliminary": true,
-        "has_score": true,
+        "has_score": false,
         "flags": [],
-        "components": [
-          {
-            "key": "gmp",
-            "label": "Grey market premium",
-            "raw_value": 20.4,
-            "normalised": 0.51,
-            "base_weight": 25.0,
-            "calibration_multiplier": 1.41,
-            "effective_weight": 35.25,
-            "contribution": 51.0,
-            "note": "+20.4% vs 40% for full credit (indicative) · calibrated ×1.41 on 85% (n=26)"
-          }
-        ],
+        "components": [],
         "modifiers": [
-          "PRELIMINARY — bidding data not published yet"
+          "No scorable input available"
         ],
-        "strongest_for": "the grey market is quoting a 20% premium (indicative and unofficial, but it is the only forward-looking price we get)",
-        "strongest_against": "bidding data has not been published yet, so demand is unproven",
-        "created_at": "2026-12-16T20:03:05.835854+00:00"
+        "strongest_for": "nothing yet",
+        "strongest_against": "no data of any kind has been published",
+        "created_at": "2026-12-17T11:50:21.959968+00:00"
       },
       "flags": [],
       "delta": null
@@ -1977,9 +1975,9 @@
         "total": null,
         "updated_at": null
       },
-      "gmp": 0.0,
+      "gmp": null,
       "gmp_pct": null,
-      "gmp_source": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "gmp_source": null,
       "detail_url": "https://www.chittorgarh.com/ipo/supreet-chemicals-ipo/2598/",
       "exchange": null,
       "closing_tomorrow": false,
@@ -2025,7 +2023,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-16T20:03:05.835909+00:00"
+        "created_at": "2026-12-17T11:50:21.959973+00:00"
       },
       "flags": [],
       "delta": null
@@ -2595,7 +2593,6 @@
   "sources_ok": [
     "chittorgarh",
     "nse_subscription",
-    "gmp",
     "qib_signal",
     "singhvi",
     "sandeep_jain",
@@ -2604,7 +2601,10 @@
   "sources_failed": [
     "chittorgarh: no rows for sme — check SELECTORS",
     "ipowatch: listing table empty — check SELECTORS",
-    "chittorgarh: listing performance table empty — check SELECTORS"
+    "chittorgarh: listing performance table empty — check SELECTORS",
+    "gmp: gmp_primary returned no rows — check SELECTORS",
+    "gmp: gmp_fallback returned no rows — check SELECTORS",
+    "gmp: no GMP data from investorgain or ipowatch"
   ],
   "calendar_readable": true,
   "expert_calls": [
@@ -2624,15 +2624,32 @@
       "capturedAt": "2026-12-11T03:50:34.196263+00:00",
       "source": "Zee Business",
       "listingDate": null
+    },
+    {
+      "symbol": null,
+      "ipoSlug": "sillverton-industries",
+      "ipoName": "Sillverton Industries",
+      "segment": "MAINBOARD",
+      "expert": "Anil Singhvi",
+      "call": "subscribe",
+      "stanceNormalised": "APPLY",
+      "target": null,
+      "stop": null,
+      "rationale": "Zee Business: “Sillverton Industries IPO Opens: Issue subscribed 19% so far; should you apply? Anil Singhvi shares his view - Zee Business”",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdzNOMlloeTl2cnY1YlZQeGlndFRYY3lyUm1qNkxlRlRXbFJDMmsxSUlSejdNUV9zc2pKVlZSVjB0SHZPeDl1eVpMZy1paXNyTzh6MExhMmh0VGhIeXdEaFhUT3lmb0ZzbGtiUWJoZXY0VkJQQmQ2MlljdnQ2RS1ZWDFobEtySHpSbm9qR1lWM2FkQmxrRVZHSFR4Ykp3NGFpNGpUWEpFZkVJazA3cWxVQ19JcEFrVVJWOFlFcWNXaC1tOFpMenpsZktFMUNaY0NXZVlSREl5enNiTWlRNGhxbGM0bmVmdw?oc=5",
+      "seenAt": "2026-12-16T06:09:39+00:00",
+      "capturedAt": "2026-12-11T03:50:34.196263+00:00",
+      "source": "Zee Business",
+      "listingDate": null
     }
   ],
   "expert_coverage": [
     {
       "expert": "Anil Singhvi",
       "queried": 11,
-      "calls": 1,
-      "noView": 10,
-      "unreachable": 8,
+      "calls": 2,
+      "noView": 9,
+      "unreachable": 6,
       "droppedNoUrl": 0
     },
     {
@@ -2640,7 +2657,7 @@
       "queried": 11,
       "calls": 0,
       "noView": 11,
-      "unreachable": 5,
+      "unreachable": 4,
       "droppedNoUrl": 0
     }
   ],
@@ -2650,18 +2667,18 @@
       "ipo_slug": "sillverton-industries",
       "ipoName": "Sillverton Industries",
       "reachable": true,
-      "expertsChecked": 1,
+      "expertsChecked": 2,
       "expertsTotal": 2,
       "routes": [
         {
           "expert": "Anil Singhvi",
-          "reachable": false,
-          "via": null,
-          "answeredRoutes": [],
+          "reachable": true,
+          "via": "Google News RSS",
+          "answeredRoutes": [
+            "Google News RSS"
+          ],
           "quietRoutes": [
-            "zeebiz search",
-            "Google News RSS",
-            "DuckDuckGo"
+            "zeebiz search"
           ]
         },
         {
@@ -2688,24 +2705,23 @@
       "routes": [
         {
           "expert": "Anil Singhvi",
+          "reachable": true,
+          "via": "Google News RSS",
+          "answeredRoutes": [
+            "Google News RSS"
+          ],
+          "quietRoutes": [
+            "zeebiz search"
+          ]
+        },
+        {
+          "expert": "Sandeep Jain",
           "reachable": false,
           "via": null,
           "answeredRoutes": [],
           "quietRoutes": [
             "zeebiz search",
             "Google News RSS",
-            "DuckDuckGo"
-          ]
-        },
-        {
-          "expert": "Sandeep Jain",
-          "reachable": true,
-          "via": null,
-          "answeredRoutes": [
-            "Google News RSS"
-          ],
-          "quietRoutes": [
-            "zeebiz search",
             "DuckDuckGo"
           ]
         }
@@ -2749,7 +2765,7 @@
       "ipo_slug": "carlsberg-india",
       "ipoName": "Carlsberg India",
       "reachable": true,
-      "expertsChecked": 1,
+      "expertsChecked": 2,
       "expertsTotal": 2,
       "routes": [
         {
@@ -2763,12 +2779,12 @@
         },
         {
           "expert": "Sandeep Jain",
-          "reachable": false,
+          "reachable": true,
           "via": null,
-          "answeredRoutes": [],
-          "quietRoutes": [
+          "answeredRoutes": [
             "Google News RSS"
-          ]
+          ],
+          "quietRoutes": []
         }
       ]
     },
@@ -2806,8 +2822,8 @@
       "ipoSlug": "ujin-pharma",
       "ipo_slug": "ujin-pharma",
       "ipoName": "Ujin Pharma",
-      "reachable": false,
-      "expertsChecked": 0,
+      "reachable": true,
+      "expertsChecked": 1,
       "expertsTotal": 2,
       "routes": [
         {
@@ -2816,17 +2832,18 @@
           "via": null,
           "answeredRoutes": [],
           "quietRoutes": [
-            "Google News RSS"
+            "Google News RSS",
+            "DuckDuckGo"
           ]
         },
         {
           "expert": "Sandeep Jain",
-          "reachable": false,
+          "reachable": true,
           "via": null,
-          "answeredRoutes": [],
-          "quietRoutes": [
+          "answeredRoutes": [
             "Google News RSS"
-          ]
+          ],
+          "quietRoutes": []
         }
       ]
     },
@@ -2844,7 +2861,8 @@
           "via": null,
           "answeredRoutes": [],
           "quietRoutes": [
-            "Google News RSS"
+            "Google News RSS",
+            "DuckDuckGo"
           ]
         },
         {
@@ -2968,8 +2986,8 @@
   "source_status": [
     {
       "source": "gmp",
-      "ok": true,
-      "reason": "ok",
+      "ok": false,
+      "reason": "gmp: gmp_primary returned no rows — check SELECTORS; gmp: gmp_fallback returned no rows — check SELECTORS; gmp: no GMP data from investorgain or ipowatch",
       "routes": []
     },
     {
@@ -2981,7 +2999,7 @@
     {
       "source": "singhvi",
       "ok": true,
-      "reason": "zeebiz search: HTTP 404 — route dropped after 3 in a row; Google News RSS: 2 match(es) from 3/8 responses — route dropped after 3 in a row; DuckDuckGo: responded, nothing in the result set — route dropped after 3 in a row",
+      "reason": "zeebiz search: HTTP 403 — route dropped after 3 in a row; Google News RSS: 4 match(es) from 5/8 responses — route dropped after 3 in a row; DuckDuckGo: ConnectTimeout (html.duckduckgo.com) — route dropped after 3 in a row",
       "routes": [
         {
           "route": "zeebiz search",
@@ -2989,15 +3007,15 @@
           "answered": 0,
           "hits": 0,
           "dropped": true,
-          "reason": "HTTP 404 — route dropped after 3 in a row"
+          "reason": "HTTP 403 — route dropped after 3 in a row"
         },
         {
           "route": "Google News RSS",
           "attempted": 8,
-          "answered": 3,
-          "hits": 2,
+          "answered": 5,
+          "hits": 4,
           "dropped": true,
-          "reason": "2 match(es) from 3/8 responses — route dropped after 3 in a row"
+          "reason": "4 match(es) from 5/8 responses — route dropped after 3 in a row"
         },
         {
           "route": "DuckDuckGo",
@@ -3005,14 +3023,14 @@
           "answered": 0,
           "hits": 0,
           "dropped": true,
-          "reason": "responded, nothing in the result set — route dropped after 3 in a row"
+          "reason": "ConnectTimeout (html.duckduckgo.com) — route dropped after 3 in a row"
         }
       ]
     },
     {
       "source": "sandeep_jain",
       "ok": true,
-      "reason": "zeebiz search: HTTP 404 — route dropped after 3 in a row; Google News RSS: responded 6/11, no matching item — route dropped after 3 in a row; DuckDuckGo: responded, nothing in the result set — route dropped after 3 in a row",
+      "reason": "zeebiz search: HTTP 403 — route dropped after 3 in a row; Google News RSS: responded 7/11, no matching item — route dropped after 3 in a row; DuckDuckGo: ConnectTimeout (html.duckduckgo.com) — route dropped after 3 in a row",
       "routes": [
         {
           "route": "zeebiz search",
@@ -3020,15 +3038,15 @@
           "answered": 0,
           "hits": 0,
           "dropped": true,
-          "reason": "HTTP 404 — route dropped after 3 in a row"
+          "reason": "HTTP 403 — route dropped after 3 in a row"
         },
         {
           "route": "Google News RSS",
           "attempted": 11,
-          "answered": 6,
+          "answered": 7,
           "hits": 0,
           "dropped": true,
-          "reason": "responded 6/11, no matching item — route dropped after 3 in a row"
+          "reason": "responded 7/11, no matching item — route dropped after 3 in a row"
         },
         {
           "route": "DuckDuckGo",
@@ -3036,7 +3054,7 @@
           "answered": 0,
           "hits": 0,
           "dropped": true,
-          "reason": "responded, nothing in the result set — route dropped after 3 in a row"
+          "reason": "ConnectTimeout (html.duckduckgo.com) — route dropped after 3 in a row"
         }
       ]
     },
