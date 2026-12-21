@@ -1579,5 +1579,50 @@
     "resolved": false,
     "correct": null,
     "flags": []
+  },
+  {
+    "ipo_slug": "krishna-buildspace",
+    "ipo_name": "Krishna Buildspace",
+    "segment": "MAINBOARD",
+    "verdict_key": "AVOID",
+    "score": 0.0,
+    "created_at": "2026-12-21T19:57:22.557070+00:00",
+    "listing_date": null,
+    "issue_price": null,
+    "listing_price": null,
+    "listing_gain_pct": null,
+    "resolved": false,
+    "correct": null,
+    "flags": []
+  },
+  {
+    "ipo_slug": "sagar-defence-engineering",
+    "ipo_name": "Sagar Defence Engineering",
+    "segment": "MAINBOARD",
+    "verdict_key": "AVOID",
+    "score": 0.0,
+    "created_at": "2026-12-21T19:57:22.557145+00:00",
+    "listing_date": null,
+    "issue_price": null,
+    "listing_price": null,
+    "listing_gain_pct": null,
+    "resolved": false,
+    "correct": null,
+    "flags": []
+  },
+  {
+    "ipo_slug": "supreet-chemicals",
+    "ipo_name": "Supreet Chemicals",
+    "segment": "MAINBOARD",
+    "verdict_key": "AVOID",
+    "score": 0.0,
+    "created_at": "2026-12-21T19:57:22.557244+00:00",
+    "listing_date": null,
+    "issue_price": null,
+    "listing_price": null,
+    "listing_gain_pct": null,
+    "resolved": false,
+    "correct": null,
+    "flags": []
   }
 ]
