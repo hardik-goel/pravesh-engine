@@ -4,17 +4,17 @@
     "name": "Trinetra Pravesh",
     "tagline": "IPO intelligence — evidence first."
   },
-  "generated_at": "2026-12-21T19:57:22.558303+00:00",
-  "generated_at_market": "22 Dec 2026, 01:26 IST",
-  "generated_at_ist": "2026-12-22T01:26:26.559104+05:30",
+  "generated_at": "2026-12-22T12:39:16.276956+00:00",
+  "generated_at_market": "22 Dec 2026, 18:08 IST",
+  "generated_at_ist": "2026-12-22T18:08:07.742820+05:30",
   "run_date": "2026-12-22",
-  "slot": "afternoon",
-  "slot_label": "afternoon update",
-  "slot_headline": "22 Dec · 01:26 IST · afternoon update",
+  "slot": "morning",
+  "slot_label": "morning report",
+  "slot_headline": "22 Dec · 18:08 IST · morning report",
   "counts": {
     "open": 5,
     "closing_tomorrow": 2,
-    "upcoming": 1,
+    "upcoming": 3,
     "watch": 8
   },
   "ipos": [
@@ -128,7 +128,7 @@
         ],
         "strongest_for": "there is no strong positive signal on the table yet",
         "strongest_against": "Anil Singhvi has told viewers to avoid it (78% (n=9))",
-        "created_at": "2026-12-21T19:57:22.556595+00:00"
+        "created_at": "2026-12-22T12:39:16.275447+00:00"
       },
       "flags": [
         "⚠ Anil Singhvi says AVOID"
@@ -231,7 +231,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-21T19:57:22.556690+00:00"
+        "created_at": "2026-12-22T12:39:16.275589+00:00"
       },
       "flags": [],
       "delta": null
@@ -344,7 +344,7 @@
         ],
         "strongest_for": "Anil Singhvi has called it subscribe (78% (n=9))",
         "strongest_against": "bidding data has not been published yet, so demand is unproven",
-        "created_at": "2026-12-21T19:57:22.556745+00:00"
+        "created_at": "2026-12-22T12:39:16.275658+00:00"
       },
       "flags": [],
       "delta": null
@@ -445,7 +445,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-21T19:57:22.556790+00:00"
+        "created_at": "2026-12-22T12:39:16.275709+00:00"
       },
       "flags": [],
       "delta": null
@@ -560,7 +560,7 @@
         ],
         "strongest_for": "there is no strong positive signal on the table yet",
         "strongest_against": "Anil Singhvi has told viewers to avoid it (78% (n=9))",
-        "created_at": "2026-12-21T19:57:22.556831+00:00"
+        "created_at": "2026-12-22T12:39:16.275756+00:00"
       },
       "flags": [
         "⚠ Anil Singhvi says AVOID"
@@ -663,7 +663,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-21T19:57:22.556870+00:00"
+        "created_at": "2026-12-22T12:39:16.275795+00:00"
       },
       "flags": [],
       "delta": null
@@ -764,7 +764,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-21T19:57:22.556882+00:00"
+        "created_at": "2026-12-22T12:39:16.275806+00:00"
       },
       "flags": [],
       "delta": null
@@ -865,7 +865,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-21T19:57:22.556889+00:00"
+        "created_at": "2026-12-22T12:39:16.275815+00:00"
       },
       "flags": [],
       "delta": null
@@ -889,11 +889,11 @@
       "ofs_cr": null,
       "ofs_pct": null,
       "subscription": {
-        "qib": 0.05,
-        "nii": 32.81,
-        "retail": 6.96,
+        "qib": 129.28,
+        "nii": 71.28,
+        "retail": 14.94,
         "employee": null,
-        "total": 9.98,
+        "total": 61.91,
         "updated_at": "NSE · ANJALILAB"
       },
       "gmp": null,
@@ -938,9 +938,9 @@
         },
         {
           "source_name": "QIB signal",
-          "stance": "AVOID",
-          "stance_label": "Avoid",
-          "rationale": "QIB book at 0.05x · overall 9.98x; institutional demand below 3x — thin.",
+          "stance": "APPLY",
+          "stance_label": "Subscribe",
+          "rationale": "QIB book at 129.28x · overall 61.91x; institutional demand clears the 10x bar.",
           "accuracy_pct": 79.3,
           "accuracy_n": 29,
           "accuracy_label": "79% (n=29)",
@@ -950,13 +950,13 @@
       ],
       "take": {
         "ipo_slug": "anjali-labtech",
-        "score": 11.1,
-        "verdict_key": "AVOID",
-        "verdict_label": "AVOID",
-        "verdict_emoji": "🔴",
-        "verdict_color": "#9E2B25",
-        "paragraph": "The strongest argument for Anjali Labtech is that the book is 10.0x subscribed overall. Against it: the QIB book is only 0.1x — institutions are not showing up, which is the single most reliable warning sign in this market. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
-        "one_liner": "AVOID (QIB 0.1x · total 10.0x)",
+        "score": 100.0,
+        "verdict_key": "APPLY",
+        "verdict_label": "APPLY",
+        "verdict_emoji": "🟢",
+        "verdict_color": "#1E7A4B",
+        "paragraph": "The strongest argument for Anjali Labtech is that institutions have taken the QIB book to 129.3x, which is real money committing before listing. Against it: nothing in the evidence stands out as a red flag, which is itself worth double-checking. On balance the case for applying holds up, with that risk priced in rather than ignored. Final call is yours.",
+        "one_liner": "APPLY (QIB 129.3x · total 61.9x)",
         "preliminary": false,
         "has_score": true,
         "flags": [],
@@ -964,30 +964,30 @@
           {
             "key": "qib",
             "label": "QIB subscription",
-            "raw_value": 0.05,
-            "normalised": 0.0025,
+            "raw_value": 129.28,
+            "normalised": 1.0,
             "base_weight": 30.0,
             "calibration_multiplier": 1.322,
             "effective_weight": 39.66,
-            "contribution": 0.18,
-            "note": "0.05x vs 20x for full credit · calibrated ×1.32 on 79% (n=29)"
+            "contribution": 72.56,
+            "note": "129.28x vs 20x for full credit · calibrated ×1.32 on 79% (n=29)"
           },
           {
             "key": "total_subscription",
             "label": "Overall subscription",
-            "raw_value": 9.98,
-            "normalised": 0.3992,
+            "raw_value": 61.91,
+            "normalised": 1.0,
             "base_weight": 15.0,
             "calibration_multiplier": 1.0,
             "effective_weight": 15.0,
-            "contribution": 10.95,
-            "note": "9.98x overall · not calibrated"
+            "contribution": 27.44,
+            "note": "61.91x overall · not calibrated"
           }
         ],
         "modifiers": [],
-        "strongest_for": "the book is 10.0x subscribed overall",
-        "strongest_against": "the QIB book is only 0.1x — institutions are not showing up, which is the single most reliable warning sign in this market",
-        "created_at": "2026-12-21T19:57:22.556942+00:00"
+        "strongest_for": "institutions have taken the QIB book to 129.3x, which is real money committing before listing",
+        "strongest_against": "nothing in the evidence stands out as a red flag, which is itself worth double-checking",
+        "created_at": "2026-12-22T12:39:16.275877+00:00"
       },
       "flags": [],
       "delta": null
@@ -1015,7 +1015,7 @@
         "nii": null,
         "retail": null,
         "employee": null,
-        "total": 0.07,
+        "total": 0.55,
         "updated_at": "NSE · NDRINVIT"
       },
       "gmp": null,
@@ -1061,13 +1061,13 @@
       ],
       "take": {
         "ipo_slug": "ndr-invit-trust",
-        "score": 0.3,
+        "score": 2.2,
         "verdict_key": "AVOID",
         "verdict_label": "AVOID",
         "verdict_emoji": "🔴",
         "verdict_color": "#9E2B25",
         "paragraph": "The strongest argument for NDR InvIT Trust is that there is no strong positive signal on the table yet. Against it: nothing in the evidence stands out as a red flag, which is itself worth double-checking. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
-        "one_liner": "AVOID (total 0.1x)",
+        "one_liner": "AVOID (total 0.6x)",
         "preliminary": false,
         "has_score": true,
         "flags": [],
@@ -1075,19 +1075,19 @@
           {
             "key": "total_subscription",
             "label": "Overall subscription",
-            "raw_value": 0.07,
-            "normalised": 0.0028,
+            "raw_value": 0.55,
+            "normalised": 0.022,
             "base_weight": 15.0,
             "calibration_multiplier": 1.0,
             "effective_weight": 15.0,
-            "contribution": 0.28,
-            "note": "0.07x overall · not calibrated"
+            "contribution": 2.2,
+            "note": "0.55x overall · not calibrated"
           }
         ],
         "modifiers": [],
         "strongest_for": "there is no strong positive signal on the table yet",
         "strongest_against": "nothing in the evidence stands out as a red flag, which is itself worth double-checking",
-        "created_at": "2026-12-21T19:57:22.557006+00:00"
+        "created_at": "2026-12-22T12:39:16.275949+00:00"
       },
       "flags": [],
       "delta": null
@@ -1111,11 +1111,11 @@
       "ofs_cr": null,
       "ofs_pct": null,
       "subscription": {
-        "qib": null,
-        "nii": null,
-        "retail": null,
+        "qib": 0.28,
+        "nii": 0.09,
+        "retail": 0.34,
         "employee": null,
-        "total": 0.0,
+        "total": 0.28,
         "updated_at": "NSE · KBUILD"
       },
       "gmp": null,
@@ -1146,37 +1146,59 @@
           "accuracy_label": "insufficient history (n=0)",
           "url": null,
           "is_synthetic": false
+        },
+        {
+          "source_name": "QIB signal",
+          "stance": "AVOID",
+          "stance_label": "Avoid",
+          "rationale": "QIB book at 0.28x · overall 0.28x; institutional demand below 3x — thin.",
+          "accuracy_pct": 79.3,
+          "accuracy_n": 29,
+          "accuracy_label": "79% (n=29)",
+          "url": "https://www.chittorgarh.com/ipo/krishna-buildspace-ipo/2839/",
+          "is_synthetic": true
         }
       ],
       "take": {
         "ipo_slug": "krishna-buildspace",
-        "score": 0.0,
+        "score": 1.3,
         "verdict_key": "AVOID",
         "verdict_label": "AVOID",
         "verdict_emoji": "🔴",
         "verdict_color": "#9E2B25",
-        "paragraph": "The strongest argument for Krishna Buildspace is that there is no strong positive signal on the table yet. Against it: nothing in the evidence stands out as a red flag, which is itself worth double-checking. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
-        "one_liner": "AVOID (total 0.0x)",
+        "paragraph": "The strongest argument for Krishna Buildspace is that there is no strong positive signal on the table yet. Against it: the QIB book is only 0.3x — institutions are not showing up, which is the single most reliable warning sign in this market. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
+        "one_liner": "AVOID (QIB 0.3x · total 0.3x)",
         "preliminary": false,
         "has_score": true,
         "flags": [],
         "components": [
           {
+            "key": "qib",
+            "label": "QIB subscription",
+            "raw_value": 0.28,
+            "normalised": 0.014,
+            "base_weight": 30.0,
+            "calibration_multiplier": 1.322,
+            "effective_weight": 39.66,
+            "contribution": 1.02,
+            "note": "0.28x vs 20x for full credit · calibrated ×1.32 on 79% (n=29)"
+          },
+          {
             "key": "total_subscription",
             "label": "Overall subscription",
-            "raw_value": 0.0,
-            "normalised": 0.0,
+            "raw_value": 0.28,
+            "normalised": 0.0112,
             "base_weight": 15.0,
             "calibration_multiplier": 1.0,
             "effective_weight": 15.0,
-            "contribution": 0.0,
-            "note": "0.00x overall · not calibrated"
+            "contribution": 0.31,
+            "note": "0.28x overall · not calibrated"
           }
         ],
         "modifiers": [],
         "strongest_for": "there is no strong positive signal on the table yet",
-        "strongest_against": "nothing in the evidence stands out as a red flag, which is itself worth double-checking",
-        "created_at": "2026-12-21T19:57:22.557070+00:00"
+        "strongest_against": "the QIB book is only 0.3x — institutions are not showing up, which is the single most reliable warning sign in this market",
+        "created_at": "2026-12-22T12:39:16.276030+00:00"
       },
       "flags": [],
       "delta": null
@@ -1200,11 +1222,11 @@
       "ofs_cr": null,
       "ofs_pct": null,
       "subscription": {
-        "qib": null,
-        "nii": null,
-        "retail": null,
-        "employee": null,
-        "total": 0.0,
+        "qib": 0.0,
+        "nii": 0.09,
+        "retail": 0.23,
+        "employee": 0.74,
+        "total": 0.06,
         "updated_at": "NSE · SDE"
       },
       "gmp": null,
@@ -1246,37 +1268,59 @@
           "accuracy_label": "85% (n=26)",
           "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
           "is_synthetic": true
+        },
+        {
+          "source_name": "QIB signal",
+          "stance": "AVOID",
+          "stance_label": "Avoid",
+          "rationale": "QIB book at 0.00x · overall 0.06x; institutional demand below 3x — thin.",
+          "accuracy_pct": 79.3,
+          "accuracy_n": 29,
+          "accuracy_label": "79% (n=29)",
+          "url": "https://www.chittorgarh.com/ipo/sagar-defence-engineering-ipo/3233/",
+          "is_synthetic": true
         }
       ],
       "take": {
         "ipo_slug": "sagar-defence-engineering",
-        "score": 0.0,
+        "score": 0.1,
         "verdict_key": "AVOID",
         "verdict_label": "AVOID",
         "verdict_emoji": "🔴",
         "verdict_color": "#9E2B25",
-        "paragraph": "The strongest argument for Sagar Defence Engineering is that there is no strong positive signal on the table yet. Against it: nothing in the evidence stands out as a red flag, which is itself worth double-checking. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
-        "one_liner": "AVOID (total 0.0x)",
+        "paragraph": "The strongest argument for Sagar Defence Engineering is that there is no strong positive signal on the table yet. Against it: the QIB book is only 0.0x — institutions are not showing up, which is the single most reliable warning sign in this market. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
+        "one_liner": "AVOID (QIB 0.0x · total 0.1x)",
         "preliminary": false,
         "has_score": true,
         "flags": [],
         "components": [
           {
-            "key": "total_subscription",
-            "label": "Overall subscription",
+            "key": "qib",
+            "label": "QIB subscription",
             "raw_value": 0.0,
             "normalised": 0.0,
+            "base_weight": 30.0,
+            "calibration_multiplier": 1.322,
+            "effective_weight": 39.66,
+            "contribution": 0.0,
+            "note": "0.00x vs 20x for full credit · calibrated ×1.32 on 79% (n=29)"
+          },
+          {
+            "key": "total_subscription",
+            "label": "Overall subscription",
+            "raw_value": 0.06,
+            "normalised": 0.0024,
             "base_weight": 15.0,
             "calibration_multiplier": 1.0,
             "effective_weight": 15.0,
-            "contribution": 0.0,
-            "note": "0.00x overall · not calibrated"
+            "contribution": 0.07,
+            "note": "0.06x overall · not calibrated"
           }
         ],
         "modifiers": [],
         "strongest_for": "there is no strong positive signal on the table yet",
-        "strongest_against": "nothing in the evidence stands out as a red flag, which is itself worth double-checking",
-        "created_at": "2026-12-21T19:57:22.557145+00:00"
+        "strongest_against": "the QIB book is only 0.0x — institutions are not showing up, which is the single most reliable warning sign in this market",
+        "created_at": "2026-12-22T12:39:16.276102+00:00"
       },
       "flags": [],
       "delta": null
@@ -1300,11 +1344,11 @@
       "ofs_cr": null,
       "ofs_pct": null,
       "subscription": {
-        "qib": null,
-        "nii": null,
-        "retail": null,
+        "qib": 0.64,
+        "nii": 0.23,
+        "retail": 0.27,
         "employee": null,
-        "total": 0.0,
+        "total": 0.42,
         "updated_at": "NSE · SUPREET"
       },
       "gmp": null,
@@ -1335,37 +1379,217 @@
           "accuracy_label": "insufficient history (n=0)",
           "url": null,
           "is_synthetic": false
+        },
+        {
+          "source_name": "QIB signal",
+          "stance": "AVOID",
+          "stance_label": "Avoid",
+          "rationale": "QIB book at 0.64x · overall 0.42x; institutional demand below 3x — thin.",
+          "accuracy_pct": 79.3,
+          "accuracy_n": 29,
+          "accuracy_label": "79% (n=29)",
+          "url": "https://www.chittorgarh.com/ipo/supreet-chemicals-ipo/2598/",
+          "is_synthetic": true
         }
       ],
       "take": {
         "ipo_slug": "supreet-chemicals",
-        "score": 0.0,
+        "score": 2.8,
         "verdict_key": "AVOID",
         "verdict_label": "AVOID",
         "verdict_emoji": "🔴",
         "verdict_color": "#9E2B25",
-        "paragraph": "The strongest argument for Supreet Chemicals is that there is no strong positive signal on the table yet. Against it: nothing in the evidence stands out as a red flag, which is itself worth double-checking. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
-        "one_liner": "AVOID (total 0.0x)",
+        "paragraph": "The strongest argument for Supreet Chemicals is that there is no strong positive signal on the table yet. Against it: the QIB book is only 0.6x — institutions are not showing up, which is the single most reliable warning sign in this market. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
+        "one_liner": "AVOID (QIB 0.6x · total 0.4x)",
         "preliminary": false,
         "has_score": true,
         "flags": [],
         "components": [
           {
+            "key": "qib",
+            "label": "QIB subscription",
+            "raw_value": 0.64,
+            "normalised": 0.032,
+            "base_weight": 30.0,
+            "calibration_multiplier": 1.322,
+            "effective_weight": 39.66,
+            "contribution": 2.32,
+            "note": "0.64x vs 20x for full credit · calibrated ×1.32 on 79% (n=29)"
+          },
+          {
             "key": "total_subscription",
             "label": "Overall subscription",
-            "raw_value": 0.0,
-            "normalised": 0.0,
+            "raw_value": 0.42,
+            "normalised": 0.0168,
             "base_weight": 15.0,
             "calibration_multiplier": 1.0,
             "effective_weight": 15.0,
-            "contribution": 0.0,
-            "note": "0.00x overall · not calibrated"
+            "contribution": 0.46,
+            "note": "0.42x overall · not calibrated"
           }
         ],
         "modifiers": [],
         "strongest_for": "there is no strong positive signal on the table yet",
-        "strongest_against": "nothing in the evidence stands out as a red flag, which is itself worth double-checking",
-        "created_at": "2026-12-21T19:57:22.557244+00:00"
+        "strongest_against": "the QIB book is only 0.6x — institutions are not showing up, which is the single most reliable warning sign in this market",
+        "created_at": "2026-12-22T12:39:16.276200+00:00"
+      },
+      "flags": [],
+      "delta": null
+    },
+    {
+      "name": "Oswal Cables",
+      "slug": "oswal-cables",
+      "segment": "MAINBOARD",
+      "status": "UPCOMING",
+      "open_date": "2026-12-28",
+      "close_date": "2026-12-30",
+      "allotment_date": null,
+      "listing_date": null,
+      "price_band_low": null,
+      "price_band_high": null,
+      "price_band_label": "—",
+      "lot_size": null,
+      "min_investment": null,
+      "issue_size_cr": null,
+      "fresh_issue_cr": null,
+      "ofs_cr": null,
+      "ofs_pct": null,
+      "subscription": {
+        "qib": null,
+        "nii": null,
+        "retail": null,
+        "employee": null,
+        "total": null,
+        "updated_at": null
+      },
+      "gmp": null,
+      "gmp_pct": null,
+      "gmp_source": null,
+      "detail_url": "https://www.chittorgarh.com/ipo/oswal-cables-ipo/2677/",
+      "exchange": null,
+      "closing_tomorrow": false,
+      "evidence": [
+        {
+          "source_name": "Anil Singhvi",
+          "stance": "NO_VIEW",
+          "stance_label": "No view",
+          "rationale": "No Zee Business call found for this issue.",
+          "accuracy_pct": 77.8,
+          "accuracy_n": 9,
+          "accuracy_label": "78% (n=9)",
+          "url": null,
+          "is_synthetic": false
+        },
+        {
+          "source_name": "Sandeep Jain",
+          "stance": "NO_VIEW",
+          "stance_label": "No view",
+          "rationale": "No Zee Business call found for this issue.",
+          "accuracy_pct": null,
+          "accuracy_n": 0,
+          "accuracy_label": "insufficient history (n=0)",
+          "url": null,
+          "is_synthetic": false
+        }
+      ],
+      "take": {
+        "ipo_slug": "oswal-cables",
+        "score": 0.0,
+        "verdict_key": "PRELIMINARY",
+        "verdict_label": "PRELIMINARY — no evidence yet",
+        "verdict_emoji": "⚪",
+        "verdict_color": "#6B6B63",
+        "paragraph": "Nothing has landed on Oswal Cables yet — no bidding data, no grey-market print and no named analyst on record. There is no honest score to give here, so this is a placeholder, not a call. Check back once the book opens. Final call is yours.",
+        "one_liner": "PRELIMINARY — no evidence yet",
+        "preliminary": true,
+        "has_score": false,
+        "flags": [],
+        "components": [],
+        "modifiers": [
+          "No scorable input available"
+        ],
+        "strongest_for": "nothing yet",
+        "strongest_against": "no data of any kind has been published",
+        "created_at": "2026-12-22T12:39:16.276237+00:00"
+      },
+      "flags": [],
+      "delta": null
+    },
+    {
+      "name": "Shriram Food Industry",
+      "slug": "shriram-food-industry",
+      "segment": "MAINBOARD",
+      "status": "UPCOMING",
+      "open_date": "2026-12-28",
+      "close_date": "2026-12-30",
+      "allotment_date": null,
+      "listing_date": null,
+      "price_band_low": null,
+      "price_band_high": null,
+      "price_band_label": "—",
+      "lot_size": null,
+      "min_investment": null,
+      "issue_size_cr": null,
+      "fresh_issue_cr": null,
+      "ofs_cr": null,
+      "ofs_pct": null,
+      "subscription": {
+        "qib": null,
+        "nii": null,
+        "retail": null,
+        "employee": null,
+        "total": null,
+        "updated_at": null
+      },
+      "gmp": null,
+      "gmp_pct": null,
+      "gmp_source": null,
+      "detail_url": "https://www.chittorgarh.com/ipo/shriram-food-industry-ipo/2613/",
+      "exchange": null,
+      "closing_tomorrow": false,
+      "evidence": [
+        {
+          "source_name": "Anil Singhvi",
+          "stance": "NO_VIEW",
+          "stance_label": "No view",
+          "rationale": "No Zee Business call found for this issue.",
+          "accuracy_pct": 77.8,
+          "accuracy_n": 9,
+          "accuracy_label": "78% (n=9)",
+          "url": null,
+          "is_synthetic": false
+        },
+        {
+          "source_name": "Sandeep Jain",
+          "stance": "NO_VIEW",
+          "stance_label": "No view",
+          "rationale": "No Zee Business call found for this issue.",
+          "accuracy_pct": null,
+          "accuracy_n": 0,
+          "accuracy_label": "insufficient history (n=0)",
+          "url": null,
+          "is_synthetic": false
+        }
+      ],
+      "take": {
+        "ipo_slug": "shriram-food-industry",
+        "score": 0.0,
+        "verdict_key": "PRELIMINARY",
+        "verdict_label": "PRELIMINARY — no evidence yet",
+        "verdict_emoji": "⚪",
+        "verdict_color": "#6B6B63",
+        "paragraph": "Nothing has landed on Shriram Food Industry yet — no bidding data, no grey-market print and no named analyst on record. There is no honest score to give here, so this is a placeholder, not a call. Check back once the book opens. Final call is yours.",
+        "one_liner": "PRELIMINARY — no evidence yet",
+        "preliminary": true,
+        "has_score": false,
+        "flags": [],
+        "components": [],
+        "modifiers": [
+          "No scorable input available"
+        ],
+        "strongest_for": "nothing yet",
+        "strongest_against": "no data of any kind has been published",
+        "created_at": "2026-12-22T12:39:16.276247+00:00"
       },
       "flags": [],
       "delta": null
@@ -1444,7 +1668,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-21T19:57:22.557283+00:00"
+        "created_at": "2026-12-22T12:39:16.276256+00:00"
       },
       "flags": [],
       "delta": null
@@ -2032,18 +2256,18 @@
   "expert_coverage": [
     {
       "expert": "Anil Singhvi",
-      "queried": 6,
+      "queried": 8,
       "calls": 0,
-      "noView": 6,
-      "unreachable": 5,
+      "noView": 8,
+      "unreachable": 7,
       "droppedNoUrl": 0
     },
     {
       "expert": "Sandeep Jain",
-      "queried": 6,
+      "queried": 8,
       "calls": 0,
-      "noView": 6,
-      "unreachable": 4,
+      "noView": 8,
+      "unreachable": 6,
       "droppedNoUrl": 0
     }
   ],
@@ -2198,6 +2422,54 @@
           "quietRoutes": [
             "Google News RSS"
           ]
+        }
+      ]
+    },
+    {
+      "ipoSlug": "oswal-cables",
+      "ipo_slug": "oswal-cables",
+      "ipoName": "Oswal Cables",
+      "reachable": false,
+      "expertsChecked": 0,
+      "expertsTotal": 2,
+      "routes": [
+        {
+          "expert": "Anil Singhvi",
+          "reachable": false,
+          "via": null,
+          "answeredRoutes": [],
+          "quietRoutes": []
+        },
+        {
+          "expert": "Sandeep Jain",
+          "reachable": false,
+          "via": null,
+          "answeredRoutes": [],
+          "quietRoutes": []
+        }
+      ]
+    },
+    {
+      "ipoSlug": "shriram-food-industry",
+      "ipo_slug": "shriram-food-industry",
+      "ipoName": "Shriram Food Industry",
+      "reachable": false,
+      "expertsChecked": 0,
+      "expertsTotal": 2,
+      "routes": [
+        {
+          "expert": "Anil Singhvi",
+          "reachable": false,
+          "via": null,
+          "answeredRoutes": [],
+          "quietRoutes": []
+        },
+        {
+          "expert": "Sandeep Jain",
+          "reachable": false,
+          "via": null,
+          "answeredRoutes": [],
+          "quietRoutes": []
         }
       ]
     },
