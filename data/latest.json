@@ -4,13 +4,13 @@
     "name": "Trinetra Pravesh",
     "tagline": "IPO intelligence — evidence first."
   },
-  "generated_at": "2026-12-23T12:15:34.015913+00:00",
-  "generated_at_market": "23 Dec 2026, 17:44 IST",
-  "generated_at_ist": "2026-12-23T17:44:34.411884+05:30",
-  "run_date": "2026-12-23",
+  "generated_at": "2026-12-24T12:23:50.362304+00:00",
+  "generated_at_market": "24 Dec 2026, 17:52 IST",
+  "generated_at_ist": "2026-12-24T17:52:56.523296+05:30",
+  "run_date": "2026-12-24",
   "slot": "morning",
   "slot_label": "morning report",
-  "slot_headline": "23 Dec · 17:44 IST · morning report",
+  "slot_headline": "24 Dec · 17:52 IST · morning report",
   "counts": {
     "open": 3,
     "closing_tomorrow": 3,
@@ -27,9 +27,9 @@
       "close_date": "2026-12-18",
       "allotment_date": null,
       "listing_date": null,
-      "price_band_low": null,
-      "price_band_high": null,
-      "price_band_label": "—",
+      "price_band_low": 72.0,
+      "price_band_high": 72.0,
+      "price_band_label": "₹72",
       "lot_size": null,
       "min_investment": null,
       "issue_size_cr": null,
@@ -126,7 +126,7 @@
         ],
         "strongest_for": "Anil Singhvi has called it subscribe (78% (n=9))",
         "strongest_against": "bidding data has not been published yet, so demand is unproven",
-        "created_at": "2026-12-23T12:15:34.014323+00:00"
+        "created_at": "2026-12-24T12:23:50.361301+00:00"
       },
       "flags": [],
       "delta": null
@@ -140,9 +140,9 @@
       "close_date": "2026-12-18",
       "allotment_date": null,
       "listing_date": null,
-      "price_band_low": null,
-      "price_band_high": null,
-      "price_band_label": "—",
+      "price_band_low": 110.0,
+      "price_band_high": 110.0,
+      "price_band_label": "₹110",
       "lot_size": null,
       "min_investment": null,
       "issue_size_cr": null,
@@ -227,7 +227,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-23T12:15:34.014405+00:00"
+        "created_at": "2026-12-24T12:23:50.361365+00:00"
       },
       "flags": [],
       "delta": null
@@ -342,7 +342,7 @@
         ],
         "strongest_for": "there is no strong positive signal on the table yet",
         "strongest_against": "Anil Singhvi has told viewers to avoid it (78% (n=9))",
-        "created_at": "2026-12-23T12:15:34.014472+00:00"
+        "created_at": "2026-12-24T12:23:50.361420+00:00"
       },
       "flags": [
         "⚠ Anil Singhvi says AVOID"
@@ -445,7 +445,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-23T12:15:34.014550+00:00"
+        "created_at": "2026-12-24T12:23:50.361461+00:00"
       },
       "flags": [],
       "delta": null
@@ -546,7 +546,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-23T12:15:34.014568+00:00"
+        "created_at": "2026-12-24T12:23:50.361472+00:00"
       },
       "flags": [],
       "delta": null
@@ -647,7 +647,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-23T12:15:34.014577+00:00"
+        "created_at": "2026-12-24T12:23:50.361480+00:00"
       },
       "flags": [],
       "delta": null
@@ -748,7 +748,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-23T12:15:34.014586+00:00"
+        "created_at": "2026-12-24T12:23:50.361488+00:00"
       },
       "flags": [],
       "delta": null
@@ -838,7 +838,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-23T12:15:34.014594+00:00"
+        "created_at": "2026-12-24T12:23:50.361495+00:00"
       },
       "flags": [],
       "delta": null
@@ -862,12 +862,12 @@
       "ofs_cr": null,
       "ofs_pct": null,
       "subscription": {
-        "qib": 0.54,
-        "nii": 0.5,
-        "retail": 0.74,
+        "qib": null,
+        "nii": null,
+        "retail": null,
         "employee": null,
-        "total": 0.6,
-        "updated_at": "NSE · KBUILD"
+        "total": null,
+        "updated_at": null
       },
       "gmp": null,
       "gmp_pct": null,
@@ -912,44 +912,23 @@
       ],
       "take": {
         "ipo_slug": "krishna-buildspace",
-        "score": 2.6,
-        "verdict_key": "AVOID",
-        "verdict_label": "AVOID",
-        "verdict_emoji": "🔴",
-        "verdict_color": "#9E2B25",
-        "paragraph": "The strongest argument for Krishna Buildspace is that there is no strong positive signal on the table yet. Against it: the QIB book is only 0.5x — institutions are not showing up, which is the single most reliable warning sign in this market. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
-        "one_liner": "AVOID (QIB 0.5x · total 0.6x)",
-        "preliminary": false,
-        "has_score": true,
+        "score": 0.0,
+        "verdict_key": "PRELIMINARY",
+        "verdict_label": "PRELIMINARY — no evidence yet",
+        "verdict_emoji": "⚪",
+        "verdict_color": "#6B6B63",
+        "paragraph": "Nothing has landed on Krishna Buildspace yet — no bidding data, no grey-market print and no named analyst on record. There is no honest score to give here, so this is a placeholder, not a call. Check back once the book opens. Final call is yours.",
+        "one_liner": "PRELIMINARY — no evidence yet",
+        "preliminary": true,
+        "has_score": false,
         "flags": [],
-        "components": [
-          {
-            "key": "qib",
-            "label": "QIB subscription",
-            "raw_value": 0.54,
-            "normalised": 0.027,
-            "base_weight": 30.0,
-            "calibration_multiplier": 1.322,
-            "effective_weight": 39.66,
-            "contribution": 1.96,
-            "note": "0.54x vs 20x for full credit · calibrated ×1.32 on 79% (n=29)"
-          },
-          {
-            "key": "total_subscription",
-            "label": "Overall subscription",
-            "raw_value": 0.6,
-            "normalised": 0.024,
-            "base_weight": 15.0,
-            "calibration_multiplier": 1.0,
-            "effective_weight": 15.0,
-            "contribution": 0.66,
-            "note": "0.60x overall · not calibrated"
-          }
+        "components": [],
+        "modifiers": [
+          "No scorable input available"
         ],
-        "modifiers": [],
-        "strongest_for": "there is no strong positive signal on the table yet",
-        "strongest_against": "the QIB book is only 0.5x — institutions are not showing up, which is the single most reliable warning sign in this market",
-        "created_at": "2026-12-23T12:15:34.014657+00:00"
+        "strongest_for": "nothing yet",
+        "strongest_against": "no data of any kind has been published",
+        "created_at": "2026-12-24T12:23:50.361502+00:00"
       },
       "flags": [],
       "delta": null
@@ -973,12 +952,12 @@
       "ofs_cr": null,
       "ofs_pct": null,
       "subscription": {
-        "qib": 0.0,
-        "nii": 0.25,
-        "retail": 0.55,
-        "employee": 1.06,
-        "total": 0.15,
-        "updated_at": "NSE · SDE"
+        "qib": null,
+        "nii": null,
+        "retail": null,
+        "employee": null,
+        "total": null,
+        "updated_at": null
       },
       "gmp": null,
       "gmp_pct": null,
@@ -1034,39 +1013,17 @@
       ],
       "take": {
         "ipo_slug": "sagar-defence-engineering",
-        "score": 12.2,
-        "verdict_key": "AVOID",
-        "verdict_label": "AVOID",
-        "verdict_emoji": "🔴",
-        "verdict_color": "#9E2B25",
-        "paragraph": "The strongest argument for Sagar Defence Engineering is that Anil Singhvi has called it subscribe (78% (n=9)). Against it: the QIB book is only 0.0x — institutions are not showing up, which is the single most reliable warning sign in this market. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
-        "one_liner": "AVOID (QIB 0.0x · total 0.1x · Singhvi: Subscribe)",
-        "preliminary": false,
+        "score": 100.0,
+        "verdict_key": "APPLY",
+        "verdict_label": "PRELIMINARY — APPLY",
+        "verdict_emoji": "⚪",
+        "verdict_color": "#1E7A4B",
+        "paragraph": "The strongest argument for Sagar Defence Engineering is that Anil Singhvi has called it subscribe (78% (n=9)). Against it: bidding data has not been published yet, so demand is unproven. Bidding has not opened yet, so this is a preliminary read that will move once QIB and grey-market numbers land. On balance the case for applying holds up, with that risk priced in rather than ignored. Final call is yours.",
+        "one_liner": "PRELIMINARY — APPLY (Singhvi: Subscribe)",
+        "preliminary": true,
         "has_score": true,
         "flags": [],
         "components": [
-          {
-            "key": "qib",
-            "label": "QIB subscription",
-            "raw_value": 0.0,
-            "normalised": 0.0,
-            "base_weight": 30.0,
-            "calibration_multiplier": 1.322,
-            "effective_weight": 39.66,
-            "contribution": 0.0,
-            "note": "0.00x vs 20x for full credit · calibrated ×1.32 on 79% (n=29)"
-          },
-          {
-            "key": "total_subscription",
-            "label": "Overall subscription",
-            "raw_value": 0.15,
-            "normalised": 0.006,
-            "base_weight": 15.0,
-            "calibration_multiplier": 1.0,
-            "effective_weight": 15.0,
-            "contribution": 0.14,
-            "note": "0.15x overall · not calibrated"
-          },
           {
             "key": "singhvi",
             "label": "Anil Singhvi",
@@ -1075,14 +1032,16 @@
             "base_weight": 7.5,
             "calibration_multiplier": 1.0,
             "effective_weight": 7.5,
-            "contribution": 12.07,
+            "contribution": 100.0,
             "note": "called it Subscribe · uncalibrated (n=9 < 10)"
           }
         ],
-        "modifiers": [],
+        "modifiers": [
+          "PRELIMINARY — bidding data not published yet"
+        ],
         "strongest_for": "Anil Singhvi has called it subscribe (78% (n=9))",
-        "strongest_against": "the QIB book is only 0.0x — institutions are not showing up, which is the single most reliable warning sign in this market",
-        "created_at": "2026-12-23T12:15:34.014774+00:00"
+        "strongest_against": "bidding data has not been published yet, so demand is unproven",
+        "created_at": "2026-12-24T12:23:50.361542+00:00"
       },
       "flags": [],
       "delta": null
@@ -1106,12 +1065,12 @@
       "ofs_cr": null,
       "ofs_pct": null,
       "subscription": {
-        "qib": 1.0,
-        "nii": 1.73,
-        "retail": 1.0,
+        "qib": null,
+        "nii": null,
+        "retail": null,
         "employee": null,
-        "total": 1.43,
-        "updated_at": "NSE · SUPREET"
+        "total": null,
+        "updated_at": null
       },
       "gmp": null,
       "gmp_pct": null,
@@ -1156,44 +1115,23 @@
       ],
       "take": {
         "ipo_slug": "supreet-chemicals",
-        "score": 5.2,
-        "verdict_key": "AVOID",
-        "verdict_label": "AVOID",
-        "verdict_emoji": "🔴",
-        "verdict_color": "#9E2B25",
-        "paragraph": "The strongest argument for Supreet Chemicals is that there is no strong positive signal on the table yet. Against it: the QIB book is only 1.0x — institutions are not showing up, which is the single most reliable warning sign in this market. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
-        "one_liner": "AVOID (QIB 1.0x · total 1.4x)",
-        "preliminary": false,
-        "has_score": true,
+        "score": 0.0,
+        "verdict_key": "PRELIMINARY",
+        "verdict_label": "PRELIMINARY — no evidence yet",
+        "verdict_emoji": "⚪",
+        "verdict_color": "#6B6B63",
+        "paragraph": "Nothing has landed on Supreet Chemicals yet — no bidding data, no grey-market print and no named analyst on record. There is no honest score to give here, so this is a placeholder, not a call. Check back once the book opens. Final call is yours.",
+        "one_liner": "PRELIMINARY — no evidence yet",
+        "preliminary": true,
+        "has_score": false,
         "flags": [],
-        "components": [
-          {
-            "key": "qib",
-            "label": "QIB subscription",
-            "raw_value": 1.0,
-            "normalised": 0.05,
-            "base_weight": 30.0,
-            "calibration_multiplier": 1.322,
-            "effective_weight": 39.66,
-            "contribution": 3.63,
-            "note": "1.00x vs 20x for full credit · calibrated ×1.32 on 79% (n=29)"
-          },
-          {
-            "key": "total_subscription",
-            "label": "Overall subscription",
-            "raw_value": 1.43,
-            "normalised": 0.0572,
-            "base_weight": 15.0,
-            "calibration_multiplier": 1.0,
-            "effective_weight": 15.0,
-            "contribution": 1.57,
-            "note": "1.43x overall · not calibrated"
-          }
+        "components": [],
+        "modifiers": [
+          "No scorable input available"
         ],
-        "modifiers": [],
-        "strongest_for": "there is no strong positive signal on the table yet",
-        "strongest_against": "the QIB book is only 1.0x — institutions are not showing up, which is the single most reliable warning sign in this market",
-        "created_at": "2026-12-23T12:15:34.014866+00:00"
+        "strongest_for": "nothing yet",
+        "strongest_against": "no data of any kind has been published",
+        "created_at": "2026-12-24T12:23:50.361576+00:00"
       },
       "flags": [],
       "delta": null
@@ -1272,7 +1210,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-23T12:15:34.014910+00:00"
+        "created_at": "2026-12-24T12:23:50.361584+00:00"
       },
       "flags": [],
       "delta": null
@@ -1351,7 +1289,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-23T12:15:34.014923+00:00"
+        "created_at": "2026-12-24T12:23:50.361591+00:00"
       },
       "flags": [],
       "delta": null
@@ -1430,7 +1368,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-23T12:15:34.014935+00:00"
+        "created_at": "2026-12-24T12:23:50.361598+00:00"
       },
       "flags": [],
       "delta": null
@@ -1999,7 +1937,6 @@
   ],
   "sources_ok": [
     "chittorgarh",
-    "nse_subscription",
     "qib_signal",
     "singhvi",
     "sandeep_jain",
@@ -2007,6 +1944,8 @@
   ],
   "sources_failed": [
     "chittorgarh: no rows for sme — check SELECTORS",
+    "nse: current-issue feed empty or unreachable",
+    "chittorgarh: live subscription table empty — check SELECTORS",
     "ipowatch: listing table empty — check SELECTORS",
     "chittorgarh: listing performance table empty — check SELECTORS",
     "gmp: gmp_primary returned no rows — check SELECTORS",
@@ -2039,7 +1978,7 @@
       "queried": 6,
       "calls": 1,
       "noView": 5,
-      "unreachable": 3,
+      "unreachable": 2,
       "droppedNoUrl": 0
     },
     {
@@ -2122,17 +2061,18 @@
       "ipo_slug": "supreet-chemicals",
       "ipoName": "Supreet Chemicals",
       "reachable": true,
-      "expertsChecked": 1,
+      "expertsChecked": 2,
       "expertsTotal": 2,
       "routes": [
         {
           "expert": "Anil Singhvi",
-          "reachable": false,
+          "reachable": true,
           "via": null,
-          "answeredRoutes": [],
+          "answeredRoutes": [
+            "Google News RSS"
+          ],
           "quietRoutes": [
             "zeebiz search",
-            "Google News RSS",
             "DuckDuckGo"
           ]
         },
@@ -2253,7 +2193,7 @@
     {
       "source": "singhvi",
       "ok": true,
-      "reason": "zeebiz search: HTTP 404 — route dropped after 3 in a row; Google News RSS: 2 match(es) from 3/6 responses; DuckDuckGo: responded, nothing in the result set — route dropped after 3 in a row",
+      "reason": "zeebiz search: HTTP 403 — route dropped after 3 in a row; Google News RSS: 2 match(es) from 4/6 responses; DuckDuckGo: responded, nothing in the result set — route dropped after 3 in a row",
       "routes": [
         {
           "route": "zeebiz search",
@@ -2261,15 +2201,15 @@
           "answered": 0,
           "hits": 0,
           "dropped": true,
-          "reason": "HTTP 404 — route dropped after 3 in a row"
+          "reason": "HTTP 403 — route dropped after 3 in a row"
         },
         {
           "route": "Google News RSS",
           "attempted": 6,
-          "answered": 3,
+          "answered": 4,
           "hits": 2,
           "dropped": false,
-          "reason": "2 match(es) from 3/6 responses"
+          "reason": "2 match(es) from 4/6 responses"
         },
         {
           "route": "DuckDuckGo",
@@ -2284,7 +2224,7 @@
     {
       "source": "sandeep_jain",
       "ok": true,
-      "reason": "zeebiz search: HTTP 404 — route dropped after 3 in a row; Google News RSS: responded 2/6, no matching item — route dropped after 3 in a row; DuckDuckGo: responded, nothing in the result set — route dropped after 3 in a row",
+      "reason": "zeebiz search: HTTP 403 — route dropped after 3 in a row; Google News RSS: responded 2/6, no matching item — route dropped after 3 in a row; DuckDuckGo: responded, nothing in the result set — route dropped after 3 in a row",
       "routes": [
         {
           "route": "zeebiz search",
@@ -2292,7 +2232,7 @@
           "answered": 0,
           "hits": 0,
           "dropped": true,
-          "reason": "HTTP 404 — route dropped after 3 in a row"
+          "reason": "HTTP 403 — route dropped after 3 in a row"
         },
         {
           "route": "Google News RSS",
