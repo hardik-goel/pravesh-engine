@@ -4,18 +4,18 @@
     "name": "Trinetra Pravesh",
     "tagline": "IPO intelligence — evidence first."
   },
-  "generated_at": "2026-12-24T12:23:50.362304+00:00",
-  "generated_at_market": "24 Dec 2026, 17:52 IST",
-  "generated_at_ist": "2026-12-24T17:52:56.523296+05:30",
-  "run_date": "2026-12-24",
+  "generated_at": "2026-12-25T12:09:14.974425+00:00",
+  "generated_at_market": "25 Dec 2026, 17:38 IST",
+  "generated_at_ist": "2026-12-25T17:38:37.210577+05:30",
+  "run_date": "2026-12-25",
   "slot": "morning",
   "slot_label": "morning report",
-  "slot_headline": "24 Dec · 17:52 IST · morning report",
+  "slot_headline": "25 Dec · 17:38 IST · morning report",
   "counts": {
-    "open": 3,
-    "closing_tomorrow": 3,
+    "open": 0,
+    "closing_tomorrow": 0,
     "upcoming": 3,
-    "watch": 8
+    "watch": 11
   },
   "ipos": [
     {
@@ -126,7 +126,7 @@
         ],
         "strongest_for": "Anil Singhvi has called it subscribe (78% (n=9))",
         "strongest_against": "bidding data has not been published yet, so demand is unproven",
-        "created_at": "2026-12-24T12:23:50.361301+00:00"
+        "created_at": "2026-12-25T12:09:14.973355+00:00"
       },
       "flags": [],
       "delta": null
@@ -227,7 +227,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-24T12:23:50.361365+00:00"
+        "created_at": "2026-12-25T12:09:14.973425+00:00"
       },
       "flags": [],
       "delta": null
@@ -241,9 +241,9 @@
       "close_date": "2026-12-21",
       "allotment_date": null,
       "listing_date": null,
-      "price_band_low": null,
-      "price_band_high": null,
-      "price_band_label": "—",
+      "price_band_low": 819.0,
+      "price_band_high": 819.0,
+      "price_band_label": "₹819",
       "lot_size": null,
       "min_investment": null,
       "issue_size_cr": null,
@@ -342,7 +342,7 @@
         ],
         "strongest_for": "there is no strong positive signal on the table yet",
         "strongest_against": "Anil Singhvi has told viewers to avoid it (78% (n=9))",
-        "created_at": "2026-12-24T12:23:50.361420+00:00"
+        "created_at": "2026-12-25T12:09:14.973489+00:00"
       },
       "flags": [
         "⚠ Anil Singhvi says AVOID"
@@ -358,9 +358,9 @@
       "close_date": "2026-12-21",
       "allotment_date": null,
       "listing_date": null,
-      "price_band_low": null,
-      "price_band_high": null,
-      "price_band_label": "—",
+      "price_band_low": 425.0,
+      "price_band_high": 425.0,
+      "price_band_label": "₹425",
       "lot_size": null,
       "min_investment": null,
       "issue_size_cr": null,
@@ -445,7 +445,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-24T12:23:50.361461+00:00"
+        "created_at": "2026-12-25T12:09:14.973535+00:00"
       },
       "flags": [],
       "delta": null
@@ -459,9 +459,9 @@
       "close_date": "2026-12-21",
       "allotment_date": null,
       "listing_date": null,
-      "price_band_low": null,
-      "price_band_high": null,
-      "price_band_label": "—",
+      "price_band_low": 268.0,
+      "price_band_high": 268.0,
+      "price_band_label": "₹268",
       "lot_size": null,
       "min_investment": null,
       "issue_size_cr": null,
@@ -546,7 +546,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-24T12:23:50.361472+00:00"
+        "created_at": "2026-12-25T12:09:14.973563+00:00"
       },
       "flags": [],
       "delta": null
@@ -560,9 +560,9 @@
       "close_date": "2026-12-21",
       "allotment_date": null,
       "listing_date": null,
-      "price_band_low": null,
-      "price_band_high": null,
-      "price_band_label": "—",
+      "price_band_low": 153.0,
+      "price_band_high": 153.0,
+      "price_band_label": "₹153",
       "lot_size": null,
       "min_investment": null,
       "issue_size_cr": null,
@@ -647,7 +647,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-24T12:23:50.361480+00:00"
+        "created_at": "2026-12-25T12:09:14.973573+00:00"
       },
       "flags": [],
       "delta": null
@@ -748,7 +748,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-24T12:23:50.361488+00:00"
+        "created_at": "2026-12-25T12:09:14.973582+00:00"
       },
       "flags": [],
       "delta": null
@@ -838,7 +838,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-24T12:23:50.361495+00:00"
+        "created_at": "2026-12-25T12:09:14.973591+00:00"
       },
       "flags": [],
       "delta": null
@@ -847,7 +847,7 @@
       "name": "Krishna Buildspace",
       "slug": "krishna-buildspace",
       "segment": "MAINBOARD",
-      "status": "OPEN",
+      "status": "CLOSED",
       "open_date": "2026-12-22",
       "close_date": "2026-12-24",
       "allotment_date": null,
@@ -874,7 +874,7 @@
       "gmp_source": null,
       "detail_url": "https://www.chittorgarh.com/ipo/krishna-buildspace-ipo/2839/",
       "exchange": null,
-      "closing_tomorrow": true,
+      "closing_tomorrow": false,
       "evidence": [
         {
           "source_name": "Anil Singhvi",
@@ -928,7 +928,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-24T12:23:50.361502+00:00"
+        "created_at": "2026-12-25T12:09:14.973600+00:00"
       },
       "flags": [],
       "delta": null
@@ -937,7 +937,7 @@
       "name": "Sagar Defence Engineering",
       "slug": "sagar-defence-engineering",
       "segment": "MAINBOARD",
-      "status": "OPEN",
+      "status": "CLOSED",
       "open_date": "2026-12-22",
       "close_date": "2026-12-24",
       "allotment_date": null,
@@ -964,7 +964,7 @@
       "gmp_source": null,
       "detail_url": "https://www.chittorgarh.com/ipo/sagar-defence-engineering-ipo/3233/",
       "exchange": null,
-      "closing_tomorrow": true,
+      "closing_tomorrow": false,
       "evidence": [
         {
           "source_name": "Anil Singhvi",
@@ -1041,7 +1041,7 @@
         ],
         "strongest_for": "Anil Singhvi has called it subscribe (78% (n=9))",
         "strongest_against": "bidding data has not been published yet, so demand is unproven",
-        "created_at": "2026-12-24T12:23:50.361542+00:00"
+        "created_at": "2026-12-25T12:09:14.973647+00:00"
       },
       "flags": [],
       "delta": null
@@ -1050,7 +1050,7 @@
       "name": "Supreet Chemicals",
       "slug": "supreet-chemicals",
       "segment": "MAINBOARD",
-      "status": "OPEN",
+      "status": "CLOSED",
       "open_date": "2026-12-22",
       "close_date": "2026-12-24",
       "allotment_date": null,
@@ -1077,7 +1077,7 @@
       "gmp_source": null,
       "detail_url": "https://www.chittorgarh.com/ipo/supreet-chemicals-ipo/2598/",
       "exchange": null,
-      "closing_tomorrow": true,
+      "closing_tomorrow": false,
       "evidence": [
         {
           "source_name": "Anil Singhvi",
@@ -1131,7 +1131,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-24T12:23:50.361576+00:00"
+        "created_at": "2026-12-25T12:09:14.973691+00:00"
       },
       "flags": [],
       "delta": null
@@ -1210,7 +1210,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-24T12:23:50.361584+00:00"
+        "created_at": "2026-12-25T12:09:14.973702+00:00"
       },
       "flags": [],
       "delta": null
@@ -1289,7 +1289,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-24T12:23:50.361591+00:00"
+        "created_at": "2026-12-25T12:09:14.973711+00:00"
       },
       "flags": [],
       "delta": null
@@ -1368,7 +1368,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-24T12:23:50.361598+00:00"
+        "created_at": "2026-12-25T12:09:14.973719+00:00"
       },
       "flags": [],
       "delta": null
@@ -1939,7 +1939,6 @@
     "chittorgarh",
     "qib_signal",
     "singhvi",
-    "sandeep_jain",
     "brokers"
   ],
   "sources_failed": [
@@ -1950,146 +1949,30 @@
     "chittorgarh: listing performance table empty — check SELECTORS",
     "gmp: gmp_primary returned no rows — check SELECTORS",
     "gmp: gmp_fallback returned no rows — check SELECTORS",
-    "gmp: no GMP data from investorgain or ipowatch"
+    "gmp: no GMP data from investorgain or ipowatch",
+    "sandeep_jain: every discovery route (zeebiz, Google News, DuckDuckGo) returned nothing"
   ],
   "calendar_readable": true,
-  "expert_calls": [
-    {
-      "symbol": null,
-      "ipoSlug": "sagar-defence-engineering",
-      "ipoName": "Sagar Defence Engineering",
-      "segment": "MAINBOARD",
-      "expert": "Anil Singhvi",
-      "call": "Subscribe",
-      "stanceNormalised": "APPLY",
-      "target": null,
-      "stop": null,
-      "rationale": "Zee Business: “Sagar Defence Engineering IPO Day 2: Issue Subscribed 16 per cent; should you buy? Anil Singhvi's view - Zee Business”",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVG1JVEM5dGhqRkg4ZWVPSlRiSS1JMERXdXVvT19NU201SENiaWk4VElhMzlmSU5tZ0UydG9ZT3AtWEdBcFNaQ3F1WS1sejByMGdwSjVMLWVkLUZjOGEtRmxjeVhHQVphaHZMQk82Zi1yNlZ0LVJCeXlxbGdXaF9CZmxUcFVwQmxvai0xeGRPUFJQVWJKSExyd3A4Nk54ajFjVVY2RkJpX2tFb096Yl9idkVxVzJkZ3h0b0R4clcwRlh0YUxuX1drX1d1WklDMDVXMDFNeE5GTEFqVHJLV2c?oc=5",
-      "seenAt": "2026-12-23T07:05:33+00:00",
-      "capturedAt": "2026-12-16T20:02:08.853088+00:00",
-      "source": "Zee Business",
-      "listingDate": null
-    }
-  ],
+  "expert_calls": [],
   "expert_coverage": [
     {
       "expert": "Anil Singhvi",
-      "queried": 6,
-      "calls": 1,
-      "noView": 5,
-      "unreachable": 2,
+      "queried": 3,
+      "calls": 0,
+      "noView": 3,
+      "unreachable": 1,
       "droppedNoUrl": 0
     },
     {
       "expert": "Sandeep Jain",
-      "queried": 6,
+      "queried": 3,
       "calls": 0,
-      "noView": 6,
-      "unreachable": 4,
+      "noView": 3,
+      "unreachable": 3,
       "droppedNoUrl": 0
     }
   ],
   "expert_reachability": [
-    {
-      "ipoSlug": "krishna-buildspace",
-      "ipo_slug": "krishna-buildspace",
-      "ipoName": "Krishna Buildspace",
-      "reachable": false,
-      "expertsChecked": 0,
-      "expertsTotal": 2,
-      "routes": [
-        {
-          "expert": "Anil Singhvi",
-          "reachable": false,
-          "via": null,
-          "answeredRoutes": [],
-          "quietRoutes": [
-            "zeebiz search",
-            "Google News RSS",
-            "DuckDuckGo"
-          ]
-        },
-        {
-          "expert": "Sandeep Jain",
-          "reachable": false,
-          "via": null,
-          "answeredRoutes": [],
-          "quietRoutes": [
-            "zeebiz search",
-            "Google News RSS",
-            "DuckDuckGo"
-          ]
-        }
-      ]
-    },
-    {
-      "ipoSlug": "sagar-defence-engineering",
-      "ipo_slug": "sagar-defence-engineering",
-      "ipoName": "Sagar Defence Engineering",
-      "reachable": true,
-      "expertsChecked": 2,
-      "expertsTotal": 2,
-      "routes": [
-        {
-          "expert": "Anil Singhvi",
-          "reachable": true,
-          "via": "Google News RSS",
-          "answeredRoutes": [
-            "Google News RSS"
-          ],
-          "quietRoutes": [
-            "zeebiz search"
-          ]
-        },
-        {
-          "expert": "Sandeep Jain",
-          "reachable": true,
-          "via": null,
-          "answeredRoutes": [
-            "Google News RSS"
-          ],
-          "quietRoutes": [
-            "zeebiz search",
-            "DuckDuckGo"
-          ]
-        }
-      ]
-    },
-    {
-      "ipoSlug": "supreet-chemicals",
-      "ipo_slug": "supreet-chemicals",
-      "ipoName": "Supreet Chemicals",
-      "reachable": true,
-      "expertsChecked": 2,
-      "expertsTotal": 2,
-      "routes": [
-        {
-          "expert": "Anil Singhvi",
-          "reachable": true,
-          "via": null,
-          "answeredRoutes": [
-            "Google News RSS"
-          ],
-          "quietRoutes": [
-            "zeebiz search",
-            "DuckDuckGo"
-          ]
-        },
-        {
-          "expert": "Sandeep Jain",
-          "reachable": true,
-          "via": null,
-          "answeredRoutes": [
-            "Google News RSS"
-          ],
-          "quietRoutes": [
-            "zeebiz search",
-            "DuckDuckGo"
-          ]
-        }
-      ]
-    },
     {
       "ipoSlug": "oswal-cables",
       "ipo_slug": "oswal-cables",
@@ -2105,7 +1988,9 @@
           "answeredRoutes": [
             "Google News RSS"
           ],
-          "quietRoutes": []
+          "quietRoutes": [
+            "zeebiz search"
+          ]
         },
         {
           "expert": "Sandeep Jain",
@@ -2113,7 +1998,9 @@
           "via": null,
           "answeredRoutes": [],
           "quietRoutes": [
-            "Google News RSS"
+            "zeebiz search",
+            "Google News RSS",
+            "DuckDuckGo"
           ]
         }
       ]
@@ -2134,6 +2021,7 @@
             "Google News RSS"
           ],
           "quietRoutes": [
+            "zeebiz search",
             "DuckDuckGo"
           ]
         },
@@ -2143,7 +2031,9 @@
           "via": null,
           "answeredRoutes": [],
           "quietRoutes": [
-            "Google News RSS"
+            "zeebiz search",
+            "Google News RSS",
+            "DuckDuckGo"
           ]
         }
       ]
@@ -2162,7 +2052,9 @@
           "via": null,
           "answeredRoutes": [],
           "quietRoutes": [
-            "Google News RSS"
+            "zeebiz search",
+            "Google News RSS",
+            "DuckDuckGo"
           ]
         },
         {
@@ -2171,7 +2063,9 @@
           "via": null,
           "answeredRoutes": [],
           "quietRoutes": [
-            "Google News RSS"
+            "zeebiz search",
+            "Google News RSS",
+            "DuckDuckGo"
           ]
         }
       ]
@@ -2193,7 +2087,7 @@
     {
       "source": "singhvi",
       "ok": true,
-      "reason": "zeebiz search: HTTP 403 — route dropped after 3 in a row; Google News RSS: 2 match(es) from 4/6 responses; DuckDuckGo: responded, nothing in the result set — route dropped after 3 in a row",
+      "reason": "zeebiz search: HTTP 404 — route dropped after 3 in a row; Google News RSS: 1 match(es) from 2/3 responses; DuckDuckGo: responded, nothing in the result set",
       "routes": [
         {
           "route": "zeebiz search",
@@ -2201,30 +2095,30 @@
           "answered": 0,
           "hits": 0,
           "dropped": true,
-          "reason": "HTTP 403 — route dropped after 3 in a row"
+          "reason": "HTTP 404 — route dropped after 3 in a row"
         },
         {
           "route": "Google News RSS",
-          "attempted": 6,
-          "answered": 4,
-          "hits": 2,
+          "attempted": 3,
+          "answered": 2,
+          "hits": 1,
           "dropped": false,
-          "reason": "2 match(es) from 4/6 responses"
+          "reason": "1 match(es) from 2/3 responses"
         },
         {
           "route": "DuckDuckGo",
-          "attempted": 3,
+          "attempted": 2,
           "answered": 0,
           "hits": 0,
-          "dropped": true,
-          "reason": "responded, nothing in the result set — route dropped after 3 in a row"
+          "dropped": false,
+          "reason": "responded, nothing in the result set"
         }
       ]
     },
     {
       "source": "sandeep_jain",
-      "ok": true,
-      "reason": "zeebiz search: HTTP 403 — route dropped after 3 in a row; Google News RSS: responded 2/6, no matching item — route dropped after 3 in a row; DuckDuckGo: responded, nothing in the result set — route dropped after 3 in a row",
+      "ok": false,
+      "reason": "sandeep_jain: every discovery route (zeebiz, Google News, DuckDuckGo) returned nothing",
       "routes": [
         {
           "route": "zeebiz search",
@@ -2232,15 +2126,15 @@
           "answered": 0,
           "hits": 0,
           "dropped": true,
-          "reason": "HTTP 403 — route dropped after 3 in a row"
+          "reason": "HTTP 404 — route dropped after 3 in a row"
         },
         {
           "route": "Google News RSS",
-          "attempted": 6,
-          "answered": 2,
+          "attempted": 3,
+          "answered": 0,
           "hits": 0,
           "dropped": true,
-          "reason": "responded 2/6, no matching item — route dropped after 3 in a row"
+          "reason": "responded, nothing in the result set — route dropped after 3 in a row"
         },
         {
           "route": "DuckDuckGo",
