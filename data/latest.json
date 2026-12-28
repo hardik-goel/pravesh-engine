@@ -4,234 +4,20 @@
     "name": "Trinetra Pravesh",
     "tagline": "IPO intelligence — evidence first."
   },
-  "generated_at": "2026-12-25T12:09:14.974425+00:00",
-  "generated_at_market": "25 Dec 2026, 17:38 IST",
-  "generated_at_ist": "2026-12-25T17:38:37.210577+05:30",
-  "run_date": "2026-12-25",
+  "generated_at": "2026-12-28T14:10:49.281192+00:00",
+  "generated_at_market": "28 Dec 2026, 19:40 IST",
+  "generated_at_ist": "2026-12-28T19:40:11.169660+05:30",
+  "run_date": "2026-12-28",
   "slot": "morning",
   "slot_label": "morning report",
-  "slot_headline": "25 Dec · 17:38 IST · morning report",
+  "slot_headline": "28 Dec · 19:40 IST · morning report",
   "counts": {
-    "open": 0,
+    "open": 3,
     "closing_tomorrow": 0,
-    "upcoming": 3,
-    "watch": 11
+    "upcoming": 0,
+    "watch": 9
   },
   "ipos": [
-    {
-      "name": "Sillverton Industries",
-      "slug": "sillverton-industries",
-      "segment": "MAINBOARD",
-      "status": "CLOSED",
-      "open_date": "2026-12-16",
-      "close_date": "2026-12-18",
-      "allotment_date": null,
-      "listing_date": null,
-      "price_band_low": 72.0,
-      "price_band_high": 72.0,
-      "price_band_label": "₹72",
-      "lot_size": null,
-      "min_investment": null,
-      "issue_size_cr": null,
-      "fresh_issue_cr": null,
-      "ofs_cr": null,
-      "ofs_pct": null,
-      "subscription": {
-        "qib": null,
-        "nii": null,
-        "retail": null,
-        "employee": null,
-        "total": null,
-        "updated_at": null
-      },
-      "gmp": null,
-      "gmp_pct": null,
-      "gmp_source": null,
-      "detail_url": "https://www.chittorgarh.com/ipo/sillverton-industries-ipo/2499/",
-      "exchange": null,
-      "closing_tomorrow": false,
-      "evidence": [
-        {
-          "source_name": "Anil Singhvi",
-          "stance": "APPLY",
-          "stance_label": "Subscribe",
-          "rationale": "Zee Business: “Sillverton Industries IPO Last Day: Issue subscribed 4.35 times so far; should you apply? Anil Singhvi's view - Zee Business”",
-          "accuracy_pct": 77.8,
-          "accuracy_n": 9,
-          "accuracy_label": "78% (n=9)",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbjA3NXpZOG05MGRPcEE2ZmVrX1BXR041YmtMZHM1V3BiRFYzUjJSOE1VSG0wTGd5ZkdHUjh5cGItX2lDY1VIX2R3N0JHQUQ5Vm9nLTlXWS1DRkxzcXhyUVUtOTM4dGtlNTZiekF4a25meWdDdkZWSUtScnoweDQ1XzNsMG0yTGQwTVA4ZnNHeVlfcTl4NU5vb0R1a05KRXJkSi0ya29QSkRET1pmSVkzbHZsNzluV3NLVjU4SE9rak1EVFNKdjNoaS13OGdxR21JSFJZd1BKSHZ1WVFPV2pKWk9DU1dWUQ?oc=5",
-          "is_synthetic": false
-        },
-        {
-          "source_name": "Sandeep Jain",
-          "stance": "NO_VIEW",
-          "stance_label": "No view",
-          "rationale": "No Zee Business call found for this issue.",
-          "accuracy_pct": null,
-          "accuracy_n": 0,
-          "accuracy_label": "insufficient history (n=0)",
-          "url": null,
-          "is_synthetic": false
-        },
-        {
-          "source_name": "GMP signal",
-          "stance": "NEUTRAL",
-          "stance_label": "Neutral",
-          "rationale": "Indicative, unofficial grey-market premium: ₹10 premium (+13.9% of the upper band), per ipowatch.in.",
-          "accuracy_pct": 84.6,
-          "accuracy_n": 26,
-          "accuracy_label": "85% (n=26)",
-          "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
-          "is_synthetic": true
-        },
-        {
-          "source_name": "QIB signal",
-          "stance": "AVOID",
-          "stance_label": "Avoid",
-          "rationale": "QIB book at 2.04x · overall 5.28x; institutional demand below 3x — thin.",
-          "accuracy_pct": 79.3,
-          "accuracy_n": 29,
-          "accuracy_label": "79% (n=29)",
-          "url": "https://www.chittorgarh.com/ipo/sillverton-industries-ipo/2499/",
-          "is_synthetic": true
-        }
-      ],
-      "take": {
-        "ipo_slug": "sillverton-industries",
-        "score": 100.0,
-        "verdict_key": "APPLY",
-        "verdict_label": "PRELIMINARY — APPLY",
-        "verdict_emoji": "⚪",
-        "verdict_color": "#1E7A4B",
-        "paragraph": "The strongest argument for Sillverton Industries is that Anil Singhvi has called it subscribe (78% (n=9)). Against it: bidding data has not been published yet, so demand is unproven. Bidding has not opened yet, so this is a preliminary read that will move once QIB and grey-market numbers land. On balance the case for applying holds up, with that risk priced in rather than ignored. Final call is yours.",
-        "one_liner": "PRELIMINARY — APPLY (Singhvi: Subscribe)",
-        "preliminary": true,
-        "has_score": true,
-        "flags": [],
-        "components": [
-          {
-            "key": "singhvi",
-            "label": "Anil Singhvi",
-            "raw_value": null,
-            "normalised": 1.0,
-            "base_weight": 7.5,
-            "calibration_multiplier": 1.0,
-            "effective_weight": 7.5,
-            "contribution": 100.0,
-            "note": "called it Subscribe · uncalibrated (n=9 < 10)"
-          }
-        ],
-        "modifiers": [
-          "PRELIMINARY — bidding data not published yet"
-        ],
-        "strongest_for": "Anil Singhvi has called it subscribe (78% (n=9))",
-        "strongest_against": "bidding data has not been published yet, so demand is unproven",
-        "created_at": "2026-12-25T12:09:14.973355+00:00"
-      },
-      "flags": [],
-      "delta": null
-    },
-    {
-      "name": "Svatantra Microfin",
-      "slug": "svatantra-microfin",
-      "segment": "MAINBOARD",
-      "status": "CLOSED",
-      "open_date": "2026-12-16",
-      "close_date": "2026-12-18",
-      "allotment_date": null,
-      "listing_date": null,
-      "price_band_low": 110.0,
-      "price_band_high": 110.0,
-      "price_band_label": "₹110",
-      "lot_size": null,
-      "min_investment": null,
-      "issue_size_cr": null,
-      "fresh_issue_cr": null,
-      "ofs_cr": null,
-      "ofs_pct": null,
-      "subscription": {
-        "qib": null,
-        "nii": null,
-        "retail": null,
-        "employee": null,
-        "total": null,
-        "updated_at": null
-      },
-      "gmp": null,
-      "gmp_pct": null,
-      "gmp_source": null,
-      "detail_url": "https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/",
-      "exchange": null,
-      "closing_tomorrow": false,
-      "evidence": [
-        {
-          "source_name": "Anil Singhvi",
-          "stance": "NO_VIEW",
-          "stance_label": "No view",
-          "rationale": "IPO से मिलने वाले पैसों का इस्तेमाल कैसे करेगी Svatantra Microfin? देखिए Svatantra Microfin की Chairperson and Non-Executive Director Ananya Birla से अनिल…",
-          "accuracy_pct": 77.8,
-          "accuracy_n": 9,
-          "accuracy_label": "78% (n=9)",
-          "url": "https://news.google.com/rss/articles/CBMijAVBVV95cUxQeS1JXzNEdjBmMDQxaW1PTUdCb3RjMHNnZG41ekMydFdmenJOQVNvWHJFVlV2ZkFIY2tZTFNYSTluSFFEcnZPS2dMaDI2aFZKM0FpQ0FqbS1PMXpjZzFKUzJLa1JfQ2ZOZUZmOFZ6OTZ3emF1OElnSkRFV09WMVNPa3dZV051aWNGcmQzRTFQNEtrZUc4UTRWbHhzX0pYMGZHRDhnYXVtTkNWTEdOa1N2cEwtZ2hka2FXTzcxVy1ILUVMdlh0eGR2emM1UHB5NXZOMjlUX05vb0FuenR2N0hQS01YdFE3ZTRrMGhlMHpybzVUOTRjbElYXzNldTNZTFZtRm1ha2dqZEw2Z3k0UjVZUktDeTIxLUNPT1o2WjRpTDVudk50ZGNGbjF5Zk1vTDA5ZGpQaXlWZ1FRdHk3VF9xa1JOUnk3TDdWRTNjOGVHb1hud3ZCazNWTFhTYng0QjhKMHZUNTVqV0twSFRmRURHanUtbVI4MV93MUtwaGVLREFhRjA4RVlYX1RURl9lSWlWWHZOZ2Frb0ZTZWRTVkhZX283VEtiNmh4ZThtaHZjeElCTDN2WTc3OGNWVWZFekZXVHR1NzdoN1pveUJCWDhtcFh3dEdVM0ZOOFpMaTcxMEdxN1NWYkJGbERRTUtnbUF3VjUwUjkxM2FMR2hTWm5IS3pUbFR1ZVR3RzhhRFc1bExSdTNwbkFvLTk1YWdvd0lCWVdXSEpzOUhndEdLcmtsQkd0R1VYS2NEQnZ1YUVneENzN3Q5YV9YbGw4MzVzYm5xTGxoRm9jU0c5YzlfWWsxZWNjWmVuOUlvV2Z0Q0ZaQm52ajcxLUZpcVluQWpBRFpSclA1b2NISkkyVTVq?oc=5",
-          "is_synthetic": false
-        },
-        {
-          "source_name": "Sandeep Jain",
-          "stance": "NO_VIEW",
-          "stance_label": "No view",
-          "rationale": "No Zee Business call found for this issue.",
-          "accuracy_pct": null,
-          "accuracy_n": 0,
-          "accuracy_label": "insufficient history (n=0)",
-          "url": null,
-          "is_synthetic": false
-        },
-        {
-          "source_name": "GMP signal",
-          "stance": "AVOID",
-          "stance_label": "Avoid",
-          "rationale": "Indicative, unofficial grey-market premium: ₹2 premium (+1.8% of the upper band), per ipowatch.in.",
-          "accuracy_pct": 84.6,
-          "accuracy_n": 26,
-          "accuracy_label": "85% (n=26)",
-          "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
-          "is_synthetic": true
-        },
-        {
-          "source_name": "QIB signal",
-          "stance": "AVOID",
-          "stance_label": "Avoid",
-          "rationale": "QIB book at 1.45x · overall 0.98x; institutional demand below 3x — thin.",
-          "accuracy_pct": 79.3,
-          "accuracy_n": 29,
-          "accuracy_label": "79% (n=29)",
-          "url": "https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/",
-          "is_synthetic": true
-        }
-      ],
-      "take": {
-        "ipo_slug": "svatantra-microfin",
-        "score": 0.0,
-        "verdict_key": "PRELIMINARY",
-        "verdict_label": "PRELIMINARY — no evidence yet",
-        "verdict_emoji": "⚪",
-        "verdict_color": "#6B6B63",
-        "paragraph": "Nothing has landed on Svatantra Microfin yet — no bidding data, no grey-market print and no named analyst on record. There is no honest score to give here, so this is a placeholder, not a call. Check back once the book opens. Final call is yours.",
-        "one_liner": "PRELIMINARY — no evidence yet",
-        "preliminary": true,
-        "has_score": false,
-        "flags": [],
-        "components": [],
-        "modifiers": [
-          "No scorable input available"
-        ],
-        "strongest_for": "nothing yet",
-        "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-25T12:09:14.973425+00:00"
-      },
-      "flags": [],
-      "delta": null
-    },
     {
       "name": "Appl Containers",
       "slug": "appl-containers",
@@ -342,7 +128,7 @@
         ],
         "strongest_for": "there is no strong positive signal on the table yet",
         "strongest_against": "Anil Singhvi has told viewers to avoid it (78% (n=9))",
-        "created_at": "2026-12-25T12:09:14.973489+00:00"
+        "created_at": "2026-12-28T14:10:49.280211+00:00"
       },
       "flags": [
         "⚠ Anil Singhvi says AVOID"
@@ -445,7 +231,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-25T12:09:14.973535+00:00"
+        "created_at": "2026-12-28T14:10:49.280270+00:00"
       },
       "flags": [],
       "delta": null
@@ -546,7 +332,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-25T12:09:14.973563+00:00"
+        "created_at": "2026-12-28T14:10:49.280283+00:00"
       },
       "flags": [],
       "delta": null
@@ -647,7 +433,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-25T12:09:14.973573+00:00"
+        "created_at": "2026-12-28T14:10:49.280291+00:00"
       },
       "flags": [],
       "delta": null
@@ -748,7 +534,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-25T12:09:14.973582+00:00"
+        "created_at": "2026-12-28T14:10:49.280298+00:00"
       },
       "flags": [],
       "delta": null
@@ -838,7 +624,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-25T12:09:14.973591+00:00"
+        "created_at": "2026-12-28T14:10:49.280304+00:00"
       },
       "flags": [],
       "delta": null
@@ -928,7 +714,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-25T12:09:14.973600+00:00"
+        "created_at": "2026-12-28T14:10:49.280310+00:00"
       },
       "flags": [],
       "delta": null
@@ -1041,7 +827,7 @@
         ],
         "strongest_for": "Anil Singhvi has called it subscribe (78% (n=9))",
         "strongest_against": "bidding data has not been published yet, so demand is unproven",
-        "created_at": "2026-12-25T12:09:14.973647+00:00"
+        "created_at": "2026-12-28T14:10:49.280350+00:00"
       },
       "flags": [],
       "delta": null
@@ -1131,7 +917,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-25T12:09:14.973691+00:00"
+        "created_at": "2026-12-28T14:10:49.280383+00:00"
       },
       "flags": [],
       "delta": null
@@ -1140,7 +926,7 @@
       "name": "Oswal Cables",
       "slug": "oswal-cables",
       "segment": "MAINBOARD",
-      "status": "UPCOMING",
+      "status": "OPEN",
       "open_date": "2026-12-28",
       "close_date": "2026-12-30",
       "allotment_date": null,
@@ -1155,12 +941,12 @@
       "ofs_cr": null,
       "ofs_pct": null,
       "subscription": {
-        "qib": null,
-        "nii": null,
-        "retail": null,
+        "qib": 0.06,
+        "nii": 0.34,
+        "retail": 0.32,
         "employee": null,
-        "total": null,
-        "updated_at": null
+        "total": 0.24,
+        "updated_at": "NSE · OSWALCABLE"
       },
       "gmp": null,
       "gmp_pct": null,
@@ -1190,27 +976,59 @@
           "accuracy_label": "insufficient history (n=0)",
           "url": null,
           "is_synthetic": false
+        },
+        {
+          "source_name": "QIB signal",
+          "stance": "AVOID",
+          "stance_label": "Avoid",
+          "rationale": "QIB book at 0.06x · overall 0.24x; institutional demand below 3x — thin.",
+          "accuracy_pct": 79.3,
+          "accuracy_n": 29,
+          "accuracy_label": "79% (n=29)",
+          "url": "https://www.chittorgarh.com/ipo/oswal-cables-ipo/2677/",
+          "is_synthetic": true
         }
       ],
       "take": {
         "ipo_slug": "oswal-cables",
-        "score": 0.0,
-        "verdict_key": "PRELIMINARY",
-        "verdict_label": "PRELIMINARY — no evidence yet",
-        "verdict_emoji": "⚪",
-        "verdict_color": "#6B6B63",
-        "paragraph": "Nothing has landed on Oswal Cables yet — no bidding data, no grey-market print and no named analyst on record. There is no honest score to give here, so this is a placeholder, not a call. Check back once the book opens. Final call is yours.",
-        "one_liner": "PRELIMINARY — no evidence yet",
-        "preliminary": true,
-        "has_score": false,
+        "score": 0.5,
+        "verdict_key": "AVOID",
+        "verdict_label": "AVOID",
+        "verdict_emoji": "🔴",
+        "verdict_color": "#9E2B25",
+        "paragraph": "The strongest argument for Oswal Cables is that there is no strong positive signal on the table yet. Against it: the QIB book is only 0.1x — institutions are not showing up, which is the single most reliable warning sign in this market. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
+        "one_liner": "AVOID (QIB 0.1x · total 0.2x)",
+        "preliminary": false,
+        "has_score": true,
         "flags": [],
-        "components": [],
-        "modifiers": [
-          "No scorable input available"
+        "components": [
+          {
+            "key": "qib",
+            "label": "QIB subscription",
+            "raw_value": 0.06,
+            "normalised": 0.003,
+            "base_weight": 30.0,
+            "calibration_multiplier": 1.322,
+            "effective_weight": 39.66,
+            "contribution": 0.22,
+            "note": "0.06x vs 20x for full credit · calibrated ×1.32 on 79% (n=29)"
+          },
+          {
+            "key": "total_subscription",
+            "label": "Overall subscription",
+            "raw_value": 0.24,
+            "normalised": 0.0096,
+            "base_weight": 15.0,
+            "calibration_multiplier": 1.0,
+            "effective_weight": 15.0,
+            "contribution": 0.26,
+            "note": "0.24x overall · not calibrated"
+          }
         ],
-        "strongest_for": "nothing yet",
-        "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-25T12:09:14.973702+00:00"
+        "modifiers": [],
+        "strongest_for": "there is no strong positive signal on the table yet",
+        "strongest_against": "the QIB book is only 0.1x — institutions are not showing up, which is the single most reliable warning sign in this market",
+        "created_at": "2026-12-28T14:10:49.280431+00:00"
       },
       "flags": [],
       "delta": null
@@ -1219,7 +1037,7 @@
       "name": "Shriram Food Industry",
       "slug": "shriram-food-industry",
       "segment": "MAINBOARD",
-      "status": "UPCOMING",
+      "status": "OPEN",
       "open_date": "2026-12-28",
       "close_date": "2026-12-30",
       "allotment_date": null,
@@ -1234,12 +1052,12 @@
       "ofs_cr": null,
       "ofs_pct": null,
       "subscription": {
-        "qib": null,
-        "nii": null,
-        "retail": null,
-        "employee": null,
-        "total": null,
-        "updated_at": null
+        "qib": 7.89,
+        "nii": 0.95,
+        "retail": 0.27,
+        "employee": 0.67,
+        "total": 2.35,
+        "updated_at": "NSE · SFIL"
       },
       "gmp": null,
       "gmp_pct": null,
@@ -1269,27 +1087,59 @@
           "accuracy_label": "insufficient history (n=0)",
           "url": null,
           "is_synthetic": false
+        },
+        {
+          "source_name": "QIB signal",
+          "stance": "NEUTRAL",
+          "stance_label": "Neutral",
+          "rationale": "QIB book at 7.89x · overall 2.35x; institutions are in but short of the 10x bar.",
+          "accuracy_pct": 79.3,
+          "accuracy_n": 29,
+          "accuracy_label": "79% (n=29)",
+          "url": "https://www.chittorgarh.com/ipo/shriram-food-industry-ipo/2613/",
+          "is_synthetic": true
         }
       ],
       "take": {
         "ipo_slug": "shriram-food-industry",
-        "score": 0.0,
-        "verdict_key": "PRELIMINARY",
-        "verdict_label": "PRELIMINARY — no evidence yet",
-        "verdict_emoji": "⚪",
-        "verdict_color": "#6B6B63",
-        "paragraph": "Nothing has landed on Shriram Food Industry yet — no bidding data, no grey-market print and no named analyst on record. There is no honest score to give here, so this is a placeholder, not a call. Check back once the book opens. Final call is yours.",
-        "one_liner": "PRELIMINARY — no evidence yet",
-        "preliminary": true,
-        "has_score": false,
+        "score": 31.2,
+        "verdict_key": "AVOID",
+        "verdict_label": "AVOID",
+        "verdict_emoji": "🔴",
+        "verdict_color": "#9E2B25",
+        "paragraph": "The strongest argument for Shriram Food Industry is that there is no strong positive signal on the table yet. Against it: nothing in the evidence stands out as a red flag, which is itself worth double-checking. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
+        "one_liner": "AVOID (QIB 7.9x · total 2.4x)",
+        "preliminary": false,
+        "has_score": true,
         "flags": [],
-        "components": [],
-        "modifiers": [
-          "No scorable input available"
+        "components": [
+          {
+            "key": "qib",
+            "label": "QIB subscription",
+            "raw_value": 7.89,
+            "normalised": 0.3945,
+            "base_weight": 30.0,
+            "calibration_multiplier": 1.322,
+            "effective_weight": 39.66,
+            "contribution": 28.62,
+            "note": "7.89x vs 20x for full credit · calibrated ×1.32 on 79% (n=29)"
+          },
+          {
+            "key": "total_subscription",
+            "label": "Overall subscription",
+            "raw_value": 2.35,
+            "normalised": 0.094,
+            "base_weight": 15.0,
+            "calibration_multiplier": 1.0,
+            "effective_weight": 15.0,
+            "contribution": 2.58,
+            "note": "2.35x overall · not calibrated"
+          }
         ],
-        "strongest_for": "nothing yet",
-        "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-25T12:09:14.973711+00:00"
+        "modifiers": [],
+        "strongest_for": "there is no strong positive signal on the table yet",
+        "strongest_against": "nothing in the evidence stands out as a red flag, which is itself worth double-checking",
+        "created_at": "2026-12-28T14:10:49.280490+00:00"
       },
       "flags": [],
       "delta": null
@@ -1298,7 +1148,7 @@
       "name": "Transline Technologies",
       "slug": "transline-technologies",
       "segment": "MAINBOARD",
-      "status": "UPCOMING",
+      "status": "OPEN",
       "open_date": "2026-12-28",
       "close_date": "2026-12-30",
       "allotment_date": null,
@@ -1313,12 +1163,12 @@
       "ofs_cr": null,
       "ofs_pct": null,
       "subscription": {
-        "qib": null,
-        "nii": null,
-        "retail": null,
+        "qib": 0.54,
+        "nii": 0.9,
+        "retail": 0.37,
         "employee": null,
-        "total": null,
-        "updated_at": null
+        "total": 1.3,
+        "updated_at": "NSE · TRANSLINE"
       },
       "gmp": null,
       "gmp_pct": null,
@@ -1329,13 +1179,13 @@
       "evidence": [
         {
           "source_name": "Anil Singhvi",
-          "stance": "NO_VIEW",
-          "stance_label": "No view",
-          "rationale": "No Zee Business call found for this issue.",
+          "stance": "APPLY",
+          "stance_label": "Subscribe",
+          "rationale": "Zee Business: “Transline Technologies IPO Opens: Issue subscribed 37%; should you apply? Anil Singhvi shares his view - Zee Business”",
           "accuracy_pct": 77.8,
           "accuracy_n": 9,
           "accuracy_label": "78% (n=9)",
-          "url": null,
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQ3dIa29qREZNamFEY2VISHZKQ011UnRpU0pTXzBseXFsZmlMUWVQUUd5ejFzbHYwLVM1VHZ5aTVMSldqOXJ1Q3U2T0c3emx3UjFsSjNNbkdxWlEyTGVXVjJEV3kwbW4wTVRBbHY0RW1laWQ1cUJCZ21kRFBVcDFMX2JxNDBUeXlvdTdrN2V5ZGlLR01WdDdpOU9VRHlOM0R3cWh3Y0Q3Y09wdkxTeWlIT3EyTVF1T2pVdnMyeURTZ3ljNU94OHptbElvVW1UY2drUmhFem81aVJ1TlIzWEE?oc=5",
           "is_synthetic": false
         },
         {
@@ -1348,27 +1198,70 @@
           "accuracy_label": "insufficient history (n=0)",
           "url": null,
           "is_synthetic": false
+        },
+        {
+          "source_name": "QIB signal",
+          "stance": "AVOID",
+          "stance_label": "Avoid",
+          "rationale": "QIB book at 0.54x · overall 1.30x; institutional demand below 3x — thin.",
+          "accuracy_pct": 79.3,
+          "accuracy_n": 29,
+          "accuracy_label": "79% (n=29)",
+          "url": "https://www.chittorgarh.com/ipo/transline-technologies-ipo/2575/",
+          "is_synthetic": true
         }
       ],
       "take": {
         "ipo_slug": "transline-technologies",
-        "score": 0.0,
-        "verdict_key": "PRELIMINARY",
-        "verdict_label": "PRELIMINARY — no evidence yet",
-        "verdict_emoji": "⚪",
-        "verdict_color": "#6B6B63",
-        "paragraph": "Nothing has landed on Transline Technologies yet — no bidding data, no grey-market print and no named analyst on record. There is no honest score to give here, so this is a placeholder, not a call. Check back once the book opens. Final call is yours.",
-        "one_liner": "PRELIMINARY — no evidence yet",
-        "preliminary": true,
-        "has_score": false,
+        "score": 15.0,
+        "verdict_key": "AVOID",
+        "verdict_label": "AVOID",
+        "verdict_emoji": "🔴",
+        "verdict_color": "#9E2B25",
+        "paragraph": "The strongest argument for Transline Technologies is that Anil Singhvi has called it subscribe (78% (n=9)). Against it: the QIB book is only 0.5x — institutions are not showing up, which is the single most reliable warning sign in this market. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
+        "one_liner": "AVOID (QIB 0.5x · total 1.3x · Singhvi: Subscribe)",
+        "preliminary": false,
+        "has_score": true,
         "flags": [],
-        "components": [],
-        "modifiers": [
-          "No scorable input available"
+        "components": [
+          {
+            "key": "qib",
+            "label": "QIB subscription",
+            "raw_value": 0.54,
+            "normalised": 0.027,
+            "base_weight": 30.0,
+            "calibration_multiplier": 1.322,
+            "effective_weight": 39.66,
+            "contribution": 1.72,
+            "note": "0.54x vs 20x for full credit · calibrated ×1.32 on 79% (n=29)"
+          },
+          {
+            "key": "total_subscription",
+            "label": "Overall subscription",
+            "raw_value": 1.3,
+            "normalised": 0.052,
+            "base_weight": 15.0,
+            "calibration_multiplier": 1.0,
+            "effective_weight": 15.0,
+            "contribution": 1.25,
+            "note": "1.30x overall · not calibrated"
+          },
+          {
+            "key": "singhvi",
+            "label": "Anil Singhvi",
+            "raw_value": null,
+            "normalised": 1.0,
+            "base_weight": 7.5,
+            "calibration_multiplier": 1.0,
+            "effective_weight": 7.5,
+            "contribution": 12.07,
+            "note": "called it Subscribe · uncalibrated (n=9 < 10)"
+          }
         ],
-        "strongest_for": "nothing yet",
-        "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-25T12:09:14.973719+00:00"
+        "modifiers": [],
+        "strongest_for": "Anil Singhvi has called it subscribe (78% (n=9))",
+        "strongest_against": "the QIB book is only 0.5x — institutions are not showing up, which is the single most reliable warning sign in this market",
+        "created_at": "2026-12-28T14:10:49.280551+00:00"
       },
       "flags": [],
       "delta": null
@@ -1937,30 +1830,48 @@
   ],
   "sources_ok": [
     "chittorgarh",
+    "nse_subscription",
     "qib_signal",
     "singhvi",
+    "sandeep_jain",
     "brokers"
   ],
   "sources_failed": [
+    "ipowatch: calendar table empty — check SELECTORS",
     "chittorgarh: no rows for sme — check SELECTORS",
-    "nse: current-issue feed empty or unreachable",
-    "chittorgarh: live subscription table empty — check SELECTORS",
     "ipowatch: listing table empty — check SELECTORS",
     "chittorgarh: listing performance table empty — check SELECTORS",
     "gmp: gmp_primary returned no rows — check SELECTORS",
     "gmp: gmp_fallback returned no rows — check SELECTORS",
-    "gmp: no GMP data from investorgain or ipowatch",
-    "sandeep_jain: every discovery route (zeebiz, Google News, DuckDuckGo) returned nothing"
+    "gmp: no GMP data from investorgain or ipowatch"
   ],
   "calendar_readable": true,
-  "expert_calls": [],
+  "expert_calls": [
+    {
+      "symbol": null,
+      "ipoSlug": "transline-technologies",
+      "ipoName": "Transline Technologies",
+      "segment": "MAINBOARD",
+      "expert": "Anil Singhvi",
+      "call": "subscribe",
+      "stanceNormalised": "APPLY",
+      "target": null,
+      "stop": null,
+      "rationale": "Zee Business: “Transline Technologies IPO Opens: Issue subscribed 37%; should you apply? Anil Singhvi shares his view - Zee Business”",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQ3dIa29qREZNamFEY2VISHZKQ011UnRpU0pTXzBseXFsZmlMUWVQUUd5ejFzbHYwLVM1VHZ5aTVMSldqOXJ1Q3U2T0c3emx3UjFsSjNNbkdxWlEyTGVXVjJEV3kwbW4wTVRBbHY0RW1laWQ1cUJCZ21kRFBVcDFMX2JxNDBUeXlvdTdrN2V5ZGlLR01WdDdpOU9VRHlOM0R3cWh3Y0Q3Y09wdkxTeWlIT3EyTVF1T2pVdnMyeURTZ3ljNU94OHptbElvVW1UY2drUmhFem81aVJ1TlIzWEE?oc=5",
+      "seenAt": "2026-12-28T06:18:57+00:00",
+      "capturedAt": "2026-12-21T12:55:29.828968+00:00",
+      "source": "Zee Business",
+      "listingDate": null
+    }
+  ],
   "expert_coverage": [
     {
       "expert": "Anil Singhvi",
       "queried": 3,
-      "calls": 0,
-      "noView": 3,
-      "unreachable": 1,
+      "calls": 1,
+      "noView": 2,
+      "unreachable": 0,
       "droppedNoUrl": 0
     },
     {
@@ -1968,7 +1879,7 @@
       "queried": 3,
       "calls": 0,
       "noView": 3,
-      "unreachable": 3,
+      "unreachable": 2,
       "droppedNoUrl": 0
     }
   ],
@@ -2010,7 +1921,7 @@
       "ipo_slug": "shriram-food-industry",
       "ipoName": "Shriram Food Industry",
       "reachable": true,
-      "expertsChecked": 1,
+      "expertsChecked": 2,
       "expertsTotal": 2,
       "routes": [
         {
@@ -2027,12 +1938,13 @@
         },
         {
           "expert": "Sandeep Jain",
-          "reachable": false,
+          "reachable": true,
           "via": null,
-          "answeredRoutes": [],
+          "answeredRoutes": [
+            "Google News RSS"
+          ],
           "quietRoutes": [
             "zeebiz search",
-            "Google News RSS",
             "DuckDuckGo"
           ]
         }
@@ -2042,19 +1954,19 @@
       "ipoSlug": "transline-technologies",
       "ipo_slug": "transline-technologies",
       "ipoName": "Transline Technologies",
-      "reachable": false,
-      "expertsChecked": 0,
+      "reachable": true,
+      "expertsChecked": 1,
       "expertsTotal": 2,
       "routes": [
         {
           "expert": "Anil Singhvi",
-          "reachable": false,
-          "via": null,
-          "answeredRoutes": [],
+          "reachable": true,
+          "via": "Google News RSS",
+          "answeredRoutes": [
+            "Google News RSS"
+          ],
           "quietRoutes": [
-            "zeebiz search",
-            "Google News RSS",
-            "DuckDuckGo"
+            "zeebiz search"
           ]
         },
         {
@@ -2087,7 +1999,7 @@
     {
       "source": "singhvi",
       "ok": true,
-      "reason": "zeebiz search: HTTP 404 — route dropped after 3 in a row; Google News RSS: 1 match(es) from 2/3 responses; DuckDuckGo: responded, nothing in the result set",
+      "reason": "zeebiz search: HTTP 403 — route dropped after 3 in a row; Google News RSS: 2 match(es) from 3/3 responses; DuckDuckGo: responded, nothing in the result set",
       "routes": [
         {
           "route": "zeebiz search",
@@ -2095,19 +2007,19 @@
           "answered": 0,
           "hits": 0,
           "dropped": true,
-          "reason": "HTTP 404 — route dropped after 3 in a row"
+          "reason": "HTTP 403 — route dropped after 3 in a row"
         },
         {
           "route": "Google News RSS",
           "attempted": 3,
-          "answered": 2,
-          "hits": 1,
+          "answered": 3,
+          "hits": 2,
           "dropped": false,
-          "reason": "1 match(es) from 2/3 responses"
+          "reason": "2 match(es) from 3/3 responses"
         },
         {
           "route": "DuckDuckGo",
-          "attempted": 2,
+          "attempted": 1,
           "answered": 0,
           "hits": 0,
           "dropped": false,
@@ -2117,8 +2029,8 @@
     },
     {
       "source": "sandeep_jain",
-      "ok": false,
-      "reason": "sandeep_jain: every discovery route (zeebiz, Google News, DuckDuckGo) returned nothing",
+      "ok": true,
+      "reason": "zeebiz search: HTTP 403 — route dropped after 3 in a row; Google News RSS: responded 1/3, no matching item; DuckDuckGo: responded, nothing in the result set — route dropped after 3 in a row",
       "routes": [
         {
           "route": "zeebiz search",
@@ -2126,15 +2038,15 @@
           "answered": 0,
           "hits": 0,
           "dropped": true,
-          "reason": "HTTP 404 — route dropped after 3 in a row"
+          "reason": "HTTP 403 — route dropped after 3 in a row"
         },
         {
           "route": "Google News RSS",
           "attempted": 3,
-          "answered": 0,
+          "answered": 1,
           "hits": 0,
-          "dropped": true,
-          "reason": "responded, nothing in the result set — route dropped after 3 in a row"
+          "dropped": false,
+          "reason": "responded 1/3, no matching item"
         },
         {
           "route": "DuckDuckGo",
