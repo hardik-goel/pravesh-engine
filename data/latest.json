@@ -4,13 +4,13 @@
     "name": "Trinetra Pravesh",
     "tagline": "IPO intelligence — evidence first."
   },
-  "generated_at": "2026-12-28T21:07:36.243050+00:00",
-  "generated_at_market": "29 Dec 2026, 02:37 IST",
-  "generated_at_ist": "2026-12-29T02:37:05.110714+05:30",
+  "generated_at": "2026-12-29T13:29:21.645940+00:00",
+  "generated_at_market": "29 Dec 2026, 18:58 IST",
+  "generated_at_ist": "2026-12-29T18:58:38.679784+05:30",
   "run_date": "2026-12-29",
-  "slot": "afternoon",
-  "slot_label": "afternoon update",
-  "slot_headline": "29 Dec · 02:37 IST · afternoon update",
+  "slot": "morning",
+  "slot_label": "morning report",
+  "slot_headline": "29 Dec · 18:58 IST · morning report",
   "counts": {
     "open": 3,
     "closing_tomorrow": 3,
@@ -114,7 +114,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-28T21:07:36.241443+00:00"
+        "created_at": "2026-12-29T13:29:21.644548+00:00"
       },
       "flags": [],
       "delta": null
@@ -204,7 +204,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-28T21:07:36.241487+00:00"
+        "created_at": "2026-12-29T13:29:21.644581+00:00"
       },
       "flags": [],
       "delta": null
@@ -294,7 +294,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-28T21:07:36.241505+00:00"
+        "created_at": "2026-12-29T13:29:21.644595+00:00"
       },
       "flags": [],
       "delta": null
@@ -407,7 +407,7 @@
         ],
         "strongest_for": "Anil Singhvi has called it subscribe (78% (n=9))",
         "strongest_against": "bidding data has not been published yet, so demand is unproven",
-        "created_at": "2026-12-28T21:07:36.241629+00:00"
+        "created_at": "2026-12-29T13:29:21.644685+00:00"
       },
       "flags": [],
       "delta": null
@@ -497,7 +497,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-28T21:07:36.241697+00:00"
+        "created_at": "2026-12-29T13:29:21.644765+00:00"
       },
       "flags": [],
       "delta": null
@@ -521,11 +521,11 @@
       "ofs_cr": null,
       "ofs_pct": null,
       "subscription": {
-        "qib": 0.06,
-        "nii": 0.34,
-        "retail": 0.32,
+        "qib": 0.23,
+        "nii": 1.43,
+        "retail": 0.95,
         "employee": null,
-        "total": 0.24,
+        "total": 0.78,
         "updated_at": "NSE · OSWALCABLE"
       },
       "gmp": null,
@@ -561,7 +561,7 @@
           "source_name": "QIB signal",
           "stance": "AVOID",
           "stance_label": "Avoid",
-          "rationale": "QIB book at 0.06x · overall 0.24x; institutional demand below 3x — thin.",
+          "rationale": "QIB book at 0.23x · overall 0.78x; institutional demand below 3x — thin.",
           "accuracy_pct": 79.3,
           "accuracy_n": 29,
           "accuracy_label": "79% (n=29)",
@@ -571,13 +571,13 @@
       ],
       "take": {
         "ipo_slug": "oswal-cables",
-        "score": 0.5,
+        "score": 1.7,
         "verdict_key": "AVOID",
         "verdict_label": "AVOID",
         "verdict_emoji": "🔴",
         "verdict_color": "#9E2B25",
-        "paragraph": "The strongest argument for Oswal Cables is that there is no strong positive signal on the table yet. Against it: the QIB book is only 0.1x — institutions are not showing up, which is the single most reliable warning sign in this market. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
-        "one_liner": "AVOID (QIB 0.1x · total 0.2x)",
+        "paragraph": "The strongest argument for Oswal Cables is that there is no strong positive signal on the table yet. Against it: the QIB book is only 0.2x — institutions are not showing up, which is the single most reliable warning sign in this market. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
+        "one_liner": "AVOID (QIB 0.2x · total 0.8x)",
         "preliminary": false,
         "has_score": true,
         "flags": [],
@@ -585,30 +585,30 @@
           {
             "key": "qib",
             "label": "QIB subscription",
-            "raw_value": 0.06,
-            "normalised": 0.003,
+            "raw_value": 0.23,
+            "normalised": 0.0115,
             "base_weight": 30.0,
             "calibration_multiplier": 1.322,
             "effective_weight": 39.66,
-            "contribution": 0.22,
-            "note": "0.06x vs 20x for full credit · calibrated ×1.32 on 79% (n=29)"
+            "contribution": 0.83,
+            "note": "0.23x vs 20x for full credit · calibrated ×1.32 on 79% (n=29)"
           },
           {
             "key": "total_subscription",
             "label": "Overall subscription",
-            "raw_value": 0.24,
-            "normalised": 0.0096,
+            "raw_value": 0.78,
+            "normalised": 0.0312,
             "base_weight": 15.0,
             "calibration_multiplier": 1.0,
             "effective_weight": 15.0,
-            "contribution": 0.26,
-            "note": "0.24x overall · not calibrated"
+            "contribution": 0.86,
+            "note": "0.78x overall · not calibrated"
           }
         ],
         "modifiers": [],
         "strongest_for": "there is no strong positive signal on the table yet",
-        "strongest_against": "the QIB book is only 0.1x — institutions are not showing up, which is the single most reliable warning sign in this market",
-        "created_at": "2026-12-28T21:07:36.241874+00:00"
+        "strongest_against": "the QIB book is only 0.2x — institutions are not showing up, which is the single most reliable warning sign in this market",
+        "created_at": "2026-12-29T13:29:21.644863+00:00"
       },
       "flags": [],
       "delta": null
@@ -632,11 +632,11 @@
       "ofs_cr": null,
       "ofs_pct": null,
       "subscription": {
-        "qib": 7.89,
-        "nii": 0.95,
-        "retail": 0.27,
-        "employee": 0.67,
-        "total": 2.35,
+        "qib": 8.02,
+        "nii": 2.28,
+        "retail": 1.21,
+        "employee": 2.09,
+        "total": 4.51,
         "updated_at": "NSE · SFIL"
       },
       "gmp": null,
@@ -672,7 +672,7 @@
           "source_name": "QIB signal",
           "stance": "NEUTRAL",
           "stance_label": "Neutral",
-          "rationale": "QIB book at 7.89x · overall 2.35x; institutions are in but short of the 10x bar.",
+          "rationale": "QIB book at 8.02x · overall 4.51x; institutions are in but short of the 10x bar.",
           "accuracy_pct": 79.3,
           "accuracy_n": 29,
           "accuracy_label": "79% (n=29)",
@@ -682,13 +682,13 @@
       ],
       "take": {
         "ipo_slug": "shriram-food-industry",
-        "score": 31.2,
+        "score": 34.1,
         "verdict_key": "AVOID",
         "verdict_label": "AVOID",
         "verdict_emoji": "🔴",
         "verdict_color": "#9E2B25",
-        "paragraph": "The strongest argument for Shriram Food Industry is that there is no strong positive signal on the table yet. Against it: nothing in the evidence stands out as a red flag, which is itself worth double-checking. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
-        "one_liner": "AVOID (QIB 7.9x · total 2.4x)",
+        "paragraph": "The strongest argument for Shriram Food Industry is that the book is 4.5x subscribed overall. Against it: nothing in the evidence stands out as a red flag, which is itself worth double-checking. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
+        "one_liner": "AVOID (QIB 8.0x · total 4.5x)",
         "preliminary": false,
         "has_score": true,
         "flags": [],
@@ -696,30 +696,30 @@
           {
             "key": "qib",
             "label": "QIB subscription",
-            "raw_value": 7.89,
-            "normalised": 0.3945,
+            "raw_value": 8.02,
+            "normalised": 0.401,
             "base_weight": 30.0,
             "calibration_multiplier": 1.322,
             "effective_weight": 39.66,
-            "contribution": 28.62,
-            "note": "7.89x vs 20x for full credit · calibrated ×1.32 on 79% (n=29)"
+            "contribution": 29.1,
+            "note": "8.02x vs 20x for full credit · calibrated ×1.32 on 79% (n=29)"
           },
           {
             "key": "total_subscription",
             "label": "Overall subscription",
-            "raw_value": 2.35,
-            "normalised": 0.094,
+            "raw_value": 4.51,
+            "normalised": 0.1804,
             "base_weight": 15.0,
             "calibration_multiplier": 1.0,
             "effective_weight": 15.0,
-            "contribution": 2.58,
-            "note": "2.35x overall · not calibrated"
+            "contribution": 4.95,
+            "note": "4.51x overall · not calibrated"
           }
         ],
         "modifiers": [],
-        "strongest_for": "there is no strong positive signal on the table yet",
+        "strongest_for": "the book is 4.5x subscribed overall",
         "strongest_against": "nothing in the evidence stands out as a red flag, which is itself worth double-checking",
-        "created_at": "2026-12-28T21:07:36.242002+00:00"
+        "created_at": "2026-12-29T13:29:21.645004+00:00"
       },
       "flags": [],
       "delta": null
@@ -743,11 +743,11 @@
       "ofs_cr": null,
       "ofs_pct": null,
       "subscription": {
-        "qib": 0.54,
-        "nii": 0.9,
-        "retail": 0.37,
+        "qib": 0.67,
+        "nii": 3.33,
+        "retail": 1.33,
         "employee": null,
-        "total": 1.3,
+        "total": 2.46,
         "updated_at": "NSE · TRANSLINE"
       },
       "gmp": null,
@@ -759,13 +759,13 @@
       "evidence": [
         {
           "source_name": "Anil Singhvi",
-          "stance": "APPLY",
-          "stance_label": "Subscribe",
-          "rationale": "Zee Business: “Transline Technologies IPO Opens: Issue subscribed 37%; should you apply? Anil Singhvi shares his view - Zee Business”",
+          "stance": "AVOID",
+          "stance_label": "Avoid",
+          "rationale": "Zee Business: “Transline Technologies IPO Day 2: Issue subscribed 1.96 times so far; apply or avoid? Anil Singhvi shares his view - Zee Business”",
           "accuracy_pct": 77.8,
           "accuracy_n": 9,
           "accuracy_label": "78% (n=9)",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQ3dIa29qREZNamFEY2VISHZKQ011UnRpU0pTXzBseXFsZmlMUWVQUUd5ejFzbHYwLVM1VHZ5aTVMSldqOXJ1Q3U2T0c3emx3UjFsSjNNbkdxWlEyTGVXVjJEV3kwbW4wTVRBbHY0RW1laWQ1cUJCZ21kRFBVcDFMX2JxNDBUeXlvdTdrN2V5ZGlLR01WdDdpOU9VRHlOM0R3cWh3Y0Q3Y09wdkxTeWlIT3EyTVF1T2pVdnMyeURTZ3ljNU94OHptbElvVW1UY2drUmhFem81aVJ1TlIzWEE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUlpSRHJkd3JjemY3RXpldkRTNnl1aGllcWwwck5zLVBIVEVmaTJUY3JFOEJuYWN3NTUtcUpnaWw2TzhqS19RRnZsaHFPRnpObmZFM19fTmE5SEM0LXBoMmJUbWZvVEFEcVMxN25zcWZ3SHRBSk15QU5WdEl5TFNpX19iUGNEUE5iUkNJUDliOTVSRVV3Qm9IdzZMNG5fU09HdzJlNUV5LWg1eV84Z2lNOS10TmZKX0lI?oc=5",
           "is_synthetic": false
         },
         {
@@ -783,7 +783,7 @@
           "source_name": "QIB signal",
           "stance": "AVOID",
           "stance_label": "Avoid",
-          "rationale": "QIB book at 0.54x · overall 1.30x; institutional demand below 3x — thin.",
+          "rationale": "QIB book at 0.67x · overall 2.46x; institutional demand below 3x — thin.",
           "accuracy_pct": 79.3,
           "accuracy_n": 29,
           "accuracy_label": "79% (n=29)",
@@ -793,57 +793,61 @@
       ],
       "take": {
         "ipo_slug": "transline-technologies",
-        "score": 15.0,
+        "score": 4.5,
         "verdict_key": "AVOID",
         "verdict_label": "AVOID",
         "verdict_emoji": "🔴",
         "verdict_color": "#9E2B25",
-        "paragraph": "The strongest argument for Transline Technologies is that Anil Singhvi has called it subscribe (78% (n=9)). Against it: the QIB book is only 0.5x — institutions are not showing up, which is the single most reliable warning sign in this market. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
-        "one_liner": "AVOID (QIB 0.5x · total 1.3x · Singhvi: Subscribe)",
+        "paragraph": "Read the red banner above first — Anil Singhvi, a source with a real track record, is against this one. The strongest argument for Transline Technologies is that there is no strong positive signal on the table yet. Against it: Anil Singhvi has told viewers to avoid it (78% (n=9)). That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
+        "one_liner": "AVOID (QIB 0.7x · total 2.5x · Singhvi: Avoid)",
         "preliminary": false,
         "has_score": true,
-        "flags": [],
+        "flags": [
+          "⚠ Anil Singhvi says AVOID"
+        ],
         "components": [
           {
             "key": "qib",
             "label": "QIB subscription",
-            "raw_value": 0.54,
-            "normalised": 0.027,
+            "raw_value": 0.67,
+            "normalised": 0.0335,
             "base_weight": 30.0,
             "calibration_multiplier": 1.322,
             "effective_weight": 39.66,
-            "contribution": 1.72,
-            "note": "0.54x vs 20x for full credit · calibrated ×1.32 on 79% (n=29)"
+            "contribution": 2.14,
+            "note": "0.67x vs 20x for full credit · calibrated ×1.32 on 79% (n=29)"
           },
           {
             "key": "total_subscription",
             "label": "Overall subscription",
-            "raw_value": 1.3,
-            "normalised": 0.052,
+            "raw_value": 2.46,
+            "normalised": 0.0984,
             "base_weight": 15.0,
             "calibration_multiplier": 1.0,
             "effective_weight": 15.0,
-            "contribution": 1.25,
-            "note": "1.30x overall · not calibrated"
+            "contribution": 2.37,
+            "note": "2.46x overall · not calibrated"
           },
           {
             "key": "singhvi",
             "label": "Anil Singhvi",
             "raw_value": null,
-            "normalised": 1.0,
+            "normalised": 0.0,
             "base_weight": 7.5,
             "calibration_multiplier": 1.0,
             "effective_weight": 7.5,
-            "contribution": 12.07,
-            "note": "called it Subscribe · uncalibrated (n=9 < 10)"
+            "contribution": 0.0,
+            "note": "called it Avoid · uncalibrated (n=9 < 10)"
           }
         ],
         "modifiers": [],
-        "strongest_for": "Anil Singhvi has called it subscribe (78% (n=9))",
-        "strongest_against": "the QIB book is only 0.5x — institutions are not showing up, which is the single most reliable warning sign in this market",
-        "created_at": "2026-12-28T21:07:36.242156+00:00"
+        "strongest_for": "there is no strong positive signal on the table yet",
+        "strongest_against": "Anil Singhvi has told viewers to avoid it (78% (n=9))",
+        "created_at": "2026-12-29T13:29:21.645146+00:00"
       },
-      "flags": [],
+      "flags": [
+        "⚠ Anil Singhvi says AVOID"
+      ],
       "delta": null
     }
   ],
@@ -1433,13 +1437,13 @@
       "ipoName": "Transline Technologies",
       "segment": "MAINBOARD",
       "expert": "Anil Singhvi",
-      "call": "subscribe",
-      "stanceNormalised": "APPLY",
+      "call": "avoid",
+      "stanceNormalised": "AVOID",
       "target": null,
       "stop": null,
-      "rationale": "Zee Business: “Transline Technologies IPO Opens: Issue subscribed 37%; should you apply? Anil Singhvi shares his view - Zee Business”",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQ3dIa29qREZNamFEY2VISHZKQ011UnRpU0pTXzBseXFsZmlMUWVQUUd5ejFzbHYwLVM1VHZ5aTVMSldqOXJ1Q3U2T0c3emx3UjFsSjNNbkdxWlEyTGVXVjJEV3kwbW4wTVRBbHY0RW1laWQ1cUJCZ21kRFBVcDFMX2JxNDBUeXlvdTdrN2V5ZGlLR01WdDdpOU9VRHlOM0R3cWh3Y0Q3Y09wdkxTeWlIT3EyTVF1T2pVdnMyeURTZ3ljNU94OHptbElvVW1UY2drUmhFem81aVJ1TlIzWEE?oc=5",
-      "seenAt": "2026-12-28T06:18:57+00:00",
+      "rationale": "Zee Business: “Transline Technologies IPO Day 2: Issue subscribed 1.96 times so far; apply or avoid? Anil Singhvi shares his view - Zee Business”",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUlpSRHJkd3JjemY3RXpldkRTNnl1aGllcWwwck5zLVBIVEVmaTJUY3JFOEJuYWN3NTUtcUpnaWw2TzhqS19RRnZsaHFPRnpObmZFM19fTmE5SEM0LXBoMmJUbWZvVEFEcVMxN25zcWZ3SHRBSk15QU5WdEl5TFNpX19iUGNEUE5iUkNJUDliOTVSRVV3Qm9IdzZMNG5fU09HdzJlNUV5LWg1eV84Z2lNOS10TmZKX0lI?oc=5",
+      "seenAt": "2026-12-29T06:20:01+00:00",
       "capturedAt": "2026-12-21T12:55:29.828968+00:00",
       "source": "Zee Business",
       "listingDate": null
@@ -1451,7 +1455,7 @@
       "queried": 3,
       "calls": 1,
       "noView": 2,
-      "unreachable": 0,
+      "unreachable": 1,
       "droppedNoUrl": 0
     },
     {
@@ -1501,18 +1505,17 @@
       "ipo_slug": "shriram-food-industry",
       "ipoName": "Shriram Food Industry",
       "reachable": true,
-      "expertsChecked": 2,
+      "expertsChecked": 1,
       "expertsTotal": 2,
       "routes": [
         {
           "expert": "Anil Singhvi",
-          "reachable": true,
+          "reachable": false,
           "via": null,
-          "answeredRoutes": [
-            "Google News RSS"
-          ],
+          "answeredRoutes": [],
           "quietRoutes": [
             "zeebiz search",
+            "Google News RSS",
             "DuckDuckGo"
           ]
         },
@@ -1580,7 +1583,7 @@
     {
       "source": "singhvi",
       "ok": true,
-      "reason": "zeebiz search: HTTP 404 — route dropped after 3 in a row; Google News RSS: 2 match(es) from 3/3 responses; DuckDuckGo: responded, nothing in the result set",
+      "reason": "zeebiz search: HTTP 404 — route dropped after 3 in a row; Google News RSS: 2 match(es) from 2/3 responses; DuckDuckGo: responded, nothing in the result set",
       "routes": [
         {
           "route": "zeebiz search",
@@ -1593,10 +1596,10 @@
         {
           "route": "Google News RSS",
           "attempted": 3,
-          "answered": 3,
+          "answered": 2,
           "hits": 2,
           "dropped": false,
-          "reason": "2 match(es) from 3/3 responses"
+          "reason": "2 match(es) from 2/3 responses"
         },
         {
           "route": "DuckDuckGo",
