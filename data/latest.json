@@ -4,18 +4,18 @@
     "name": "Trinetra Pravesh",
     "tagline": "IPO intelligence — evidence first."
   },
-  "generated_at": "2026-12-30T12:47:19.060841+00:00",
-  "generated_at_market": "30 Dec 2026, 18:16 IST",
-  "generated_at_ist": "2026-12-30T18:16:45.562568+05:30",
-  "run_date": "2026-12-30",
+  "generated_at": "2026-12-31T13:01:35.997257+00:00",
+  "generated_at_market": "31 Dec 2026, 18:31 IST",
+  "generated_at_ist": "2026-12-31T18:31:23.549940+05:30",
+  "run_date": "2026-12-31",
   "slot": "morning",
   "slot_label": "morning report",
-  "slot_headline": "30 Dec · 18:16 IST · morning report",
+  "slot_headline": "31 Dec · 18:31 IST · morning report",
   "counts": {
-    "open": 3,
-    "closing_tomorrow": 3,
+    "open": 0,
+    "closing_tomorrow": 0,
     "upcoming": 0,
-    "watch": 3
+    "watch": 6
   },
   "ipos": [
     {
@@ -27,9 +27,9 @@
       "close_date": "2026-12-24",
       "allotment_date": null,
       "listing_date": null,
-      "price_band_low": null,
-      "price_band_high": null,
-      "price_band_label": "—",
+      "price_band_low": 136.0,
+      "price_band_high": 136.0,
+      "price_band_label": "₹136",
       "lot_size": null,
       "min_investment": null,
       "issue_size_cr": null,
@@ -103,7 +103,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-30T12:47:19.059856+00:00"
+        "created_at": "2026-12-31T13:01:35.996537+00:00"
       },
       "flags": [],
       "delta": null
@@ -117,9 +117,9 @@
       "close_date": "2026-12-24",
       "allotment_date": null,
       "listing_date": null,
-      "price_band_low": null,
-      "price_band_high": null,
-      "price_band_label": "—",
+      "price_band_low": 98.0,
+      "price_band_high": 98.0,
+      "price_band_label": "₹98",
       "lot_size": null,
       "min_investment": null,
       "issue_size_cr": null,
@@ -216,7 +216,7 @@
         ],
         "strongest_for": "Anil Singhvi has called it subscribe (78% (n=9))",
         "strongest_against": "bidding data has not been published yet, so demand is unproven",
-        "created_at": "2026-12-30T12:47:19.059977+00:00"
+        "created_at": "2026-12-31T13:01:35.996633+00:00"
       },
       "flags": [],
       "delta": null
@@ -230,9 +230,9 @@
       "close_date": "2026-12-24",
       "allotment_date": null,
       "listing_date": null,
-      "price_band_low": null,
-      "price_band_high": null,
-      "price_band_label": "—",
+      "price_band_low": 142.0,
+      "price_band_high": 142.0,
+      "price_band_label": "₹142",
       "lot_size": null,
       "min_investment": null,
       "issue_size_cr": null,
@@ -306,7 +306,7 @@
         ],
         "strongest_for": "nothing yet",
         "strongest_against": "no data of any kind has been published",
-        "created_at": "2026-12-30T12:47:19.060015+00:00"
+        "created_at": "2026-12-31T13:01:35.996668+00:00"
       },
       "flags": [],
       "delta": null
@@ -315,7 +315,7 @@
       "name": "Oswal Cables",
       "slug": "oswal-cables",
       "segment": "MAINBOARD",
-      "status": "OPEN",
+      "status": "CLOSED",
       "open_date": "2026-12-28",
       "close_date": "2026-12-30",
       "allotment_date": null,
@@ -330,19 +330,19 @@
       "ofs_cr": null,
       "ofs_pct": null,
       "subscription": {
-        "qib": 0.56,
-        "nii": 8.81,
-        "retail": 2.77,
+        "qib": null,
+        "nii": null,
+        "retail": null,
         "employee": null,
-        "total": 3.65,
-        "updated_at": "NSE · OSWALCABLE"
+        "total": null,
+        "updated_at": null
       },
       "gmp": null,
       "gmp_pct": null,
       "gmp_source": null,
       "detail_url": "https://www.chittorgarh.com/ipo/oswal-cables-ipo/2677/",
       "exchange": null,
-      "closing_tomorrow": true,
+      "closing_tomorrow": false,
       "evidence": [
         {
           "source_name": "Anil Singhvi",
@@ -380,44 +380,23 @@
       ],
       "take": {
         "ipo_slug": "oswal-cables",
-        "score": 6.0,
-        "verdict_key": "AVOID",
-        "verdict_label": "AVOID",
-        "verdict_emoji": "🔴",
-        "verdict_color": "#9E2B25",
-        "paragraph": "The strongest argument for Oswal Cables is that the book is 3.6x subscribed overall. Against it: the QIB book is only 0.6x — institutions are not showing up, which is the single most reliable warning sign in this market. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
-        "one_liner": "AVOID (QIB 0.6x · total 3.6x)",
-        "preliminary": false,
-        "has_score": true,
+        "score": 0.0,
+        "verdict_key": "PRELIMINARY",
+        "verdict_label": "PRELIMINARY — no evidence yet",
+        "verdict_emoji": "⚪",
+        "verdict_color": "#6B6B63",
+        "paragraph": "Nothing has landed on Oswal Cables yet — no bidding data, no grey-market print and no named analyst on record. There is no honest score to give here, so this is a placeholder, not a call. Check back once the book opens. Final call is yours.",
+        "one_liner": "PRELIMINARY — no evidence yet",
+        "preliminary": true,
+        "has_score": false,
         "flags": [],
-        "components": [
-          {
-            "key": "qib",
-            "label": "QIB subscription",
-            "raw_value": 0.56,
-            "normalised": 0.028,
-            "base_weight": 30.0,
-            "calibration_multiplier": 1.322,
-            "effective_weight": 39.66,
-            "contribution": 2.03,
-            "note": "0.56x vs 20x for full credit · calibrated ×1.32 on 79% (n=29)"
-          },
-          {
-            "key": "total_subscription",
-            "label": "Overall subscription",
-            "raw_value": 3.65,
-            "normalised": 0.146,
-            "base_weight": 15.0,
-            "calibration_multiplier": 1.0,
-            "effective_weight": 15.0,
-            "contribution": 4.01,
-            "note": "3.65x overall · not calibrated"
-          }
+        "components": [],
+        "modifiers": [
+          "No scorable input available"
         ],
-        "modifiers": [],
-        "strongest_for": "the book is 3.6x subscribed overall",
-        "strongest_against": "the QIB book is only 0.6x — institutions are not showing up, which is the single most reliable warning sign in this market",
-        "created_at": "2026-12-30T12:47:19.060086+00:00"
+        "strongest_for": "nothing yet",
+        "strongest_against": "no data of any kind has been published",
+        "created_at": "2026-12-31T13:01:35.996730+00:00"
       },
       "flags": [],
       "delta": null
@@ -426,7 +405,7 @@
       "name": "Shriram Food Industry",
       "slug": "shriram-food-industry",
       "segment": "MAINBOARD",
-      "status": "OPEN",
+      "status": "CLOSED",
       "open_date": "2026-12-28",
       "close_date": "2026-12-30",
       "allotment_date": null,
@@ -441,19 +420,19 @@
       "ofs_cr": null,
       "ofs_pct": null,
       "subscription": {
-        "qib": 11.0,
-        "nii": 10.42,
-        "retail": 4.13,
-        "employee": 5.14,
-        "total": 9.14,
-        "updated_at": "NSE · SFIL"
+        "qib": null,
+        "nii": null,
+        "retail": null,
+        "employee": null,
+        "total": null,
+        "updated_at": null
       },
       "gmp": null,
       "gmp_pct": null,
       "gmp_source": null,
       "detail_url": "https://www.chittorgarh.com/ipo/shriram-food-industry-ipo/2613/",
       "exchange": null,
-      "closing_tomorrow": true,
+      "closing_tomorrow": false,
       "evidence": [
         {
           "source_name": "Anil Singhvi",
@@ -491,44 +470,23 @@
       ],
       "take": {
         "ipo_slug": "shriram-food-industry",
-        "score": 49.9,
-        "verdict_key": "RISKY",
-        "verdict_label": "RISKY — high risk appetite only",
-        "verdict_emoji": "🟡",
-        "verdict_color": "#9A7407",
-        "paragraph": "The strongest argument for Shriram Food Industry is that institutions have taken the QIB book to 11.0x, which is real money committing before listing. Against it: nothing in the evidence stands out as a red flag, which is itself worth double-checking. That is a thin case: worth a shot only if you carry genuine risk appetite and can sit on the position if listing disappoints. Final call is yours.",
-        "one_liner": "RISKY — high risk appetite only (QIB 11.0x · total 9.1x)",
-        "preliminary": false,
-        "has_score": true,
+        "score": 0.0,
+        "verdict_key": "PRELIMINARY",
+        "verdict_label": "PRELIMINARY — no evidence yet",
+        "verdict_emoji": "⚪",
+        "verdict_color": "#6B6B63",
+        "paragraph": "Nothing has landed on Shriram Food Industry yet — no bidding data, no grey-market print and no named analyst on record. There is no honest score to give here, so this is a placeholder, not a call. Check back once the book opens. Final call is yours.",
+        "one_liner": "PRELIMINARY — no evidence yet",
+        "preliminary": true,
+        "has_score": false,
         "flags": [],
-        "components": [
-          {
-            "key": "qib",
-            "label": "QIB subscription",
-            "raw_value": 11.0,
-            "normalised": 0.55,
-            "base_weight": 30.0,
-            "calibration_multiplier": 1.322,
-            "effective_weight": 39.66,
-            "contribution": 39.91,
-            "note": "11.00x vs 20x for full credit · calibrated ×1.32 on 79% (n=29)"
-          },
-          {
-            "key": "total_subscription",
-            "label": "Overall subscription",
-            "raw_value": 9.14,
-            "normalised": 0.3656,
-            "base_weight": 15.0,
-            "calibration_multiplier": 1.0,
-            "effective_weight": 15.0,
-            "contribution": 10.03,
-            "note": "9.14x overall · not calibrated"
-          }
+        "components": [],
+        "modifiers": [
+          "No scorable input available"
         ],
-        "modifiers": [],
-        "strongest_for": "institutions have taken the QIB book to 11.0x, which is real money committing before listing",
-        "strongest_against": "nothing in the evidence stands out as a red flag, which is itself worth double-checking",
-        "created_at": "2026-12-30T12:47:19.060158+00:00"
+        "strongest_for": "nothing yet",
+        "strongest_against": "no data of any kind has been published",
+        "created_at": "2026-12-31T13:01:35.996738+00:00"
       },
       "flags": [],
       "delta": null
@@ -537,7 +495,7 @@
       "name": "Transline Technologies",
       "slug": "transline-technologies",
       "segment": "MAINBOARD",
-      "status": "OPEN",
+      "status": "CLOSED",
       "open_date": "2026-12-28",
       "close_date": "2026-12-30",
       "allotment_date": null,
@@ -552,19 +510,19 @@
       "ofs_cr": null,
       "ofs_pct": null,
       "subscription": {
-        "qib": 1.51,
-        "nii": 17.98,
-        "retail": 4.78,
+        "qib": null,
+        "nii": null,
+        "retail": null,
         "employee": null,
-        "total": 8.99,
-        "updated_at": "NSE · TRANSLINE"
+        "total": null,
+        "updated_at": null
       },
       "gmp": null,
       "gmp_pct": null,
       "gmp_source": null,
       "detail_url": "https://www.chittorgarh.com/ipo/transline-technologies-ipo/2575/",
       "exchange": null,
-      "closing_tomorrow": true,
+      "closing_tomorrow": false,
       "evidence": [
         {
           "source_name": "Anil Singhvi",
@@ -602,44 +560,23 @@
       ],
       "take": {
         "ipo_slug": "transline-technologies",
-        "score": 15.3,
-        "verdict_key": "AVOID",
-        "verdict_label": "AVOID",
-        "verdict_emoji": "🔴",
-        "verdict_color": "#9E2B25",
-        "paragraph": "The strongest argument for Transline Technologies is that the book is 9.0x subscribed overall. Against it: the QIB book is only 1.5x — institutions are not showing up, which is the single most reliable warning sign in this market. That is not enough to justify locking up money and taking listing risk here. Final call is yours.",
-        "one_liner": "AVOID (QIB 1.5x · total 9.0x)",
-        "preliminary": false,
-        "has_score": true,
+        "score": 0.0,
+        "verdict_key": "PRELIMINARY",
+        "verdict_label": "PRELIMINARY — no evidence yet",
+        "verdict_emoji": "⚪",
+        "verdict_color": "#6B6B63",
+        "paragraph": "Nothing has landed on Transline Technologies yet — no bidding data, no grey-market print and no named analyst on record. There is no honest score to give here, so this is a placeholder, not a call. Check back once the book opens. Final call is yours.",
+        "one_liner": "PRELIMINARY — no evidence yet",
+        "preliminary": true,
+        "has_score": false,
         "flags": [],
-        "components": [
-          {
-            "key": "qib",
-            "label": "QIB subscription",
-            "raw_value": 1.51,
-            "normalised": 0.0755,
-            "base_weight": 30.0,
-            "calibration_multiplier": 1.322,
-            "effective_weight": 39.66,
-            "contribution": 5.48,
-            "note": "1.51x vs 20x for full credit · calibrated ×1.32 on 79% (n=29)"
-          },
-          {
-            "key": "total_subscription",
-            "label": "Overall subscription",
-            "raw_value": 8.99,
-            "normalised": 0.3596,
-            "base_weight": 15.0,
-            "calibration_multiplier": 1.0,
-            "effective_weight": 15.0,
-            "contribution": 9.87,
-            "note": "8.99x overall · not calibrated"
-          }
+        "components": [],
+        "modifiers": [
+          "No scorable input available"
         ],
-        "modifiers": [],
-        "strongest_for": "the book is 9.0x subscribed overall",
-        "strongest_against": "the QIB book is only 1.5x — institutions are not showing up, which is the single most reliable warning sign in this market",
-        "created_at": "2026-12-30T12:47:19.060219+00:00"
+        "strongest_for": "nothing yet",
+        "strongest_against": "no data of any kind has been published",
+        "created_at": "2026-12-31T13:01:35.996764+00:00"
       },
       "flags": [],
       "delta": null
@@ -1208,15 +1145,15 @@
   ],
   "sources_ok": [
     "chittorgarh",
-    "nse_subscription",
     "qib_signal",
     "singhvi",
     "sandeep_jain",
     "brokers"
   ],
   "sources_failed": [
-    "ipowatch: calendar table empty — check SELECTORS",
     "chittorgarh: no rows for sme — check SELECTORS",
+    "nse: current-issue feed empty or unreachable",
+    "chittorgarh: live subscription table empty — check SELECTORS",
     "ipowatch: listing table empty — check SELECTORS",
     "chittorgarh: listing performance table empty — check SELECTORS",
     "gmp: gmp_primary returned no rows — check SELECTORS",
@@ -1228,122 +1165,22 @@
   "expert_coverage": [
     {
       "expert": "Anil Singhvi",
-      "queried": 3,
+      "queried": 0,
       "calls": 0,
-      "noView": 3,
+      "noView": 0,
       "unreachable": 0,
       "droppedNoUrl": 0
     },
     {
       "expert": "Sandeep Jain",
-      "queried": 3,
+      "queried": 0,
       "calls": 0,
-      "noView": 3,
-      "unreachable": 1,
+      "noView": 0,
+      "unreachable": 0,
       "droppedNoUrl": 0
     }
   ],
-  "expert_reachability": [
-    {
-      "ipoSlug": "oswal-cables",
-      "ipo_slug": "oswal-cables",
-      "ipoName": "Oswal Cables",
-      "reachable": true,
-      "expertsChecked": 1,
-      "expertsTotal": 2,
-      "routes": [
-        {
-          "expert": "Anil Singhvi",
-          "reachable": true,
-          "via": "Google News RSS",
-          "answeredRoutes": [
-            "Google News RSS"
-          ],
-          "quietRoutes": [
-            "zeebiz search"
-          ]
-        },
-        {
-          "expert": "Sandeep Jain",
-          "reachable": false,
-          "via": null,
-          "answeredRoutes": [],
-          "quietRoutes": [
-            "zeebiz search",
-            "Google News RSS",
-            "DuckDuckGo"
-          ]
-        }
-      ]
-    },
-    {
-      "ipoSlug": "shriram-food-industry",
-      "ipo_slug": "shriram-food-industry",
-      "ipoName": "Shriram Food Industry",
-      "reachable": true,
-      "expertsChecked": 2,
-      "expertsTotal": 2,
-      "routes": [
-        {
-          "expert": "Anil Singhvi",
-          "reachable": true,
-          "via": null,
-          "answeredRoutes": [
-            "Google News RSS"
-          ],
-          "quietRoutes": [
-            "zeebiz search",
-            "DuckDuckGo"
-          ]
-        },
-        {
-          "expert": "Sandeep Jain",
-          "reachable": true,
-          "via": null,
-          "answeredRoutes": [
-            "Google News RSS"
-          ],
-          "quietRoutes": [
-            "zeebiz search",
-            "DuckDuckGo"
-          ]
-        }
-      ]
-    },
-    {
-      "ipoSlug": "transline-technologies",
-      "ipo_slug": "transline-technologies",
-      "ipoName": "Transline Technologies",
-      "reachable": true,
-      "expertsChecked": 2,
-      "expertsTotal": 2,
-      "routes": [
-        {
-          "expert": "Anil Singhvi",
-          "reachable": true,
-          "via": "Google News RSS",
-          "answeredRoutes": [
-            "Google News RSS"
-          ],
-          "quietRoutes": [
-            "zeebiz search"
-          ]
-        },
-        {
-          "expert": "Sandeep Jain",
-          "reachable": true,
-          "via": null,
-          "answeredRoutes": [
-            "Google News RSS"
-          ],
-          "quietRoutes": [
-            "zeebiz search",
-            "DuckDuckGo"
-          ]
-        }
-      ]
-    }
-  ],
+  "expert_reachability": [],
   "source_status": [
     {
       "source": "gmp",
@@ -1360,64 +1197,14 @@
     {
       "source": "singhvi",
       "ok": true,
-      "reason": "zeebiz search: HTTP 404 — route dropped after 3 in a row; Google News RSS: 2 match(es) from 3/3 responses; DuckDuckGo: responded, nothing in the result set",
-      "routes": [
-        {
-          "route": "zeebiz search",
-          "attempted": 3,
-          "answered": 0,
-          "hits": 0,
-          "dropped": true,
-          "reason": "HTTP 404 — route dropped after 3 in a row"
-        },
-        {
-          "route": "Google News RSS",
-          "attempted": 3,
-          "answered": 3,
-          "hits": 2,
-          "dropped": false,
-          "reason": "2 match(es) from 3/3 responses"
-        },
-        {
-          "route": "DuckDuckGo",
-          "attempted": 1,
-          "answered": 0,
-          "hits": 0,
-          "dropped": false,
-          "reason": "responded, nothing in the result set"
-        }
-      ]
+      "reason": "ok",
+      "routes": []
     },
     {
       "source": "sandeep_jain",
       "ok": true,
-      "reason": "zeebiz search: HTTP 404 — route dropped after 3 in a row; Google News RSS: responded 2/3, no matching item; DuckDuckGo: responded, nothing in the result set — route dropped after 3 in a row",
-      "routes": [
-        {
-          "route": "zeebiz search",
-          "attempted": 3,
-          "answered": 0,
-          "hits": 0,
-          "dropped": true,
-          "reason": "HTTP 404 — route dropped after 3 in a row"
-        },
-        {
-          "route": "Google News RSS",
-          "attempted": 3,
-          "answered": 2,
-          "hits": 0,
-          "dropped": false,
-          "reason": "responded 2/3, no matching item"
-        },
-        {
-          "route": "DuckDuckGo",
-          "attempted": 3,
-          "answered": 0,
-          "hits": 0,
-          "dropped": true,
-          "reason": "responded, nothing in the result set — route dropped after 3 in a row"
-        }
-      ]
+      "reason": "ok",
+      "routes": []
     },
     {
       "source": "brokers",
